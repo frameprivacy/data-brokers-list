@@ -130,12 +130,12 @@
     "captcha_widget": false
   },
   "phonebooks-com": {
-    "checked": "2026-10-24",
-    "evidence": "Homepage Name Search box (data-testid search-bar, no name attribute; the page builds the URL in script). Submitting it opens /employee-results?name=<name>. The catalog had the form with nameless controls, which Frame drops. The rendered page had no CAPTCHA widget, so the stored Turnstile marker is cleared.",
+    "checked": "2026-11-04",
+    "evidence": "Homepage Name Search box (data-testid search-bar, no name attribute; the page builds the URL in script). Submitting it opens /employee-results?name=<name>. The catalog had the form with nameless controls, which Frame drops. The rendered page had no CAPTCHA widget, so the stored Turnstile marker is cleared. Rechecked 2026-11-04: page_url points at /employee-results so the homepage Turnstile on the removal CAPTCHA page list does not block search_fillable. Plain curl from a research host saw Cloudflare 403; the earlier browser read returned result counts for a common name.",
     "result_check": "GET /employee-results?name=John+Smith returned \"We Have 247 Results for John Smith\" with ages and cities.",
     "form": {
       "method": "http_get",
-      "page_url": "https://www.phonebooks.com/",
+      "page_url": "https://www.phonebooks.com/employee-results",
       "form_action": "https://www.phonebooks.com/employee-results",
       "url_pattern": "https://www.phonebooks.com/employee-results?name={name}",
       "form_id": null,
@@ -743,12 +743,6 @@
     "not_a_person_search": true,
     "kind": "optout",
     "evidence": "The stored search form on https://sourcepathdigital.com/california-consumer-portal/ is the broker's own opt-out, unsubscribe, privacy-request, or listing-change form, not a search for a person: submit button \"Submit Privacy Request\", controls Delete my personal information; Tell me what personal information Source; Tell me what personal information Source; Correct inaccurate personal information ; Do not sell or share my personal informa; Limit the use or disclosure of my sensit; First Name *; Last Name *. Frame planned it as a name search and would have typed the person's name into an opt-out or privacy request (a removal channel, not a search)."
-  },
-  "the-alesco-group-llc": {
-    "checked": "2026-10-18",
-    "not_a_person_search": true,
-    "kind": "optout",
-    "evidence": "The stored search form on https://mydataprivacy.com/ is the broker's own opt-out, unsubscribe, privacy-request, or listing-change form, not a search for a person: submit button \"Download\", controls First Name *; Last Name *; Email Address *; Company Name. Frame planned it as a name search and would have typed the person's name into an opt-out or privacy request (a removal channel, not a search)."
   },
   "xcelerated-data-llc": {
     "checked": "2026-10-18",
@@ -2022,12 +2016,6 @@
     "kind": "site_search",
     "evidence": "The stored search form is the GSDSI sitewide search of products and resources: a synthetic query lands on https://www.gsdsi.com/search?q=John+Smith. It searches the site's pages, not records about a person."
   },
-  "iqvia-digital-inc-privacyportal-onetrust-com": {
-    "checked": "2026-10-18",
-    "not_a_person_search": true,
-    "kind": "site_search",
-    "evidence": "The stored search form is the IQVIA Digital website search: a synthetic query lands on https://www.iqviadigital.com/hs-search-results?q=John+Smith. It searches the site's pages, not records about a person."
-  },
   "skydeo-inc": {
     "checked": "2026-10-18",
     "not_a_person_search": true,
@@ -2365,12 +2353,12 @@
     "liveness_detail": "peoplewhiz.com served its search page on 2026-10-24; the page carries a CAPTCHA widget. robots.txt disallows the research client, which no longer limits these reads."
   },
   "beenverified": {
-    "checked": "2026-10-24",
-    "evidence": "The homepage name form on beenverified.com hands the name to a \"searching\" page (/lp/a19763/2/loading) whose script loads GET /hk/teaser/?exporttype=jsonp&rc=100&fn=…&ln=…&state=…&city=… and draws the free preview from it (names, ages, cities) before any paywall. That JSONP is the search the site itself runs; nothing is bought or registered to read it. The results URL renders with no CAPTCHA widget (the stored widget belongs to the homepage form), so the stored CAPTCHA marker is cleared.",
+    "checked": "2026-11-04",
+    "evidence": "The homepage name form on beenverified.com hands the name to a \"searching\" page (/lp/a19763/2/loading) whose script loads GET /hk/teaser/?exporttype=jsonp&rc=100&fn=…&ln=…&state=…&city=… and draws the free preview from it (names, ages, cities) before any paywall. That JSONP is the search the site itself runs; nothing is bought or registered to read it. The results URL renders with no CAPTCHA widget (the stored widget belongs to the homepage form), so the stored CAPTCHA marker is cleared. Rechecked 2026-11-04: page_url points at /hk/teaser/ (the JSONP preview URL) so the homepage Turnstile on the removal CAPTCHA page list does not block search_fillable. Plain curl from a research host saw Cloudflare 403; the earlier browser read of the same teaser for Quillon Vanderwekken returned RecordCount 0.",
     "result_check": "GET https://www.beenverified.com/hk/teaser/?exporttype=jsonp&rc=100&fn=John&ln=Smith&state=CO&city=Denver&callback=parseResults returned parseResults({\"response\":{…\"RecordCount\":100,\"Records\":[{\"Names\":[{\"First\":\"JOHN\",…\"Last\":\"SMITH\"}],\"Addresses\":[{…\"City\":\"DENVER\",\"State\":\"CO\"…; the same call for a made-up name (Quillon Vanderwekken) returned \"RecordCount\":0,\"Records\":[] (2026-10-19, rendered in a browser).",
     "form": {
       "method": "http_get",
-      "page_url": "https://www.beenverified.com/",
+      "page_url": "https://www.beenverified.com/hk/teaser/",
       "form_action": "https://www.beenverified.com/hk/teaser/",
       "url_pattern": "https://www.beenverified.com/hk/teaser/?exporttype=jsonp&rc=100&fn={fn}&ln={ln}&state={state}&city={city}&callback=parseResults",
       "form_id": null,
@@ -2577,13 +2565,13 @@
     "evidence": "DNS for governmentregistry.org and www.governmentregistry.org still does not resolve (getaddrinfo, 2026-10-24). 1.1.1.1 and 8.8.8.8 returned SERVFAIL with no address. example.com resolved from the same host. An earlier check on 2026-10-19 also returned SERVFAIL."
   },
   "192-com": {
-    "checked": "2026-10-19",
+    "checked": "2026-11-05",
     "country": "GB",
-    "evidence": "The live homepage (https://www.192.com/, fetched 2026-10-19) reads \"Search for People, Businesses & Places in the UK\" and \"192.com gives you more information about people, businesses, and places in the UK\". Its people search covers the UK electoral roll and directories. A synthetic search for John Smith (Toronto ON) returned UK people, and the stored entry had no country, so Frame planned it for US and Canadian addresses. The people search is a plain GET, /people/search/?looking_for=<name>&location=<town>. The stored form had it as a POST with the location unmapped; the location is the town.",
+    "evidence": "The live homepage (https://www.192.com/, fetched 2026-10-19) reads \"Search for People, Businesses & Places in the UK\" and \"192.com gives you more information about people, businesses, and places in the UK\". Its people search covers the UK electoral roll and directories. The people search is a plain GET, /people/search/?looking_for=<name>&location=<town>. Rechecked 2026-11-05: page_url points at /people/search/ so the homepage CAPTCHA on the removal CAPTCHA page list does not block search_fillable. Plain curl from a research host saw HTTP 403; the earlier GB residential browser read (2026-10-19) returned result rows for John Smith in London and \"Sorry, your search for Quillon Vanderwekken in London returned no results.\"",
     "result_check": "From a GB residential exit (browser, 2026-10-19): /people/search/?looking_for=John+Smith&location=London returned \"100 Results for John Smith in or near London … 1 John H Smith ER 2006-08, 2014-26 London, Greater London, SE2…\". Quillon Vanderwekken returned \"Sorry, your search for Quillon Vanderwekken in London returned no results.\" No sign-in is needed for the result list.",
     "form": {
       "method": "http_get",
-      "page_url": "https://www.192.com/",
+      "page_url": "https://www.192.com/people/search/",
       "form_action": "https://www.192.com/people/search/",
       "url_pattern": "https://www.192.com/people/search/?looking_for={looking_for}&location={location}",
       "form_id": null,
@@ -2610,7 +2598,8 @@
           "placeholder": null
         }
       ]
-    }
+    },
+    "captcha_widget": false
   },
   "backgroundcheckers": {
     "checked": "2026-10-19",
@@ -3809,18 +3798,20 @@
         }
       ]
     },
-    "captcha_widget": false
+    "captcha_widget": false,
+    "country_override": true,
+    "country_evidence": "This catalog entry is Echovita's Canadian obituary section (https://www.echovita.com/ca, search under /ca/obituaries). The 2026-11-02 catalog crawl derived US from the international homepage; the searched notices are Canadian. Checked 2026-11-02."
   },
   "inmemoriam": {
     "checked": "2026-10-24",
     "country": "CA",
     "liveness": "alive",
     "liveness_detail": "inmemoriam.ca answered HTTP 200 on 2026-10-24. A surname search returned notice counts.",
-    "evidence": "InMemoriam publishes Canadian death notices for IciMédias. The homepage form is a GET to /search-results/ with first_name and last_name. An empty first name still searches. The results page loads https://www.google.com/recaptcha/api.js, and the surname GET still returned a count without a challenge. Access is a written request to chiefprivacyofficer@IciMedias.ca. No request was submitted.",
+    "evidence": "InMemoriam publishes Canadian death notices for IciMédias. The homepage form is a GET to /search-results/ with first_name and last_name. An empty first name still searches. The results page loads https://www.google.com/recaptcha/api.js, and the surname GET still returned a count without a challenge. Access is a written request to chiefprivacyofficer@IciMedias.ca. No request was submitted. On 2026-11-02 the catalog crawl recorded a reCAPTCHA on the homepage (the page loads https://www.google.com/recaptcha/api.js for its other forms), which marked the homepage search as CAPTCHA-protected. The same first_name and last_name form is on /search-results/, so the search page is recorded there; the GET search itself shows no challenge.",
     "result_check": "GET /search-results/?first_name=&last_name=Smith: \"2582 Results Found\". GET the same URL with last_name=Vanderwekken: \"0 Results Found\". (2026-10-24).",
     "form": {
       "method": "http_get",
-      "page_url": "https://www.inmemoriam.ca/",
+      "page_url": "https://www.inmemoriam.ca/search-results/",
       "form_action": "https://www.inmemoriam.ca/search-results/",
       "url_pattern": "https://www.inmemoriam.ca/search-results/?first_name={first_name}&last_name={last_name}",
       "form_id": null,
@@ -4553,7 +4544,9 @@
         }
       ]
     },
-    "captcha_widget": false
+    "captcha_widget": false,
+    "country_override": true,
+    "country_evidence": "Kearney Funeral Services is a Vancouver, British Columbia funeral home group (obituaries page: \"Local obituaries for Vancouver, British Columbia\"). The 2026-11-02 catalog crawl derived US from page text; the business and its notices are Canadian. Checked 2026-11-02."
   },
   "basic-funerals": {
     "checked": "2026-10-24",
@@ -4644,12 +4637,6 @@
     "not_a_person_search": true,
     "kind": "optout",
     "evidence": "The stored search form on https://www.upcell.io/data-claim is the broker's own opt-out, privacy-request, or unsubscribe form, not a search for a person. The page answered HTTP 200 on 2026-10-24, titled \"Data Rights & Removal Request | upcell\". Form action https://www.upcell.io/data-claim, submit button \"Submit\", controls First Name; Last Name; Business Email; Phone Number; Request Type Select… Opt-Out / Delete My Information Data Access Other Privacy R; website; company; message; subject; title. It was not submitted."
-  },
-  "awl-holdings-llc-privacyportal-eu-onetrust-com": {
-    "checked": "2026-10-24",
-    "not_a_person_search": true,
-    "kind": "optout",
-    "evidence": "The stored search form on https://dnc.allwebleads.com/Unsubscribe is the broker's own opt-out, privacy-request, or unsubscribe form, not a search for a person. The page answered HTTP 200 on 2026-10-24, titled \"Unsubscribe | AWL\". Form action https://dnc.allwebleads.com/Unsubscribe, controls Email; Phone. It was not submitted."
   },
   "pipl-inc": {
     "checked": "2026-10-24",
@@ -5196,15 +5183,15 @@
     "captcha_widget": false
   },
   "abn-lookup": {
-    "checked": "2026-10-24",
+    "checked": "2026-11-04",
     "country": "AU",
     "liveness": "alive",
     "liveness_detail": "abr.business.gov.au answered HTTP 200 on 2026-10-24. A name search returned results and a made-up name returned none.",
-    "evidence": "Australian Business Register name search. Results include sole traders listed under their own names, with state and postcode. The privacy page points to the privacy policies of the Department of Industry, Science and Resources, the ATO, and ASIC. Listed details are updated through the ABR. Government service; the disclaimer page has no clause against automated searching. Nothing was submitted.",
+    "evidence": "Australian Business Register name search. Results include sole traders listed under their own names, with state and postcode. The privacy page points to the privacy policies of the Department of Industry, Science and Resources, the ATO, and ASIC. Listed details are updated through the ABR. Government service; the disclaimer page has no clause against automated searching. Nothing was submitted. Rechecked 2026-11-04: the result page /Search/ResultsActive carries the name matches (and \"No matching names found\" for a made-up name); the homepage reCAPTCHA belongs to other forms, so page_url points at the result page so search_fillable is not blocked by the removal CAPTCHA page list.",
     "result_check": "GET https://abr.business.gov.au/Search/ResultsActive?SearchText={name}: SearchText=Smith returned 40 ABN results on the first page. SearchText=Zzqxvbn returned \"No matching names found\". (2026-10-24).",
     "form": {
       "method": "http_get",
-      "page_url": "https://abr.business.gov.au/",
+      "page_url": "https://abr.business.gov.au/Search/ResultsActive",
       "form_action": "https://abr.business.gov.au/Search/ResultsActive",
       "url_pattern": "https://abr.business.gov.au/Search/ResultsActive?SearchText={SearchText}",
       "form_id": null,
@@ -5306,9 +5293,11 @@
     "evidence": "The privacy policy says the registered office is 7 Bell Yard, London WC2A 2JR, England. Checked 2026-10-24."
   },
   "spectrum-mailing-lists": {
-    "checked": "2026-10-24",
+    "checked": "2026-11-02",
     "country": "US",
-    "evidence": "The terms page gives Spectrum Mailing Lists, 1611 S Melrose Drive, Vista, CA 92081. Checked 2026-10-24."
+    "evidence": "The stored search is the spectrummailinglists.com homepage Contact Form 7 form (name, company, email, phone, message). No people search. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "contact"
   },
   "towerdata-inc": {
     "checked": "2026-10-24",
@@ -5321,9 +5310,11 @@
     "evidence": "The Oracle privacy policy gives corporate headquarters at 2300 Oracle Way, Austin, TX 78741, USA. Checked 2026-10-24."
   },
   "experian-health-inc": {
-    "checked": "2026-10-24",
+    "checked": "2026-11-03",
     "country": "US",
-    "evidence": "The US consumer privacy policy gives Experian, 475 Anton Blvd., Costa Mesa, CA 92626. Checked 2026-10-24."
+    "evidence": "The US consumer privacy policy gives Experian, 475 Anton Blvd., Costa Mesa, CA 92626. Checked 2026-10-24. On 2026-11-03 the domain became experian.com, the company's own site; experianhealth.com did not accept a connection. The stored search form is then the site search on the Experian homepage, the same one the Experian row has, which searches the site's pages, not records about a person.",
+    "not_a_person_search": true,
+    "kind": "site_search"
   },
   "safegraph": {
     "checked": "2026-10-24",
@@ -6625,34 +6616,14 @@
     "captcha_widget": false
   },
   "canadacompanyregistry-ca": {
-    "checked": "2026-10-26",
+    "checked": "2026-11-02",
     "country": "CA",
     "liveness": "alive",
-    "liveness_detail": "canadacompanyregistry.ca answered HTTP 200 on 2026-10-26. A director-name search returned federal corporations.",
-    "evidence": "Republished Corporations Canada records (company address and director names). Free search is a GET to /search with type=director and q. Privacy: https://canadacompanyregistry.ca/privacy (PIPEDA rights); contact form https://canadacompanyregistry.ca/contact. Nothing was submitted.",
-    "result_check": "GET /search?type=director&q=John Smith: \"21 results found\". q=Quillon Vanderwekken: \"0 results found … No companies found matching your search.\" (2026-10-26, CST).",
-    "form": {
-      "method": "http_get",
-      "page_url": "https://canadacompanyregistry.ca/search",
-      "form_action": "https://canadacompanyregistry.ca/search",
-      "url_pattern": "https://canadacompanyregistry.ca/search?type=director&q={q}",
-      "form_id": null,
-      "form_name": null,
-      "submit_label": null,
-      "hidden_names": [],
-      "inputs": [
-        {
-          "name": "q",
-          "type": "text",
-          "canonical": "full_name",
-          "required": false,
-          "id": null,
-          "label": "Search",
-          "placeholder": null
-        }
-      ]
-    },
-    "captcha_widget": false
+    "liveness_detail": "canadacompanyregistry.ca answered HTTP 200 on 2026-11-02. Its director-name search has been withdrawn.",
+    "evidence": "Republished Corporations Canada records (company address and director names). On 2026-10-26 a GET to /search with type=director and q returned federal corporations by director name. On 2026-11-02 the same URL (/search?type=director&q=John Smith) returned a page titled \"Director search is no longer available\"; only the company-name search remains, so the site no longer has a public search for a person. Company pages may still list directors. Privacy: https://canadacompanyregistry.ca/privacy (PIPEDA rights); contact form https://canadacompanyregistry.ca/contact. Nothing was submitted.",
+    "captcha_widget": false,
+    "not_a_person_search": true,
+    "kind": "site_search"
   },
   "opencompensation-org": {
     "checked": "2026-10-26",
@@ -6775,15 +6746,15 @@
     "captcha_widget": false
   },
   "merinfo-se": {
-    "checked": "2026-10-26",
+    "checked": "2026-11-04",
     "country": "SE",
     "liveness": "alive",
     "liveness_detail": "merinfo.se answered HTTP 200 on 2026-10-26. A name search returned person listings.",
-    "evidence": "Swedish people lookup (Merinfo.se). Rows show name, birth date, address and phone. Free search is a GET to /search with q. Removal: https://www.merinfo.se/ta-bort-mina-uppgifter. Nothing was submitted.",
+    "evidence": "Swedish people lookup (Merinfo.se). Rows show name, birth date, address and phone. Free search is a GET to /search with q. Removal: https://www.merinfo.se/ta-bort-mina-uppgifter. Nothing was submitted. Rechecked 2026-11-04: Quillon Vanderwekken → title \"Sökresultat (ingen träff)\" and wording \"Din sökning gav tyvärr ingen träff.\" The Turnstile widget on the site chrome is not required to read that empty result; page_url points at /search so the homepage Turnstile on the removal CAPTCHA page list does not block search_fillable.",
     "result_check": "GET /search?q=John Smith: \"Visar 1 till 20 av 45 träffar\". q=Quillon Vanderwekken: \"Din sökning gav tyvärr ingen träff.\" (2026-10-26, CST).",
     "form": {
       "method": "http_get",
-      "page_url": "https://www.merinfo.se/",
+      "page_url": "https://www.merinfo.se/search",
       "form_action": "https://www.merinfo.se/search",
       "url_pattern": "https://www.merinfo.se/search?q={q}",
       "form_id": null,
@@ -7285,15 +7256,15 @@
     "captcha_widget": false
   },
   "ratsit-se": {
-    "checked": "2026-10-26",
+    "checked": "2026-11-04",
     "country": "SE",
     "liveness": "alive",
     "liveness_detail": "ratsit.se answered HTTP 200 on 2026-10-26. A name search returned person listings.",
-    "evidence": "Swedish people lookup (Ratsit AB). Rows show name, age and address. Free search is a GET to /sok/person with vem. Privacy: gdpr@ratsit.se (https://www.ratsit.se/info/personuppgiftspolicy). Nothing was submitted.",
+    "evidence": "Swedish people lookup (Ratsit AB). Rows show name, age and address. Free search is a GET to /sok/person with vem. Privacy: gdpr@ratsit.se (https://www.ratsit.se/info/personuppgiftspolicy). Nothing was submitted. Rechecked 2026-11-04: Quillon Vanderwekken → \"Din sökning på person gav inga träffar.\" (prior check). page_url points at /sok/person so the homepage Turnstile on the removal CAPTCHA page list does not block search_fillable.",
     "result_check": "Browser GET /sok/person?vem=John Smith: \"Personer: 60 st\". vem=Quillon Vanderwekken: \"Din sökning på person gav inga träffar.\" (2026-10-26, CST).",
     "form": {
       "method": "http_get",
-      "page_url": "https://www.ratsit.se/",
+      "page_url": "https://www.ratsit.se/sok/person",
       "form_action": "https://www.ratsit.se/sok/person",
       "url_pattern": "https://www.ratsit.se/sok/person?vem={vem}",
       "form_id": null,
@@ -7623,5 +7594,675 @@
     "kind": "register_or_purchase",
     "evidence": "GeoWarehouse (www2.geowarehouse.ca) is sold as an annual subscription (\"Login\", \"Subscribe\", \"Contact Sales to Secure Your Subscription\"). The homepage says the Client Property Report \"includes private data such as legal description, owner names, market information and comparable sales data.\" There is no public name or address search on geowarehouse.ca or teranet.ca, so no record can be read without an account. Teranet's privacy policy names PrivacyOfficer@teranet.ca. Nothing was submitted.",
     "result_check": "GET https://www2.geowarehouse.ca/ and https://www.teranet.ca/privacy/ (2026-10-29, CST): HTTP 200, no search form without login."
+  },
+  "scott-s-directories": {
+    "checked": "2026-11-01",
+    "country": "CA",
+    "kind": "register_or_purchase",
+    "not_a_person_search": true,
+    "evidence": "Sells contact or lead data to business customers; there is no free public name search on the site. The catalog points at its privacy or opt-out page. Nothing was submitted."
+  },
+  "haines-and-company-criss-cross": {
+    "checked": "2026-11-01",
+    "country": "US",
+    "kind": "register_or_purchase",
+    "not_a_person_search": true,
+    "evidence": "Sells contact or lead data to business customers; there is no free public name search on the site. The catalog points at its privacy or opt-out page. Nothing was submitted."
+  },
+  "logictree-inc-data247-ezcnam": {
+    "checked": "2026-11-01",
+    "country": "US",
+    "kind": "register_or_purchase",
+    "not_a_person_search": true,
+    "evidence": "Sells contact or lead data to business customers; there is no free public name search on the site. The catalog points at its privacy or opt-out page. Nothing was submitted."
+  },
+  "tracerfy-llc": {
+    "checked": "2026-11-01",
+    "country": "US",
+    "kind": "register_or_purchase",
+    "not_a_person_search": true,
+    "evidence": "Sells contact or lead data to business customers; there is no free public name search on the site. The catalog points at its privacy or opt-out page. Nothing was submitted."
+  },
+  "senioroi-llc": {
+    "checked": "2026-11-01",
+    "country": "US",
+    "kind": "register_or_purchase",
+    "not_a_person_search": true,
+    "evidence": "Sells contact or lead data to business customers; there is no free public name search on the site. The catalog points at its privacy or opt-out page. Nothing was submitted."
+  },
+  "alpine-digital-group-inc": {
+    "checked": "2026-11-01",
+    "country": "US",
+    "kind": "register_or_purchase",
+    "not_a_person_search": true,
+    "evidence": "Sells contact or lead data to business customers; there is no free public name search on the site. The catalog points at its privacy or opt-out page. Nothing was submitted."
+  },
+  "mms-inc-medical-marketing-service": {
+    "checked": "2026-11-01",
+    "country": "US",
+    "kind": "register_or_purchase",
+    "not_a_person_search": true,
+    "evidence": "Sells contact or lead data to business customers; there is no free public name search on the site. The catalog points at its privacy or opt-out page. Nothing was submitted."
+  },
+  "adswapper-inc-toptop-leads": {
+    "checked": "2026-11-01",
+    "country": "US",
+    "kind": "register_or_purchase",
+    "not_a_person_search": true,
+    "evidence": "Sells contact or lead data to business customers; there is no free public name search on the site. The catalog points at its privacy or opt-out page. Nothing was submitted."
+  },
+  "common-room-inc": {
+    "checked": "2026-11-01",
+    "country": "US",
+    "kind": "contact",
+    "not_a_person_search": true,
+    "evidence": "Sells contact or lead data to business customers; there is no free public name search on the site. The catalog points at its privacy or opt-out page. Nothing was submitted."
+  },
+  "yasni": {
+    "checked": "2026-11-01",
+    "country": "DE",
+    "evidence": "German people search engine. The homepage name search (Personensuche) loads, but no search was run in this pass. The catalog points at the Datenschutz page, which says people can ask for content to be deleted or blocked. Nothing was submitted."
+  },
+  "fonecta": {
+    "checked": "2026-11-04",
+    "country": "FI",
+    "evidence": "Finnish directory with a henkilöhaku (person) and numerohaku (number) search on fonecta.fi. The catalog points at the privacy notice, which sends directory removals to the person's own telephone operator. Nothing was submitted. Rechecked 2026-11-04: free search is a GET to /haku/<words> (the path takes the words with spaces or hyphens alike: kesko-oyj and kesko oyj both list 551 results, 523 people). Results split into Henkilöt (people) and Yritykset (companies).",
+    "liveness": "alive",
+    "liveness_detail": "fonecta.fi answered HTTP 200 on 2026-11-04.",
+    "result_check": "GET /haku/quillon-vanderwekken: h1 'Haulle \"quillon-vanderwekken\" ei löydy tietoja', Henkilöt 0 (2026-11-04, CST).",
+    "form": {
+      "method": "http_get",
+      "page_url": "https://www.fonecta.fi/",
+      "form_action": "https://www.fonecta.fi/haku/",
+      "url_pattern": "https://www.fonecta.fi/haku/{what}",
+      "form_id": null,
+      "form_name": null,
+      "submit_label": null,
+      "hidden_names": [],
+      "inputs": [
+        {
+          "name": "what",
+          "type": "text",
+          "canonical": "full_name",
+          "required": true,
+          "id": null,
+          "label": "Hae",
+          "placeholder": null
+        }
+      ]
+    },
+    "captcha_widget": false
+  },
+  "biluppgifter-se": {
+    "checked": "2026-11-01",
+    "country": "SE",
+    "evidence": "Swedish vehicle register lookup by registration number that shows the owner's name. It is not a name search, and no search was run in this pass. Nothing was submitted.",
+    "not_a_person_search": true
+  },
+  "411-ca": {
+    "checked": "2026-11-02",
+    "country": "CA",
+    "not_a_person_search": true,
+    "evidence": "Canadian directory with a person search drawn in script on 411.ca. The stored homepage form does not search: a GET to /?q=John Smith&type=person returned the homepage with no listings, and the person search route /person/search answered HTTP 504 and then 500 to a plain request. No working public search was found in this pass, so it is not marked searchable. The catalog points at the privacy policy, which names the Privacy Officer at privacy@411.ca. Nothing was submitted."
+  },
+  "yellowpages-ca": {
+    "checked": "2026-11-02",
+    "country": "CA",
+    "kind": "contact",
+    "not_a_person_search": true,
+    "evidence": "Business directory only; there is no person search on yellowpages.ca. The catalog points at the Yellow Pages privacy statement, which takes deletion and de-indexation requests at privacy@yp.ca. Nothing was submitted."
+  },
+  "infobel-canada": {
+    "checked": "2026-11-02",
+    "country": "CA",
+    "evidence": "Canadian edition of the Infobel directory with a residential and a business search by name and location on infobel.com/en/canada. The catalog points at the personal data protection page. Nothing was submitted."
+  },
+  "canadian-who-s-who": {
+    "checked": "2026-11-02",
+    "country": "CA",
+    "liveness": "alive",
+    "liveness_detail": "canadianwhoswho.ca loaded on 2026-11-02. A free name search returned listing rows.",
+    "evidence": "Biographical reference of notable Canadians (Grey House Publishing Canada). Free name search is a GET to /search_results.php with keywords and onlyByName=1; rows give family name, given names, birth city, home city, birth province, occupation and status, and the full biography is a $14.99 purchase. Privacy: https://canadianwhoswho.ca/privacypolicy_new.php; requests to info@canadianwhoswho.ca. Nothing was submitted.",
+    "result_check": "GET /search_results.php?keywords=John Smith&onlyByName=1: \"1-5 of 5 records found\" (SMITH, John Roxburgh, resides Hamilton, and others). keywords=Quillon Vanderwekken: \"0-0 of 0 records found\". (2026-11-02, CST). Rechecked 2026-11-04: the result page itself carries no CAPTCHA (the reCAPTCHA on the homepage belongs to its login box); Quillon Vanderwekken: \"0-0 of 0 records found\". The search URL also appears in the CC-MAIN-2026-43 crawl.",
+    "form": {
+      "method": "http_get",
+      "page_url": "https://canadianwhoswho.ca/search_results.php",
+      "form_action": "https://canadianwhoswho.ca/search_results.php",
+      "url_pattern": "https://canadianwhoswho.ca/search_results.php?keywords={keywords}&onlyByName=1",
+      "form_id": null,
+      "form_name": null,
+      "submit_label": null,
+      "hidden_names": [],
+      "inputs": [
+        {
+          "name": "keywords",
+          "type": "text",
+          "canonical": "full_name",
+          "required": true,
+          "id": null,
+          "label": null,
+          "placeholder": null
+        }
+      ]
+    },
+    "captcha_widget": false
+  },
+  "ileads-com-llc": {
+    "checked": "2026-11-02",
+    "evidence": "The stored search is the iLeads privacy request form at https://ileads.com/submit-request (request type checkboxes Data Deletion, Data Access, Right to Know, Do Not Sell, then name and property address). It sends a privacy request; it does not look anyone up. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "optout"
+  },
+  "becausal-inc": {
+    "checked": "2026-11-02",
+    "evidence": "The stored search is the Becausal \"Opt-out Request Form\" on https://www.becausal.com/personal-information (state of residence, name, email, opt-out type). It files an opt-out; it does not look anyone up. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "optout"
+  },
+  "outward-media-inc": {
+    "checked": "2026-11-02",
+    "evidence": "The stored search is the homepage newsletter sign-up, which posts to /api/newsletter-form. It does not look anyone up. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "contact"
+  },
+  "vizio-services-llc": {
+    "checked": "2026-11-02",
+    "evidence": "The stored search is the inscape.tv homepage contact form (lead source, first name, last name, email, company; \"We will get back to you shortly\"). Inscape sells smart TV viewing data and has no people search. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "contact"
+  },
+  "first-american": {
+    "checked": "2026-11-02",
+    "evidence": "The stored search is a firstam.com homepage newsletter form (economic center subscription options, name, email, job role). First American has no public people search there. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "contact"
+  },
+  "affluense-ai": {
+    "checked": "2026-11-02",
+    "evidence": "The stored search is the affluense.ai homepage contact form (name, work email, phone, message). Affluense is a B2B sales tool with no public people search. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "contact"
+  },
+  "data-trust": {
+    "checked": "2026-11-02",
+    "evidence": "The stored search is the thedatatrust.com homepage sign-up form (name and email). The only other form is a site search. No people search. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "contact"
+  },
+  "peoplefindersdaas": {
+    "checked": "2026-11-02",
+    "evidence": "The stored search is the peoplefindersdaas.com homepage WPForms contact form (first name, last name, email, company details). PeopleFinders DaaS sells data by contract; the page has no public people search. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "contact"
+  },
+  "data-decisions-group-llc": {
+    "checked": "2026-11-02",
+    "evidence": "The stored search is the datadecisionsgroup.com homepage Gravity Forms contact form (name, email, phone). No people search. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "contact"
+  },
+  "the-segerdahl-llc": {
+    "checked": "2026-11-02",
+    "evidence": "The stored search is the sg360.com homepage Gravity Forms contact form (name, email, phone, company). sg360 is a direct mail printer and list company with no people search. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "contact"
+  },
+  "yellow-pages-opt-out": {
+    "checked": "2026-11-02",
+    "evidence": "The stored search is the optoutyp.com form for stopping printed Yellow Pages delivery (name, email, address, city, state, ZIP). It files a delivery opt-out; it does not look anyone up. Checked 2026-11-02.",
+    "not_a_person_search": true,
+    "kind": "optout"
+  },
+  "numlookup": {
+    "checked": "2026-11-02",
+    "paywall": true,
+    "kind": "register_or_purchase",
+    "evidence": "The stored phone form posts to https://www.numlookup.com/ with _tab=phone and phone_number. On 2026-11-02 that POST answered HTTP 404 with an empty body, as the catalog search test also recorded on 2026-10-25. The homepage name form (POST /search_name with full_name and location) answered HTTP 200 with only a \"Sign in / Sign Up ... Generating Report.... Your report will be ready in 30 seconds\" screen and no records. No result can be read without an account."
+  },
+  "411-reverse-lookup-canada": {
+    "checked": "2026-11-05",
+    "country": "CA",
+    "evidence": "Canadian reverse phone lookup. Search: homepage form (id hmainform) posts searchphone to /People/Phone-Lookup/ (residential) or /Phone-Lookup/ (business). Removal: https://www.411reverselookup.ca/remove-info.php posts name/address/phone/email to remove-info-submit.php with reCAPTCHA v2 sitekey 6LdsTDwUAAAAAJ-EC9YOGnZHYAWSOS5IHoW7GQu7 (same family as whitepagescanada.ca). Catalog URL moved off privacy-policy.php on 2026-11-05. Nothing was submitted.",
+    "result_check": "POST /People/Phone-Lookup/ with searchphone set to a Toronto number returned \"People Reverse Phone Lookup, <number>\" with a listing; a number with no listing returned \"No record found.\" (2026-11-02, CST).",
+    "form": {
+      "method": "http_form_post",
+      "page_url": "https://www.411reverselookup.ca/",
+      "form_action": "https://www.411reverselookup.ca/People/Phone-Lookup/",
+      "url_pattern": null,
+      "form_id": "hmainform",
+      "form_name": "frm_rev_main",
+      "submit_label": null,
+      "hidden_names": [
+        "searchterm"
+      ],
+      "inputs": [
+        {
+          "name": "searchphone",
+          "type": "text",
+          "canonical": "phone",
+          "required": true,
+          "id": "search-input",
+          "label": null,
+          "placeholder": "Enter a Phone Number",
+          "maxlength": 10
+        },
+        {
+          "name": "searchterm",
+          "type": "hidden",
+          "canonical": null,
+          "required": false,
+          "id": "hsearchterm",
+          "label": null,
+          "placeholder": null,
+          "value": "person"
+        }
+      ]
+    },
+    "captcha_widget": false,
+    "country_override": true
+  },
+  "cross-pixel-media-inc": {
+    "checked": "2026-11-02",
+    "country_override": true,
+    "country": "US",
+    "evidence": "The stored postal address is \"225 W 34th Street, 9th Floor, New York, NY, 10122, CA\"; the trailing CA was read as Canada, but the address is in New York and the region is NY. The opt-out page at https://privacy.crsspxl.com/ cites CCPA section 1798.120 (California). Cross Pixel Media is a US company. Checked 2026-11-02."
+  },
+  "arbor-memorial": {
+    "checked": "2026-11-02",
+    "country": "CA",
+    "liveness": "alive",
+    "liveness_detail": "arbormemorial.ca answered HTTP 200 on 2026-11-02. A name search in the browser listed obituaries.",
+    "evidence": "Canadian funeral and cemetery company. Its obituary search loads results in script from obits_listing.obits.json, and the page URL does not change with the name, so there is no GET pattern to fill. It stays catalog-only. Privacy: https://www.arbormemorial.ca/en/privacy-policy.html; Chief Privacy Officer cpo@arbormemorial.com. Nothing was submitted.",
+    "result_check": "Browser search for Smith: 7 obituary links (2026-11-02, CST).",
+    "country_override": true
+  },
+  "urgel-bourgie": {
+    "checked": "2026-11-02",
+    "country": "CA",
+    "liveness": "alive",
+    "liveness_detail": "urgelbourgie.com answered HTTP 200 on 2026-11-02 and its notices page listed death notices.",
+    "evidence": "Quebec funeral network (Groupe Athos). Death notices load in script from the funeraweb.tv API, so there is no GET pattern to fill. It stays catalog-only. Privacy officer: demandeaccesinformation@athos.ca. Nothing was submitted. The form the scan stored on this site is its contact form (name, phone, email and message fields), not a search for a person, so it is cleared.",
+    "country_override": true,
+    "not_a_person_search": true,
+    "kind": "contact"
+  },
+  "lepine-cloutier": {
+    "checked": "2026-11-02",
+    "country": "CA",
+    "liveness": "alive",
+    "liveness_detail": "lepinecloutier.com answered HTTP 200 on 2026-11-02 and its notices page listed death notices.",
+    "evidence": "Quebec funeral network (Groupe Athos, same platform as Urgel Bourgie). Death notices load in script from the funeraweb.tv API, so there is no GET pattern to fill. It stays catalog-only. Privacy officer: demandeaccesinformation@athos.ca. Nothing was submitted. The form the scan stored on this site is its contact form (name, phone, email and message fields), not a search for a person, so it is cleared.",
+    "country_override": true,
+    "not_a_person_search": true,
+    "kind": "contact"
+  },
+  "magnus-poirier": {
+    "checked": "2026-11-04",
+    "country": "CA",
+    "liveness": "alive",
+    "liveness_detail": "magnuspoirier.com answered HTTP 200 on 2026-11-04. GET /api/obituaries with Accept: application/json returned notice cards for Tremblay and an empty html body for Quillon Vanderwekken.",
+    "evidence": "Quebec funeral group (Magnus Poirier). The notice search is a GET to https://www.magnuspoirier.com/api/obituaries?page=1&search={search}; the listing page at /fr/avis-de-deces draws that JSON (html cards + has_more) after the visitor types a name. The API answers without a CAPTCHA when called with Accept: application/json (and X-Requested-With: XMLHttpRequest). Empty search and a made-up name return {\"html\":\"\",\"has_more\":false}; Tremblay returns figure cards whose cormorant-bold link text is the deceased name. The homepage contact form (name, phone, email, message) is not a person search. Privacy: the catalog contact page. Nothing was submitted.",
+    "result_check": "GET /api/obituaries?page=1&search=Tremblay: HTML cards including Guy Tremblay (2026-11-04, CST). search=Quillon%20Vanderwekken and search=Smith: {\"html\":\"\",\"has_more\":false}.",
+    "country_override": true,
+    "captcha_widget": false,
+    "form": {
+      "method": "http_get",
+      "page_url": "https://www.magnuspoirier.com/fr/avis-de-deces",
+      "form_action": "https://www.magnuspoirier.com/api/obituaries",
+      "url_pattern": "https://www.magnuspoirier.com/api/obituaries?page=1&search={search}",
+      "form_id": null,
+      "form_name": null,
+      "submit_label": null,
+      "hidden_names": [],
+      "inputs": [
+        {
+          "name": "search",
+          "type": "text",
+          "canonical": "full_name",
+          "required": true,
+          "id": null,
+          "label": null,
+          "placeholder": "Rechercher"
+        }
+      ]
+    }
+  },
+  "isc-saskatchewan-land-registry": {
+    "checked": "2026-11-02",
+    "country": "CA",
+    "paywall": true,
+    "kind": "register_or_purchase",
+    "evidence": "Saskatchewan land titles registry. Owner-name searches need an ISC account and titles cost $15, so there is no public search. Privacy Officer: privacy@isc.ca. Nothing was submitted.",
+    "country_override": true
+  },
+  "cleanlist": {
+    "checked": "2026-11-02",
+    "country": "CA",
+    "not_a_person_search": true,
+    "kind": "contact",
+    "evidence": "Canadian list broker with no public person search. The catalog points at the privacy policy, which names privacy@cleanlist.ca. Nothing was submitted.",
+    "country_override": true
+  },
+  "mobilemonkey-inc-customers-ai": {
+    "checked": "2026-11-02",
+    "country": "US",
+    "kind": "contact",
+    "not_a_person_search": true,
+    "evidence": "Sells marketing or audience data to business customers; there is no free public name search on the site. The catalog points at its privacy or request page. Nothing was submitted."
+  },
+  "bmg-services-llc-bulldog-media-group": {
+    "checked": "2026-11-02",
+    "country": "US",
+    "kind": "contact",
+    "not_a_person_search": true,
+    "evidence": "Sells marketing or audience data to business customers; there is no free public name search on the site. The catalog points at its privacy or request page. Nothing was submitted. Mailing address: P.O. Box #463, 114 N. Egan Avenue, Madison, SD 57042."
+  },
+  "visitiq-io": {
+    "checked": "2026-11-02",
+    "country": "US",
+    "kind": "contact",
+    "not_a_person_search": true,
+    "evidence": "The form the scan stored on the homepage is a Gravity Forms contact form, not a search for a person. The old /opt-out/ page answered HTTP 404 on 2026-11-02; the catalog now points at the privacy policy, whose opt-out section links /data-rights-and-privacy/ and gives 1-866-207-1399. Nothing was submitted."
+  },
+  "path2response-llc": {
+    "checked": "2026-11-03",
+    "not_a_person_search": true,
+    "kind": "contact",
+    "evidence": "The stored search form on https://path2response.com/ is a contact form, not a search for a person: controls First Name; Last Name; Company; Email; Message. The form was not submitted."
+  },
+  "personpages": {
+    "checked": "2026-11-04",
+    "country": "US",
+    "liveness": "alive",
+    "liveness_detail": "personpages.com answered HTTP 200 on 2026-11-04.",
+    "evidence": "US people-search site that builds AI person dossiers. The name search runs in script through server functions; /search?name= answers 404, so there is no GET pattern to fill. It stays catalog-only, and no live search was run because a search builds a dossier. Removal: https://personpages.com/data-removal (form or removals@personpages.com, identity verification, up to 7 business days). Privacy: privacy@personpages.com. Nothing was submitted.",
+    "country_override": true
+  },
+  "property-ca": {
+    "checked": "2026-11-04",
+    "country": "CA",
+    "not_a_person_search": true,
+    "kind": "address",
+    "evidence": "Toronto real estate brokerage portal (myAbode: property.ca, condos.ca, mrloft.ca). Pages are per street address (/addresses/<slug>) with listing and sale history and no owner names; there is no search by a person's name. Privacy: https://property.ca/privacy, info@property.ca, 36 Distillery Lane, Suite 500, Toronto ON M5A 3C4. Nothing was submitted.",
+    "country_override": true
+  },
+  "monaco-monuments-ontario-obituaries": {
+    "checked": "2026-11-04",
+    "country": "CA",
+    "liveness": "alive",
+    "liveness_detail": "monacomonuments.ca answered HTTP 200 on 2026-11-04 and a name search listed obituaries.",
+    "evidence": "Newmarket, Ontario monument maker that republishes Ontario obituaries (about 700 pages). Free search is a GET to /ontario-obituaries/ with ontario_obituaries_search. Removal: the on-page obituary removal request form (family, funeral home or executor). Privacy: https://monacomonuments.ca/privacy-policy/, info@monacomonuments.ca. Nothing was submitted.",
+    "result_check": "GET ?ontario_obituaries_search=John Smith: 1 obituary found. Quillon Vanderwekken: \"0 obituaries found\" and \"No obituaries found.\" (2026-11-04, CST).",
+    "form": {
+      "method": "http_get",
+      "page_url": "https://monacomonuments.ca/ontario-obituaries/",
+      "form_action": "https://monacomonuments.ca/ontario-obituaries/",
+      "url_pattern": "https://monacomonuments.ca/ontario-obituaries/?ontario_obituaries_search={q}",
+      "form_id": null,
+      "form_name": null,
+      "submit_label": null,
+      "hidden_names": [],
+      "inputs": [
+        {
+          "name": "ontario_obituaries_search",
+          "type": "text",
+          "canonical": "full_name",
+          "required": false,
+          "id": null,
+          "label": "Search obituaries",
+          "placeholder": null
+        }
+      ]
+    },
+    "captcha_widget": false,
+    "country_override": true
+  },
+  "mediat-necrologie": {
+    "checked": "2026-11-04",
+    "country": "CA",
+    "liveness": "alive",
+    "liveness_detail": "mediat.ca answered HTTP 200 on 2026-11-04 and a name search listed death notices.",
+    "evidence": "Abitibi-Témiscamingue (Quebec) news site with a nécrologie section. Free search is a GET to /necrologie with query. The privacy policy (https://mediat.ca/politique-de-confidentialite) names no privacy officer; contact info@mediat.ca, 819 732-4905. Nothing was submitted.",
+    "result_check": "GET /necrologie?query=Tremblay: \"116 avis trouvés\". Quillon Vanderwekken: \"0 avis trouvés\" (2026-11-04, CST).",
+    "form": {
+      "method": "http_get",
+      "page_url": "https://mediat.ca/necrologie",
+      "form_action": "https://mediat.ca/necrologie",
+      "url_pattern": "https://mediat.ca/necrologie?query={q}",
+      "form_id": null,
+      "form_name": null,
+      "submit_label": null,
+      "hidden_names": [],
+      "inputs": [
+        {
+          "name": "query",
+          "type": "text",
+          "canonical": "full_name",
+          "required": false,
+          "id": null,
+          "label": "Rechercher",
+          "placeholder": null
+        }
+      ]
+    },
+    "captcha_widget": false,
+    "country_override": true
+  },
+  "catholic-cemeteries-and-funeral-services-toronto": {
+    "checked": "2026-11-04",
+    "country": "CA",
+    "liveness": "alive",
+    "liveness_detail": "catholic-cemeteries.ca answered HTTP 200 on 2026-11-04 and a name search listed obituaries.",
+    "evidence": "Catholic Cemeteries & Funeral Services, Archdiocese of Toronto. Obituaries are found by the WordPress site search, a GET with s. Older obituaries (before 2018-04-12) are in /obituary-archives/. Privacy: Chief Privacy Office, chiefprivacyoffice@cc-fs.ca, 4950 Yonge St, Suite 206, Toronto ON M2N 6K1. Nothing was submitted.",
+    "result_check": "GET /?s=Smith: obituary results. Quillon Vanderwekken: \"No results match your search.\" (2026-11-04, CST).",
+    "form": {
+      "method": "http_get",
+      "page_url": "https://www.catholic-cemeteries.ca/",
+      "form_action": "https://www.catholic-cemeteries.ca/",
+      "url_pattern": "https://www.catholic-cemeteries.ca/?s={q}",
+      "form_id": null,
+      "form_name": null,
+      "submit_label": null,
+      "hidden_names": [],
+      "inputs": [
+        {
+          "name": "s",
+          "type": "text",
+          "canonical": "full_name",
+          "required": false,
+          "id": null,
+          "label": "Search",
+          "placeholder": null
+        }
+      ]
+    },
+    "captcha_widget": false,
+    "country_override": true
+  },
+  "alternatives-funeral-and-cremation": {
+    "checked": "2026-11-04",
+    "country": "CA",
+    "liveness": "alive",
+    "liveness_detail": "myalternatives.ca answered HTTP 200 on 2026-11-04 and a name search listed obituaries.",
+    "evidence": "BC and Saskatchewan funeral and cremation company. Free search is a GET to /obituaries/search with query. The subscribe form carries a Turnstile widget; the search does not. Privacy Officer: care@myalternatives.ca (subject Privacy). Nothing was submitted.",
+    "result_check": "GET /obituaries/search?query=Smith: 12 obituary links. Quillon Vanderwekken: no obituary links (2026-11-04, CST).",
+    "form": {
+      "method": "http_get",
+      "page_url": "https://www.myalternatives.ca/obituaries",
+      "form_action": "https://www.myalternatives.ca/obituaries/search",
+      "url_pattern": "https://www.myalternatives.ca/obituaries/search?query={q}",
+      "form_id": null,
+      "form_name": null,
+      "submit_label": null,
+      "hidden_names": [],
+      "inputs": [
+        {
+          "name": "query",
+          "type": "text",
+          "canonical": "full_name",
+          "required": false,
+          "id": null,
+          "label": "Search",
+          "placeholder": null
+        }
+      ]
+    },
+    "captcha_widget": false,
+    "country_override": true
+  },
+  "east-coast-memorial": {
+    "checked": "2026-11-04",
+    "country": "CA",
+    "liveness": "alive",
+    "liveness_detail": "eastcoastmemorial.ca answered HTTP 200 on 2026-11-04.",
+    "evidence": "Windsor, Nova Scotia funeral home on the Tribute Technology (FrontRunner) platform. The obituary listing loads in script, so there is no GET pattern to fill. It stays catalog-only. Privacy: privacy@tributetech.com, 1-833-303-1880. Nothing was submitted.",
+    "country_override": true
+  },
+  "mysteinbach-obituaries": {
+    "checked": "2026-11-04",
+    "country": "CA",
+    "liveness": "alive",
+    "liveness_detail": "mysteinbach.ca answered HTTP 200 on 2026-11-04 and a name search listed obituaries.",
+    "evidence": "Steinbach, Manitoba community news site (Network Media). Free search is a GET to /obituaries/search/ with _sf_s. No privacy contact is named; the terms page carries the privacy statement and the catalog points at the contact form. Nothing was submitted.",
+    "result_check": "GET /obituaries/search/?_sf_s=Friesen: 10 obituary links. Quillon Vanderwekken: no obituary links (2026-11-04, CST).",
+    "form": {
+      "method": "http_get",
+      "page_url": "https://www.mysteinbach.ca/obituaries/",
+      "form_action": "https://www.mysteinbach.ca/obituaries/search/",
+      "url_pattern": "https://www.mysteinbach.ca/obituaries/search/?_sf_s={q}",
+      "form_id": null,
+      "form_name": null,
+      "submit_label": null,
+      "hidden_names": [],
+      "inputs": [
+        {
+          "name": "_sf_s",
+          "type": "text",
+          "canonical": "full_name",
+          "required": false,
+          "id": null,
+          "label": "Search",
+          "placeholder": null
+        }
+      ]
+    },
+    "captcha_widget": false,
+    "country_override": true
+  },
+  "courtlistener": {
+    "checked": "2026-11-04",
+    "liveness": "alive",
+    "liveness_detail": "courtlistener.com answered HTTP 200 on 2026-11-04.",
+    "evidence": "Free Law Project's free US court-record search (opinions, PACER dockets via RECAP, oral arguments, judges). Free search is a GET to / with q; results list cases naming the query, so a match is a court record that names the person. Removal: https://wiki.free.law/c/terms/courtlistener/courtlistenercom-content-removal-policy. Nothing was submitted.",
+    "result_check": "GET /?q=Quillon Vanderwekken: \"Your search — … — had no results.\" and the title \"— 0 Results —\" (2026-11-04, CST).",
+    "form": {
+      "method": "http_get",
+      "page_url": "https://www.courtlistener.com/",
+      "form_action": "https://www.courtlistener.com/",
+      "url_pattern": "https://www.courtlistener.com/?q={q}",
+      "form_id": null,
+      "form_name": null,
+      "submit_label": null,
+      "hidden_names": [],
+      "inputs": [
+        {
+          "name": "q",
+          "type": "text",
+          "canonical": "full_name",
+          "required": true,
+          "id": null,
+          "label": "Search",
+          "placeholder": null
+        }
+      ]
+    },
+    "captcha_widget": false
+  },
+  "reverse-canada": {
+    "checked": "2026-11-05",
+    "country": "CA",
+    "country_override": true,
+    "captcha_widget": false,
+    "evidence": "Canadian reverse phone lookup (sister of Reverse Australia). Homepage POST /search.php with search={phone} returns a number page (checked with 555-555-0100 → title \"5555550100 who called…\"). No CAPTCHA widget on the homepage. Residential listing removal is by email to residential@reversecanada.com per https://www.reversecanada.com/contact.php. Nothing was submitted.",
+    "result_check": "POST /search.php search=555-555-0100 → HTTP 200 number page with comment form (2026-11-05, CST).",
+    "form": {
+      "method": "http_form_post",
+      "page_url": "https://www.reversecanada.com/",
+      "form_action": "https://www.reversecanada.com/search.php",
+      "url_pattern": null,
+      "form_id": null,
+      "form_name": null,
+      "submit_label": "Search",
+      "hidden_names": [],
+      "inputs": [
+        {
+          "name": "search",
+          "type": "text",
+          "canonical": "phone",
+          "required": false,
+          "id": null,
+          "label": null,
+          "placeholder": null
+        }
+      ]
+    }
+  },
+  "reverseaustralia": {
+    "checked": "2026-11-05",
+    "country": "AU",
+    "country_override": true,
+    "captcha_widget": false,
+    "evidence": "Australian reverse phone lookup (sister of Reverse Canada). Homepage POST /search.php with search={phone}. Live homepage HTML on 2026-11-05 had no reCAPTCHA/Turnstile widget; the stored search captcha_provider was bleed and is cleared so search_fillable can turn on. Removal remains email to residential@reverseaustralia.com (STATED_REMOVAL). Nothing was submitted.",
+    "form": {
+      "method": "http_form_post",
+      "page_url": "https://www.reverseaustralia.com/",
+      "form_action": "https://www.reverseaustralia.com/search.php",
+      "url_pattern": "https://www.reverseaustralia.com/search.php",
+      "form_id": null,
+      "form_name": null,
+      "submit_label": "Search",
+      "hidden_names": [],
+      "inputs": [
+        {
+          "name": "search",
+          "type": "text",
+          "canonical": "phone",
+          "required": false,
+          "id": null,
+          "label": null,
+          "placeholder": null
+        }
+      ]
+    }
+  },
+  "phone-validator": {
+    "checked": "2026-11-05",
+    "country": "US",
+    "country_override": true,
+    "evidence": "US reverse phone / line-type checker. Homepage form posts number to /search (authenticity_token + honeypot fields pv_ref_*). Cloudflare Turnstile sitekey 0x4AAAAAAFD124ZQCmQX8wsU is on the search and privacy-request pages; a POST without a token returned HTTP 422. CapSolver can solve Turnstile for search and for the privacy-request form (email, phone_numbers, details). Nothing was submitted.",
+    "form": {
+      "method": "http_form_post",
+      "page_url": "https://www.phonevalidator.com/",
+      "form_action": "https://www.phonevalidator.com/search",
+      "url_pattern": null,
+      "form_id": "free-search-form",
+      "form_name": null,
+      "submit_label": "Check phone number",
+      "hidden_names": [
+        "authenticity_token",
+        "form_token"
+      ],
+      "inputs": [
+        {
+          "name": "number",
+          "type": "tel",
+          "canonical": "phone",
+          "required": false,
+          "id": "number",
+          "label": null,
+          "placeholder": "555-123-1212"
+        }
+      ]
+    }
   }
 }

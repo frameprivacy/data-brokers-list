@@ -6,9 +6,9 @@ family_id: null
 covers_ids: []
 coverage_evidence_url: null
 lifecycle:
-  status: researching
-  status_reason: Bootstrapped from v1 (research_status partial, automation manual_workflow).
-  updated_at: '2026-10-11'
+  status: deprecated
+  status_reason: Catalog row moved to data/removed-brokers.csv; Canada411 is covered by the canada411 spec and YellowPages.ca by its own row.
+  updated_at: '2026-12-03'
 priority:
   score: 69
   tier: next
