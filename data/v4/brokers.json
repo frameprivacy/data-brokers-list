@@ -1,22 +1,22 @@
 {
  "schema_version": "4.0.0",
- "checked_at": "2026-11-23T15:24:39+00:00",
+ "checked_at": "2026-12-04T05:45:00+00:00",
  "method": "v3 records, with privacy and removal mailboxes on another domain kept as related_domain. Brokers whose loaded pages published no removal channel were crawled again for unfetched same-site opt-out and privacy URLs, then the catalog URL and homepage were opened once in a browser when those pages still showed no form. That recrawl honors robots.txt. A later pass reads the catalog URL and homepage of brokers whose robots.txt had disallowed the research client. A search pass reads homepages whose public search form was missing, including pages robots.txt had disallowed, and stores a name, phone, or address form. Those passes submit no form, no login, and no CAPTCHA. A legal pass re-reads stored privacy and terms text and fetches an unread privacy or terms page when robots.txt allows it. A network pass looks up public DNS and the site certificate, and reads response headers for the removal URL when robots.txt allows it. A later pass adds IPv6, SPF, DMARC, DKIM selectors, CAA, DNSSEC, the address block, certificate dates, RDAP registration, and the removal response's security headers. A captcha pass re-reads the removal URL and the search page for a widget. A browser reads the page when the static HTML has no widget and the page has a removal form, a stored CAPTCHA, or a public search form. A later pass reads the public widget settings, including whether it is a checkbox, an invisible check, or a score. A form pass re-reads stored search and removal forms for labels, limits, autocomplete, the submit button, and hidden field names. A browser opens when the static HTML does not contain the stored fields. Nothing is submitted. A search test then submits one synthetic query on each broker whose search and removal are both fillable, or with --searchable on each broker with a public search. A robots.txt disallow does not stop the test or count against a search; when --robots is set the log only notes it as robots_disallowed. Brokers whose homepage robots.txt disallowed the research client were later opened in a browser, and their liveness is the result of that read. Removal forms are not submitted and CAPTCHAs are not solved. search_test is on every broker. It stores the outcome, status, field names, the first path segment, the page kind, and a result count when the page states one. A loader page is followed to the count endpoint. The response body, record text, and listing URLs are not stored.",
- "broker_count": 851,
+ "broker_count": 859,
  "counts": {
   "with_related_email": 135,
   "with_form": 199,
-  "with_email": 449,
-  "with_extracted_email": 213,
+  "with_email": 451,
+  "with_extracted_email": 215,
   "with_stated_email": 13,
-  "no_channel_remaining": 107,
-  "with_search": 352,
+  "no_channel_remaining": 108,
+  "with_search": 353,
   "with_search_fillable": 336,
-  "search_unscanned": 34,
-  "fully_automatable": 152,
-  "search_tested": 320,
+  "search_unscanned": 36,
+  "fully_automatable": 151,
+  "search_tested": 318,
   "search_results": 40,
-  "search_submitted": 116,
+  "search_submitted": 114,
   "search_no_results": 67,
   "search_unfilled": 10,
   "search_challenge": 70,
@@ -24,27 +24,27 @@
   "search_empty": 67,
   "search_page_results": 55,
   "search_page_loader": 12,
-  "search_page_form": 28,
-  "with_country": 787,
-  "with_region": 483,
-  "with_locality": 363,
+  "search_page_form": 26,
+  "with_country": 790,
+  "with_region": 489,
+  "with_locality": 369,
   "with_removal_action": 154,
-  "shared_removal": 60,
+  "shared_removal": 58,
   "email_verification": 29,
   "id_document": 1,
-  "with_privacy": 639,
+  "with_privacy": 641,
   "with_terms": 396,
   "with_automation_clause": 80,
-  "with_authorized_agent": 145,
-  "with_residency": 583,
+  "with_authorized_agent": 146,
+  "with_residency": 588,
   "sells_personal_information": 4,
   "does_not_sell": 78,
-  "children_not_directed": 39,
-  "with_mx": 573,
-  "with_mail_provider": 417,
+  "children_not_directed": 40,
+  "with_mx": 571,
+  "with_mail_provider": 415,
   "with_cdn": 414,
   "with_tls_org": 36,
-  "removal_offsite": 101,
+  "removal_offsite": 100,
   "with_hsts": 268,
   "with_form_enctype": 213,
   "with_field_detail": 422,
@@ -53,26 +53,26 @@
   "with_submit_label": 249,
   "with_hidden_names": 164,
   "with_ipv6": 261,
-  "with_spf": 513,
-  "with_dmarc": 440,
+  "with_spf": 512,
+  "with_dmarc": 439,
   "dmarc_reject": 119,
-  "with_dkim": 344,
+  "with_dkim": 343,
   "with_caa": 68,
   "with_dnssec": 58,
-  "with_asn": 687,
-  "with_registrar": 554,
-  "with_tls_version": 685,
+  "with_asn": 685,
+  "with_registrar": 552,
+  "with_tls_version": 683,
   "with_http3": 263,
   "with_csp": 177,
   "with_hsts_preload": 116,
-  "removal_captcha": 273,
-  "removal_captcha_sitekey": 158,
+  "removal_captcha": 274,
+  "removal_captcha_sitekey": 159,
   "removal_captcha_checked": 343,
   "search_captcha_widget": 15,
   "search_captcha_sitekey": 6,
   "search_captcha_checked": 327,
-  "captcha_blocks_form": 101,
-  "captcha_email_fallback": 34,
+  "captcha_blocks_form": 102,
+  "captcha_email_fallback": 35,
   "removal_captcha_checkbox": 75,
   "removal_captcha_invisible": 30,
   "removal_captcha_score": 32,
@@ -84,27 +84,27 @@
   "search_captcha_score": 0,
   "removal_blockers": {
    "captcha_form": 67,
-   "generic_inbox": 62,
+   "generic_inbox": 63,
    "phone_postal": 22,
    "portal": 3,
-   "phone": 71,
+   "phone": 72,
    "postal": 7,
    "bot_wall": 25,
-   "fetch_error": 11,
+   "fetch_error": 14,
    "opt_out_gone": 0,
-   "robots": 23,
+   "robots": 26,
    "captcha_no_form": 27,
-   "no_channel": 115
+   "no_channel": 116
   },
-  "lookup_search": 236,
-  "lookup_search_fillable": 225,
+  "lookup_search": 235,
+  "lookup_search_fillable": 224,
   "liveness": {
-   "alive": 727,
+   "alive": 732,
    "blocked": 46,
-   "dead": 18,
-   "error": 11,
+   "dead": 15,
+   "error": 14,
    "opt_out_missing": 1,
-   "robots_disallowed": 48
+   "robots_disallowed": 51
   }
  },
  "brokers": {
@@ -2476,523 +2476,6 @@
     "page_kind": null,
     "result_count": null,
     "checked_at": null
-   }
-  },
-  "freebackgroundchecks-com": {
-   "schema_version": "4.0.0",
-   "id": "freebackgroundchecks-com",
-   "name": "FreeBackgroundChecks.com",
-   "category": "background-checks",
-   "domain": "freebackgroundchecks.com",
-   "checked_at": "2026-10-12T23:17:06+00:00",
-   "liveness": "dead",
-   "liveness_detail": "site offline (checked 2026-10-24): DNS for freebackgroundchecks.com and www.freebackgroundchecks.com still does not resolve (getaddrinfo, 2026-10-24). 1.1.1.1 and 8.8.8.8 returned SERVFAIL with no address. example.com and freebackgroundcheck.org resolved from the same host. An earlier check on 2026-10-19 also returned SERVFAIL.",
-   "homepage": "https://freebackgroundchecks.com/",
-   "logo_url": null,
-   "images": [],
-   "theme_color": null,
-   "languages": [],
-   "legal_name": null,
-   "search": {
-    "available": true,
-    "method": "http_get",
-    "page_url": "https://freebackgroundchecks.com/",
-    "form_action": "https://freebackgroundchecks.com/",
-    "inputs": [
-     {
-      "name": "firstName",
-      "type": "text",
-      "canonical": "first_name",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "e.g. John",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "lastName",
-      "type": "text",
-      "canonical": "last_name",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "e.g. Smith",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "city",
-      "type": "text",
-      "canonical": "city",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": "e.g. Houston",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "state",
-      "type": "select",
-      "canonical": "region",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": null,
-      "options": [
-       "ALL",
-       "AL",
-       "AK",
-       "AZ",
-       "AR",
-       "CA",
-       "CO",
-       "CT",
-       "DE",
-       "DC",
-       "FL",
-       "GA",
-       "HI",
-       "ID",
-       "IL",
-       "IN",
-       "IA",
-       "KS",
-       "KY",
-       "LA",
-       "ME",
-       "MD",
-       "MA",
-       "MI",
-       "MN",
-       "MS",
-       "MO",
-       "MT",
-       "NE",
-       "NV"
-      ],
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     }
-    ],
-    "url_pattern": "https://freebackgroundchecks.com/?firstName={firstName}&lastName={lastName}&city={city}&state={state}",
-    "directory_prefixes": [],
-    "paywall": null,
-    "login_wall": null,
-    "form_meta": {
-     "id": null,
-     "name": null,
-     "autocomplete": null,
-     "novalidate": null,
-     "submit_label": null,
-     "hidden_names": []
-    },
-    "captcha_provider": null,
-    "captcha_sitekey": null,
-    "captcha_checked": false,
-    "captcha_detail": null
-   },
-   "removal": {
-    "url": "https://freebackgroundchecks.com/optout/",
-    "final_url": "https://freebackgroundchecks.com/optout/",
-    "http_status": null,
-    "kinds": [
-     "opt_out"
-    ],
-    "channels": [
-     "web_form"
-    ],
-    "emails": [],
-    "phones": [],
-    "postal_address": null,
-    "portal": null,
-    "form_fields": [
-     {
-      "name": "firstName",
-      "type": "text",
-      "canonical": "first_name",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "First Name *",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "lastName",
-      "type": "text",
-      "canonical": "last_name",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "Last Name *",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "city",
-      "type": "text",
-      "canonical": "city",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": "City *",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "state",
-      "type": "select",
-      "canonical": "region",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "State *",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     }
-    ],
-    "csrf_field_name": null,
-    "requires_profile_url": null,
-    "captcha": {
-     "provider": null,
-     "sitekey": null,
-     "pages": [],
-     "checked": false,
-     "checked_url": null,
-     "detail": null
-    },
-    "consent_vendor": null,
-    "success_text": null,
-    "suppression_not_deletion": null,
-    "processing_days": null,
-    "processing_text": null,
-    "form_action": "https://freebackgroundchecks.com/optout/",
-    "form_method": "http_get",
-    "form_meta": {
-     "id": null,
-     "name": null,
-     "autocomplete": null,
-     "novalidate": null,
-     "submit_label": null,
-     "hidden_names": []
-    }
-   },
-   "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
-   },
-   "legal": {
-    "privacy_policy_url": null,
-    "terms_url": null,
-    "automation_prohibited": null,
-    "automation_clause": null,
-    "residency": [],
-    "authorized_agent": null,
-    "data_categories": [
-     "identifiers"
-    ],
-    "sells_personal_information": null,
-    "sells_clause": null,
-    "children_not_directed": null
-   },
-   "pages": [
-    {
-     "url": "https://freebackgroundchecks.com/",
-     "final_url": null,
-     "status": null,
-     "role": "home",
-     "title": "",
-     "liveness": "robots_disallowed"
-    },
-    {
-     "url": "https://www.freebackgroundchecks.com/",
-     "final_url": null,
-     "status": null,
-     "role": "home",
-     "title": "",
-     "liveness": "robots_disallowed"
-    },
-    {
-     "url": "https://freebackgroundchecks.com/optout/",
-     "final_url": null,
-     "status": null,
-     "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
-    },
-    {
-     "url": "https://freebackgroundchecks.com/optout/",
-     "final_url": "https://freebackgroundchecks.com/optout/",
-     "status": 200,
-     "role": "opt_out",
-     "title": "Freebackgroundchecks Opt Out",
-     "liveness": "alive"
-    }
-   ],
-   "location": {
-    "country": "US",
-    "region": null,
-    "locality": null,
-    "postal_code": null,
-    "street": null,
-    "postal_address": null,
-    "coverage": [
-     "US"
-    ],
-    "search_regions": [
-     "AL",
-     "AK",
-     "AZ",
-     "AR",
-     "CA",
-     "CO",
-     "CT",
-     "DE",
-     "DC",
-     "FL",
-     "GA",
-     "HI",
-     "ID",
-     "IL",
-     "IN",
-     "IA",
-     "KS",
-     "KY",
-     "LA",
-     "ME",
-     "MD",
-     "MA",
-     "MI",
-     "MN",
-     "MS",
-     "MO",
-     "MT",
-     "NE",
-     "NV"
-    ],
-    "sources": [
-     "search_form"
-    ]
-   },
-   "network": {
-    "checked": true,
-    "addresses": [
-     "216.150.1.1"
-    ],
-    "ipv6": [],
-    "cname": null,
-    "mx": [
-     "inbound-smtp.us-east-1.amazonaws.com"
-    ],
-    "mail_provider": "amazon",
-    "spf": null,
-    "dmarc": null,
-    "dkim": [],
-    "nameservers": [
-     "ns-950.awsdns-54.net",
-     "ns-1559.awsdns-02.co.uk",
-     "ns-1265.awsdns-30.org",
-     "ns-407.awsdns-50.com"
-    ],
-    "dns_provider": "amazon",
-    "soa_primary": "ns-407.awsdns-50.com",
-    "caa": [],
-    "dnssec": false,
-    "asn": "16509",
-    "asn_country": "US",
-    "prefix": "216.150.1.0/24",
-    "cdn": null,
-    "server": null,
-    "tls_org": null,
-    "tls_issuer": "Let's Encrypt",
-    "tls_names": [
-     "freebackgroundchecks.com"
-    ],
-    "tls_version": "TLSv1.3",
-    "tls_not_before": "2026-10-05",
-    "tls_not_after": "2027-01-03",
-    "registrar": "GoDaddy.com, LLC",
-    "registered": "2000-02-08",
-    "registration_expires": "2033-02-08",
-    "domain_status": [
-     "client delete prohibited",
-     "client renew prohibited",
-     "client transfer prohibited",
-     "client update prohibited"
-    ]
-   },
-   "request": {
-    "removal_host": "freebackgroundchecks.com",
-    "same_site": true,
-    "https": true,
-    "redirected": false,
-    "redirect_count": null,
-    "form_enctype": null,
-    "content_type": null,
-    "hsts": null,
-    "hsts_max_age": null,
-    "hsts_subdomains": null,
-    "hsts_preload": null,
-    "http_version": null,
-    "http3": null,
-    "frame_options": null,
-    "nosniff": null,
-    "referrer_policy": null,
-    "csp": null,
-    "powered_by": null,
-    "cookie_names": []
-   },
-   "automation": {
-    "search_scanned": true,
-    "search_fillable": true,
-    "search_captcha": false,
-    "search_fields": [
-     "first_name",
-     "last_name",
-     "city",
-     "region"
-    ],
-    "removal_form_fillable": true,
-    "removal_email_usable": false,
-    "removal_fields": [
-     "first_name",
-     "last_name",
-     "city",
-     "region"
-    ],
-    "removal_path": "form",
-    "fully_automatable": true,
-    "usable_emails": [],
-    "search_required": [
-     "first_name",
-     "last_name",
-     "region"
-    ],
-    "removal_required": [
-     "first_name",
-     "last_name",
-     "region"
-    ],
-    "email_verification": null,
-    "id_document": null,
-    "shared_removal_ids": [],
-    "removal_captcha": false,
-    "captcha_blocks_form": false,
-    "captcha_email_fallback": false,
-    "removal_blocker": null
-   },
-   "search_test": {
-    "outcome": "submitted",
-    "http_status": 200,
-    "path_prefix": null,
-    "fields_sent": [
-     "first_name",
-     "last_name",
-     "city",
-     "region"
-    ],
-    "missing": [],
-    "page_kind": "form",
-    "result_count": null,
-    "checked_at": "2026-10-13T20:47:57+00:00"
    }
   },
   "georgia-arrests": {
@@ -59420,9 +58903,9 @@
    "name": "Demyst Data, Ltd",
    "category": "other",
    "domain": "demyst.com",
-   "checked_at": "2026-10-12T23:15:14+00:00",
-   "liveness": "alive",
-   "liveness_detail": "catalog URL loaded",
+   "checked_at": "2026-12-04T05:42:40+00:00",
+   "liveness": "error",
+   "liveness_detail": "catalog URL returned HTTP 500",
    "homepage": "https://demyst.com/",
    "logo_url": "https://www.demyst.com/_next/static/media/DemystLogo.eecb519f.svg",
    "images": [
@@ -59578,25 +59061,12 @@
    "removal": {
     "url": "https://www.demyst.com/privacy-policy",
     "final_url": "https://www.demyst.com/privacy-policy",
-    "http_status": 200,
+    "http_status": 500,
     "kinds": [
      "opt_out"
     ],
-    "channels": [
-     "email"
-    ],
-    "emails": [
-     {
-      "email": "privacy@demystdata.com",
-      "confidence": "related_domain",
-      "source_url": "https://www.demyst.com/privacy-policy"
-     },
-     {
-      "email": "legal@demystdata.com",
-      "confidence": "uncertain",
-      "source_url": "https://demyst.com/terms-and-conditions"
-     }
-    ],
+    "channels": [],
+    "emails": [],
     "phones": [],
     "postal_address": null,
     "portal": null,
@@ -59648,7 +59118,7 @@
     "outcome": "none"
    },
    "legal": {
-    "privacy_policy_url": "https://www.demyst.com/privacy-policy",
+    "privacy_policy_url": "https://demyst.com/blog/vendor-due-diligence-for-data-privacy",
     "terms_url": "https://demyst.com/terms-and-conditions",
     "automation_prohibited": null,
     "automation_clause": null,
@@ -59657,7 +59127,6 @@
     ],
     "authorized_agent": true,
     "data_categories": [
-     "identifiers",
      "internet_activity",
      "employment"
     ],
@@ -59685,34 +59154,34 @@
     {
      "url": "https://www.demyst.com/privacy-policy",
      "final_url": "https://www.demyst.com/privacy-policy",
-     "status": 200,
+     "status": 500,
      "role": "catalog",
-     "title": "Privacy Policy | Demyst",
-     "liveness": "alive"
+     "title": "500: Internal Server Error",
+     "liveness": "error"
     },
     {
      "url": "https://demyst.com/contact",
      "final_url": "https://demyst.com/contact",
-     "status": 200,
+     "status": 500,
      "role": "contact",
-     "title": "Contact us | Demyst",
-     "liveness": "alive"
+     "title": "500: Internal Server Error",
+     "liveness": "error"
     },
     {
      "url": "https://demyst.com/terms-and-conditions",
      "final_url": "https://demyst.com/terms-and-conditions",
-     "status": 200,
+     "status": 500,
      "role": "legal",
-     "title": "Website Use Terms & Conditions | Demyst",
-     "liveness": "alive"
+     "title": "500: Internal Server Error",
+     "liveness": "error"
     },
     {
      "url": "https://demyst.com/app-terms-of-service",
      "final_url": "https://demyst.com/app-terms-of-service",
-     "status": 200,
+     "status": 500,
      "role": "other",
-     "title": "Platform Terms of Use | Demyst",
-     "liveness": "alive"
+     "title": "500: Internal Server Error",
+     "liveness": "error"
     },
     {
      "url": "https://demyst.com/blog/vendor-due-diligence-for-data-privacy",
@@ -59827,13 +59296,11 @@
     "search_captcha": false,
     "search_fields": [],
     "removal_form_fillable": false,
-    "removal_email_usable": true,
+    "removal_email_usable": false,
     "removal_fields": [],
-    "removal_path": "email",
+    "removal_path": null,
     "fully_automatable": false,
-    "usable_emails": [
-     "privacy@demystdata.com"
-    ],
+    "usable_emails": [],
     "search_required": [],
     "removal_required": [],
     "email_verification": null,
@@ -59842,7 +59309,7 @@
     "removal_captcha": true,
     "captcha_blocks_form": false,
     "captcha_email_fallback": false,
-    "removal_blocker": null
+    "removal_blocker": "fetch_error"
    },
    "search_test": {
     "outcome": null,
@@ -60876,7 +60343,7 @@
    "name": "Ekata, Inc.",
    "category": "other",
    "domain": "ekata.com",
-   "checked_at": "2026-10-12T23:15:40+00:00",
+   "checked_at": "2026-12-04T05:42:32+00:00",
    "liveness": "robots_disallowed",
    "liveness_detail": "robots.txt disallows this client",
    "homepage": "https://ekata.com/",
@@ -68805,765 +68272,6 @@
     "page_kind": "form",
     "result_count": null,
     "checked_at": "2026-10-13T20:48:04+00:00"
-   }
-  },
-  "governmentregistry-family": {
-   "schema_version": "4.0.0",
-   "id": "governmentregistry-family",
-   "name": "GovernmentRegistry family",
-   "category": "other",
-   "domain": "govregistry.us",
-   "checked_at": "2026-10-12T23:17:32+00:00",
-   "liveness": "dead",
-   "liveness_detail": "site offline (checked 2026-10-24): govregistry.us and the catalog opt-out host governmentregistry.org did not resolve (getaddrinfo, 2026-10-24). 1.1.1.1 and 8.8.8.8 returned SERVFAIL with no address. example.com resolved from the same host. The row had been marked robots_disallowed from an older crawl.",
-   "homepage": "https://govregistry.us/",
-   "logo_url": null,
-   "images": [],
-   "theme_color": null,
-   "languages": [],
-   "legal_name": null,
-   "search": {
-    "available": null,
-    "method": "unknown",
-    "page_url": null,
-    "form_action": null,
-    "inputs": [],
-    "url_pattern": null,
-    "directory_prefixes": [],
-    "paywall": null,
-    "login_wall": null,
-    "form_meta": {
-     "id": null,
-     "name": null,
-     "autocomplete": null,
-     "novalidate": null,
-     "submit_label": null,
-     "hidden_names": []
-    },
-    "captcha_provider": null,
-    "captcha_sitekey": null,
-    "captcha_checked": null,
-    "captcha_detail": null
-   },
-   "removal": {
-    "url": "https://www.governmentregistry.org/opt-out",
-    "final_url": "https://www.governmentregistry.org/opt-out",
-    "http_status": null,
-    "kinds": [
-     "opt_out"
-    ],
-    "channels": [
-     "web_form"
-    ],
-    "emails": [],
-    "phones": [],
-    "postal_address": null,
-    "portal": null,
-    "form_fields": [
-     {
-      "name": "firstName",
-      "type": "text",
-      "canonical": "first_name",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "First Name *",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "lastName",
-      "type": "text",
-      "canonical": "last_name",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "Last Name *",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "town",
-      "type": "text",
-      "canonical": "city",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": "City *",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "state",
-      "type": "select",
-      "canonical": "region",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "State *",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     }
-    ],
-    "csrf_field_name": null,
-    "requires_profile_url": null,
-    "captcha": {
-     "provider": null,
-     "sitekey": null,
-     "pages": [],
-     "checked": false,
-     "checked_url": null,
-     "detail": null
-    },
-    "consent_vendor": null,
-    "success_text": null,
-    "suppression_not_deletion": null,
-    "processing_days": null,
-    "processing_text": null,
-    "form_action": "https://www.governmentregistry.org/opt-out",
-    "form_method": "http_get",
-    "form_meta": {
-     "id": null,
-     "name": null,
-     "autocomplete": null,
-     "novalidate": null,
-     "submit_label": null,
-     "hidden_names": []
-    }
-   },
-   "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
-   },
-   "legal": {
-    "privacy_policy_url": null,
-    "terms_url": null,
-    "automation_prohibited": null,
-    "automation_clause": null,
-    "residency": [],
-    "authorized_agent": null,
-    "data_categories": [],
-    "sells_personal_information": null,
-    "sells_clause": null,
-    "children_not_directed": null
-   },
-   "pages": [
-    {
-     "url": "https://govregistry.us/",
-     "final_url": null,
-     "status": null,
-     "role": "home",
-     "title": "",
-     "liveness": "dead"
-    },
-    {
-     "url": "https://www.govregistry.us/",
-     "final_url": null,
-     "status": null,
-     "role": "home",
-     "title": "",
-     "liveness": "dead"
-    },
-    {
-     "url": "https://www.governmentregistry.org/opt-out",
-     "final_url": null,
-     "status": null,
-     "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
-    },
-    {
-     "url": "https://www.governmentregistry.org/opt-out",
-     "final_url": "https://www.governmentregistry.org/opt-out",
-     "status": 200,
-     "role": "opt_out",
-     "title": "Opt out of GovernmentRegistry",
-     "liveness": "alive"
-    }
-   ],
-   "location": {
-    "country": "US",
-    "region": null,
-    "locality": null,
-    "postal_code": null,
-    "street": null,
-    "postal_address": null,
-    "coverage": [
-     "US"
-    ],
-    "search_regions": [],
-    "sources": [
-     "domain"
-    ]
-   },
-   "network": {
-    "checked": true,
-    "addresses": [],
-    "ipv6": [],
-    "cname": null,
-    "mx": [],
-    "mail_provider": null,
-    "spf": null,
-    "dmarc": null,
-    "dkim": [],
-    "nameservers": [],
-    "dns_provider": null,
-    "soa_primary": null,
-    "caa": [],
-    "dnssec": null,
-    "asn": null,
-    "asn_country": null,
-    "prefix": null,
-    "cdn": null,
-    "server": null,
-    "tls_org": null,
-    "tls_issuer": null,
-    "tls_names": [],
-    "tls_version": null,
-    "tls_not_before": null,
-    "tls_not_after": null,
-    "registrar": null,
-    "registered": null,
-    "registration_expires": null,
-    "domain_status": []
-   },
-   "request": {
-    "removal_host": "governmentregistry.org",
-    "same_site": false,
-    "https": true,
-    "redirected": false,
-    "redirect_count": null,
-    "form_enctype": null,
-    "content_type": null,
-    "hsts": null,
-    "hsts_max_age": null,
-    "hsts_subdomains": null,
-    "hsts_preload": null,
-    "http_version": null,
-    "http3": null,
-    "frame_options": null,
-    "nosniff": null,
-    "referrer_policy": null,
-    "csp": null,
-    "powered_by": null,
-    "cookie_names": []
-   },
-   "automation": {
-    "search_scanned": false,
-    "search_fillable": false,
-    "search_captcha": false,
-    "search_fields": [],
-    "removal_form_fillable": true,
-    "removal_email_usable": false,
-    "removal_fields": [
-     "first_name",
-     "last_name",
-     "city",
-     "region"
-    ],
-    "removal_path": "form",
-    "fully_automatable": false,
-    "usable_emails": [],
-    "search_required": [],
-    "removal_required": [
-     "first_name",
-     "last_name",
-     "region"
-    ],
-    "email_verification": null,
-    "id_document": null,
-    "shared_removal_ids": [
-     "governmentregistry-org"
-    ],
-    "removal_captcha": false,
-    "captcha_blocks_form": false,
-    "captcha_email_fallback": false,
-    "removal_blocker": null
-   },
-   "search_test": {
-    "outcome": null,
-    "http_status": null,
-    "path_prefix": null,
-    "fields_sent": [],
-    "missing": [],
-    "page_kind": null,
-    "result_count": null,
-    "checked_at": null
-   }
-  },
-  "governmentregistry-org": {
-   "schema_version": "4.0.0",
-   "id": "governmentregistry-org",
-   "name": "GovernmentRegistry.org",
-   "category": "other",
-   "domain": "governmentregistry.org",
-   "checked_at": "2026-10-12T23:17:31+00:00",
-   "liveness": "dead",
-   "liveness_detail": "site offline (checked 2026-10-24): DNS for governmentregistry.org and www.governmentregistry.org still does not resolve (getaddrinfo, 2026-10-24). 1.1.1.1 and 8.8.8.8 returned SERVFAIL with no address. example.com resolved from the same host. An earlier check on 2026-10-19 also returned SERVFAIL.",
-   "homepage": "https://governmentregistry.org/",
-   "logo_url": null,
-   "images": [],
-   "theme_color": null,
-   "languages": [],
-   "legal_name": null,
-   "search": {
-    "available": true,
-    "method": "http_get",
-    "page_url": "https://www.governmentregistry.org/",
-    "form_action": "https://www.governmentregistry.org/",
-    "inputs": [
-     {
-      "name": "firstName",
-      "type": "text",
-      "canonical": "first_name",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "e.g. John",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "lastName",
-      "type": "text",
-      "canonical": "last_name",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "e.g. Smith",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "town",
-      "type": "text",
-      "canonical": "city",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": "e.g. Boston",
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     },
-     {
-      "name": "state",
-      "type": "select",
-      "canonical": "region",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": null,
-      "options": [
-       "All",
-       "AL",
-       "AK",
-       "AZ",
-       "AR",
-       "CA",
-       "CO",
-       "CT",
-       "DE",
-       "DC",
-       "FL",
-       "GA",
-       "HI",
-       "ID",
-       "IL",
-       "IN",
-       "IA",
-       "KS",
-       "KY",
-       "LA",
-       "ME",
-       "MD",
-       "MA",
-       "MI",
-       "MN",
-       "MS",
-       "MO",
-       "MT",
-       "NE",
-       "NV"
-      ],
-      "id": null,
-      "label": null,
-      "inputmode": null,
-      "pattern": null,
-      "minlength": null,
-      "maxlength": null,
-      "min": null,
-      "max": null,
-      "step": null,
-      "accept": null,
-      "multiple": null,
-      "disabled": null,
-      "readonly": null,
-      "checked": null,
-      "value": null
-     }
-    ],
-    "url_pattern": "https://www.governmentregistry.org/?firstName={firstName}&lastName={lastName}&town={town}&state={state}",
-    "directory_prefixes": [],
-    "paywall": null,
-    "login_wall": null,
-    "form_meta": {
-     "id": null,
-     "name": null,
-     "autocomplete": null,
-     "novalidate": null,
-     "submit_label": null,
-     "hidden_names": []
-    },
-    "captcha_provider": null,
-    "captcha_sitekey": null,
-    "captcha_checked": false,
-    "captcha_detail": null
-   },
-   "removal": {
-    "url": "https://www.governmentregistry.org/opt-out",
-    "final_url": null,
-    "http_status": null,
-    "kinds": [
-     "opt_out"
-    ],
-    "channels": [
-     "email"
-    ],
-    "emails": [
-     {
-      "email": "privacy@governmentregistry.org",
-      "confidence": "extracted",
-      "source_url": "https://www.governmentregistry.org/privacy"
-     }
-    ],
-    "phones": [],
-    "postal_address": null,
-    "portal": null,
-    "form_fields": [],
-    "csrf_field_name": null,
-    "requires_profile_url": null,
-    "captcha": {
-     "provider": null,
-     "sitekey": null,
-     "pages": [],
-     "checked": false,
-     "checked_url": null,
-     "detail": null
-    },
-    "consent_vendor": null,
-    "success_text": null,
-    "suppression_not_deletion": null,
-    "processing_days": null,
-    "processing_text": null,
-    "form_action": null,
-    "form_method": null,
-    "form_meta": {
-     "id": null,
-     "name": null,
-     "autocomplete": null,
-     "novalidate": null,
-     "submit_label": null,
-     "hidden_names": []
-    }
-   },
-   "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
-   },
-   "legal": {
-    "privacy_policy_url": "https://www.governmentregistry.org/privacy",
-    "terms_url": null,
-    "automation_prohibited": null,
-    "automation_clause": null,
-    "residency": [],
-    "authorized_agent": null,
-    "data_categories": [
-     "identifiers"
-    ],
-    "sells_personal_information": null,
-    "sells_clause": null,
-    "children_not_directed": null
-   },
-   "pages": [
-    {
-     "url": "https://governmentregistry.org/",
-     "final_url": null,
-     "status": null,
-     "role": "home",
-     "title": "",
-     "liveness": "robots_disallowed"
-    },
-    {
-     "url": "https://www.governmentregistry.org/",
-     "final_url": null,
-     "status": null,
-     "role": "home",
-     "title": "",
-     "liveness": "robots_disallowed"
-    },
-    {
-     "url": "https://www.governmentregistry.org/opt-out",
-     "final_url": null,
-     "status": null,
-     "role": "catalog",
-     "title": "",
-     "liveness": "robots_disallowed"
-    },
-    {
-     "url": "https://governmentregistry.org/privacy",
-     "final_url": "https://www.governmentregistry.org/privacy",
-     "status": 200,
-     "role": "privacy",
-     "title": "GovernmentRegistry.org - Public Records Online'",
-     "liveness": "alive"
-    }
-   ],
-   "location": {
-    "country": "US",
-    "region": null,
-    "locality": null,
-    "postal_code": null,
-    "street": null,
-    "postal_address": null,
-    "coverage": [
-     "US"
-    ],
-    "search_regions": [
-     "AL",
-     "AK",
-     "AZ",
-     "AR",
-     "CA",
-     "CO",
-     "CT",
-     "DE",
-     "DC",
-     "FL",
-     "GA",
-     "HI",
-     "ID",
-     "IL",
-     "IN",
-     "IA",
-     "KS",
-     "KY",
-     "LA",
-     "ME",
-     "MD",
-     "MA",
-     "MI",
-     "MN",
-     "MS",
-     "MO",
-     "MT",
-     "NE",
-     "NV"
-    ],
-    "sources": [
-     "search_form"
-    ]
-   },
-   "network": {
-    "checked": true,
-    "addresses": [
-     "216.150.1.1"
-    ],
-    "ipv6": [],
-    "cname": null,
-    "mx": [
-     "inbound-smtp.us-east-1.amazonaws.com"
-    ],
-    "mail_provider": "amazon",
-    "spf": "v=spf1 include:amazonses.com ~all",
-    "dmarc": "quarantine",
-    "dkim": [
-     "default"
-    ],
-    "nameservers": [
-     "ns-1993.awsdns-57.co.uk",
-     "ns-136.awsdns-17.com",
-     "ns-790.awsdns-34.net",
-     "ns-1112.awsdns-11.org"
-    ],
-    "dns_provider": "amazon",
-    "soa_primary": "ns-136.awsdns-17.com",
-    "caa": [],
-    "dnssec": false,
-    "asn": "16509",
-    "asn_country": "US",
-    "prefix": "216.150.1.0/24",
-    "cdn": null,
-    "server": null,
-    "tls_org": null,
-    "tls_issuer": "Let's Encrypt",
-    "tls_names": [
-     "governmentregistry.org"
-    ],
-    "tls_version": "TLSv1.3",
-    "tls_not_before": "2026-09-04",
-    "tls_not_after": "2026-12-03",
-    "registrar": "GoDaddy.com, LLC",
-    "registered": "2006-11-03",
-    "registration_expires": "2026-11-03",
-    "domain_status": [
-     "client delete prohibited",
-     "client renew prohibited",
-     "client transfer prohibited",
-     "client update prohibited"
-    ]
-   },
-   "request": {
-    "removal_host": "governmentregistry.org",
-    "same_site": true,
-    "https": true,
-    "redirected": null,
-    "redirect_count": null,
-    "form_enctype": null,
-    "content_type": null,
-    "hsts": null,
-    "hsts_max_age": null,
-    "hsts_subdomains": null,
-    "hsts_preload": null,
-    "http_version": null,
-    "http3": null,
-    "frame_options": null,
-    "nosniff": null,
-    "referrer_policy": null,
-    "csp": null,
-    "powered_by": null,
-    "cookie_names": []
-   },
-   "automation": {
-    "search_scanned": true,
-    "search_fillable": true,
-    "search_captcha": false,
-    "search_fields": [
-     "first_name",
-     "last_name",
-     "city",
-     "region"
-    ],
-    "removal_form_fillable": false,
-    "removal_email_usable": true,
-    "removal_fields": [],
-    "removal_path": "email",
-    "fully_automatable": true,
-    "usable_emails": [
-     "privacy@governmentregistry.org"
-    ],
-    "search_required": [
-     "first_name",
-     "last_name",
-     "region"
-    ],
-    "removal_required": [],
-    "email_verification": null,
-    "id_document": null,
-    "shared_removal_ids": [
-     "governmentregistry-family"
-    ],
-    "removal_captcha": false,
-    "captcha_blocks_form": false,
-    "captcha_email_fallback": false,
-    "removal_blocker": null
-   },
-   "search_test": {
-    "outcome": "submitted",
-    "http_status": 200,
-    "path_prefix": null,
-    "fields_sent": [
-     "first_name",
-     "last_name",
-     "city",
-     "region"
-    ],
-    "missing": [],
-    "page_kind": "form",
-    "result_count": null,
-    "checked_at": "2026-10-13T20:48:08+00:00"
    }
   },
   "grayhair-software-llc": {
@@ -126193,7 +124901,7 @@
    "name": "CocoFinder",
    "category": "people-search",
    "domain": "cocofinder.com",
-   "checked_at": "2026-10-12T23:15:24+00:00",
+   "checked_at": "2026-12-04T05:42:39+00:00",
    "liveness": "dead",
    "liveness_detail": "site offline (checked 2026-10-26): cocofinder.com did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://cocofinder.com/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted.",
    "homepage": "https://cocofinder.com/",
@@ -126203,8 +124911,8 @@
    "languages": [],
    "legal_name": null,
    "search": {
-    "available": null,
-    "method": "unknown",
+    "available": false,
+    "method": "none",
     "page_url": null,
     "form_action": null,
     "inputs": [],
@@ -126227,8 +124935,8 @@
    },
    "removal": {
     "url": "https://cocofinder.com/remove-my-info",
-    "final_url": null,
-    "http_status": null,
+    "final_url": "https://cocofinder.com/remove-my-info",
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -126265,7 +124973,7 @@
     }
    },
    "bot_defense": {
-    "vendor": null,
+    "vendor": "cloudflare",
     "outcome": "none"
    },
    "legal": {
@@ -126283,27 +124991,27 @@
    "pages": [
     {
      "url": "https://cocofinder.com/",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://cocofinder.com/",
+     "status": 200,
      "role": "home",
-     "title": "",
-     "liveness": "error"
+     "title": "Temporarily unavailable",
+     "liveness": "alive"
     },
     {
      "url": "https://www.cocofinder.com/",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://cocofinder.com/",
+     "status": 200,
      "role": "home",
-     "title": "",
-     "liveness": "error"
+     "title": "Temporarily unavailable",
+     "liveness": "alive"
     },
     {
      "url": "https://cocofinder.com/remove-my-info",
-     "final_url": null,
-     "status": null,
+     "final_url": "https://cocofinder.com/remove-my-info",
+     "status": 200,
      "role": "catalog",
-     "title": "",
-     "liveness": "error"
+     "title": "Temporarily unavailable",
+     "liveness": "alive"
     }
    ],
    "location": {
@@ -126380,7 +125088,7 @@
     "removal_host": "cocofinder.com",
     "same_site": true,
     "https": true,
-    "redirected": null,
+    "redirected": false,
     "redirect_count": null,
     "form_enctype": null,
     "content_type": null,
@@ -126398,7 +125106,7 @@
     "cookie_names": []
    },
    "automation": {
-    "search_scanned": false,
+    "search_scanned": true,
     "search_fillable": false,
     "search_captcha": false,
     "search_fields": [],
@@ -279750,7 +278458,7 @@
    "name": "InfoFree",
    "category": "marketing",
    "domain": "infofree.com",
-   "checked_at": "2026-10-12T23:18:35+00:00",
+   "checked_at": "2026-12-04T05:42:41+00:00",
    "liveness": "alive",
    "liveness_detail": "catalog URL loaded",
    "homepage": "https://infofree.com/",
@@ -279797,29 +278505,39 @@
      "source_page": "https://www.infofree.com/"
     },
     {
+     "url": "http://ec2-3-144-38-234.us-east-2.compute.amazonaws.com/wp-content/uploads/2021/09/cropped-cropped-Infofree_-Lockup-1024x302.png",
+     "kind": "logo",
+     "source_page": "https://www.infofree.com/"
+    },
+    {
      "url": "https://privacycompliance.biz/wp-content/uploads/2020/01/cropped-check-32x32.jpg",
      "kind": "icon",
-     "source_page": "https://privacycompliance.biz/other-infofree/"
+     "source_page": "https://privacycompliance.biz/"
     },
     {
      "url": "https://privacycompliance.biz/wp-content/uploads/2020/01/cropped-check-192x192.jpg",
      "kind": "icon",
-     "source_page": "https://privacycompliance.biz/other-infofree/"
+     "source_page": "https://privacycompliance.biz/"
     },
     {
      "url": "https://privacycompliance.biz/wp-content/uploads/2020/01/cropped-check-180x180.jpg",
      "kind": "apple_touch_icon",
-     "source_page": "https://privacycompliance.biz/other-infofree/"
+     "source_page": "https://privacycompliance.biz/"
     },
     {
-     "url": "http://privacycompliance.biz/wp-content/uploads/2022/02/infofree-logo-300x100-png.png",
+     "url": "https://privacycompliance.biz/wp-content/uploads/2019/07/databaseUSA-logo-NoTag.png",
      "kind": "og_image",
-     "source_page": "https://privacycompliance.biz/other-infofree/"
+     "source_page": "https://privacycompliance.biz/"
     },
     {
      "url": "https://infofree.com/wp-content/uploads/2023/02/LinkedInProfilePic.png",
      "kind": "og_image",
      "source_page": "https://infofree.com/contact/"
+    },
+    {
+     "url": "http://offers-dev.infofree.com/wp-content/uploads/2023/02/LinkedInProfilePic.png",
+     "kind": "og_image",
+     "source_page": "https://infofree.com/terms-conditions/"
     }
    ],
    "theme_color": null,
@@ -279851,8 +278569,8 @@
     "captcha_detail": null
    },
    "removal": {
-    "url": "https://privacycompliance.biz/other-infofree/",
-    "final_url": "https://privacycompliance.biz/other-infofree/",
+    "url": "https://privacycompliance.biz/",
+    "final_url": "https://privacycompliance.biz/",
     "http_status": 200,
     "kinds": [
      "opt_out"
@@ -279866,6 +278584,16 @@
       "email": "info@infofree.com",
       "confidence": "uncertain",
       "source_url": "https://infofree.com/"
+     },
+     {
+      "email": "infofreecs@infofree.com",
+      "confidence": "uncertain",
+      "source_url": "https://infofree.com/terms-conditions/"
+     },
+     {
+      "email": "help@infofree.com",
+      "confidence": "uncertain",
+      "source_url": "https://infofree.com/terms-conditions/"
      }
     ],
     "phones": [
@@ -279960,12 +278688,20 @@
      "liveness": "alive"
     },
     {
-     "url": "https://privacycompliance.biz/other-infofree/",
-     "final_url": "https://privacycompliance.biz/other-infofree/",
+     "url": "https://privacycompliance.biz/",
+     "final_url": "https://privacycompliance.biz/",
      "status": 200,
      "role": "catalog",
-     "title": "opt-out-other | Infofree.com",
+     "title": "ccpa opt-out | DatabaseUSA.com",
      "liveness": "alive"
+    },
+    {
+     "url": "https://privacycompliance.biz/other-infofree/",
+     "final_url": "https://privacycompliance.biz/other-infofree/",
+     "status": 404,
+     "role": "other",
+     "title": "404 Not Found",
+     "liveness": "dead"
     },
     {
      "url": "https://infofree.com/contact/",
@@ -349817,6 +348553,3198 @@
     "captcha_blocks_form": true,
     "captcha_email_fallback": false,
     "removal_blocker": "captcha_form"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "nuwber": {
+   "schema_version": "4.0.0",
+   "id": "nuwber",
+   "name": "Nuwber",
+   "category": "people-search",
+   "domain": "nuwber.com",
+   "checked_at": "2026-12-04T05:42:34+00:00",
+   "liveness": "robots_disallowed",
+   "liveness_detail": "robots.txt disallows this client",
+   "homepage": "https://nuwber.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": null,
+   "languages": [],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_checked": null,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://nuwber.com/removal/link",
+    "final_url": null,
+    "http_status": null,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": null,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": null,
+    "data_categories": [],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://nuwber.com/",
+     "final_url": null,
+     "status": null,
+     "role": "home",
+     "title": "",
+     "liveness": "robots_disallowed"
+    },
+    {
+     "url": "https://www.nuwber.com/",
+     "final_url": null,
+     "status": null,
+     "role": "home",
+     "title": "",
+     "liveness": "robots_disallowed"
+    },
+    {
+     "url": "https://nuwber.com/removal/link",
+     "final_url": null,
+     "status": null,
+     "role": "catalog",
+     "title": "",
+     "liveness": "robots_disallowed"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": "VA",
+    "locality": "Alexandria",
+    "postal_code": "22314",
+    "street": "700 North Fairfax Street, Suite 614",
+    "postal_address": "700 North Fairfax Street, Suite 614, Alexandria, VA, 22314, US",
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "cppa_registry"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "nuwber.com",
+    "same_site": true,
+    "https": true,
+    "redirected": null,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": false,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "robots"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "radaris": {
+   "schema_version": "4.0.0",
+   "id": "radaris",
+   "name": "Radaris",
+   "category": "people-search",
+   "domain": "radaris.com",
+   "checked_at": "2026-12-04T05:42:37+00:00",
+   "liveness": "robots_disallowed",
+   "liveness_detail": "robots.txt disallows this client",
+   "homepage": "https://radaris.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": null,
+   "languages": [],
+   "legal_name": null,
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": "https://radaris.com/people",
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_checked": null,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://radaris.com/control/privacy",
+    "final_url": null,
+    "http_status": null,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": null,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://radaris.com/privacy-choices",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://radaris.com/",
+     "final_url": null,
+     "status": null,
+     "role": "home",
+     "title": "",
+     "liveness": "robots_disallowed"
+    },
+    {
+     "url": "https://www.radaris.com/",
+     "final_url": null,
+     "status": null,
+     "role": "home",
+     "title": "",
+     "liveness": "robots_disallowed"
+    },
+    {
+     "url": "https://radaris.com/control/privacy",
+     "final_url": null,
+     "status": null,
+     "role": "catalog",
+     "title": "",
+     "liveness": "robots_disallowed"
+    }
+   ],
+   "location": {
+    "country": null,
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [],
+    "search_regions": [],
+    "sources": []
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "radaris.com",
+    "same_site": true,
+    "https": true,
+    "redirected": null,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "robots"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "officialusa": {
+   "schema_version": "4.0.0",
+   "id": "officialusa",
+   "name": "OfficialUSA",
+   "category": "people-search",
+   "domain": "officialusa.com",
+   "checked_at": "2026-12-04T05:42:51+00:00",
+   "liveness": "error",
+   "liveness_detail": "SSLError: HTTPSConnectionPool(host='www.officialusa.com', port=443): Max retries exceeded with url: /opt-out/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+   "homepage": "https://officialusa.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": null,
+   "languages": [],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_checked": null,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://www.officialusa.com/opt-out/",
+    "final_url": null,
+    "http_status": null,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": null,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": null,
+    "data_categories": [],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://officialusa.com/",
+     "final_url": null,
+     "status": null,
+     "role": "home",
+     "title": "",
+     "liveness": "error"
+    },
+    {
+     "url": "https://www.officialusa.com/",
+     "final_url": null,
+     "status": null,
+     "role": "home",
+     "title": "",
+     "liveness": "error"
+    },
+    {
+     "url": "https://www.officialusa.com/opt-out/",
+     "final_url": null,
+     "status": null,
+     "role": "catalog",
+     "title": "",
+     "liveness": "error"
+    }
+   ],
+   "location": {
+    "country": null,
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [],
+    "search_regions": [],
+    "sources": []
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "officialusa.com",
+    "same_site": true,
+    "https": true,
+    "redirected": null,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": false,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "fetch_error"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "clustrmaps": {
+   "schema_version": "4.0.0",
+   "id": "clustrmaps",
+   "name": "ClustrMaps",
+   "category": "people-search",
+   "domain": "clustrmaps.com",
+   "checked_at": "2026-12-04T05:42:33+00:00",
+   "liveness": "error",
+   "liveness_detail": "SSLError: HTTPSConnectionPool(host='clustrmaps.com', port=443): Max retries exceeded with url: /bl/opt-out (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+   "homepage": "https://clustrmaps.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": null,
+   "languages": [],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_checked": null,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://clustrmaps.com/bl/opt-out",
+    "final_url": null,
+    "http_status": null,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": null,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": null,
+    "data_categories": [],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://clustrmaps.com/",
+     "final_url": null,
+     "status": null,
+     "role": "home",
+     "title": "",
+     "liveness": "error"
+    },
+    {
+     "url": "https://www.clustrmaps.com/",
+     "final_url": null,
+     "status": null,
+     "role": "home",
+     "title": "",
+     "liveness": "error"
+    },
+    {
+     "url": "https://clustrmaps.com/bl/opt-out",
+     "final_url": null,
+     "status": null,
+     "role": "catalog",
+     "title": "",
+     "liveness": "error"
+    }
+   ],
+   "location": {
+    "country": null,
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [],
+    "search_regions": [],
+    "sources": []
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "clustrmaps.com",
+    "same_site": true,
+    "https": true,
+    "redirected": null,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": false,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "fetch_error"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "neighbor-report": {
+   "schema_version": "4.0.0",
+   "id": "neighbor-report",
+   "name": "Neighbor.report",
+   "category": "people-search",
+   "domain": "neighbor.report",
+   "checked_at": "2026-12-04T05:42:34+00:00",
+   "liveness": "robots_disallowed",
+   "liveness_detail": "robots.txt disallows this client",
+   "homepage": "https://neighbor.report/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": null,
+   "languages": [],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_checked": null,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://neighbor.report/remove",
+    "final_url": null,
+    "http_status": null,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": null,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": null,
+    "data_categories": [],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://neighbor.report/",
+     "final_url": null,
+     "status": null,
+     "role": "home",
+     "title": "",
+     "liveness": "robots_disallowed"
+    },
+    {
+     "url": "https://www.neighbor.report/",
+     "final_url": null,
+     "status": null,
+     "role": "home",
+     "title": "",
+     "liveness": "robots_disallowed"
+    },
+    {
+     "url": "https://neighbor.report/remove",
+     "final_url": null,
+     "status": null,
+     "role": "catalog",
+     "title": "",
+     "liveness": "robots_disallowed"
+    }
+   ],
+   "location": {
+    "country": null,
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [],
+    "search_regions": [],
+    "sources": []
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "neighbor.report",
+    "same_site": true,
+    "https": true,
+    "redirected": null,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": false,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "robots"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "listgiant-giant-partners": {
+   "schema_version": "4.0.0",
+   "id": "listgiant-giant-partners",
+   "name": "ListGiant (Giant Partners)",
+   "category": "marketing",
+   "domain": "listgiant.com",
+   "checked_at": "2026-12-04T05:42:37+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://listgiant.com/",
+   "logo_url": "https://listgiant.com/wp-content/uploads/2021/02/favicon.png",
+   "images": [
+    {
+     "url": "https://listgiant.com/wp-content/uploads/2021/02/favicon.png",
+     "kind": "icon",
+     "source_page": "https://listgiant.com/"
+    },
+    {
+     "url": "https://listgiant.com/wp-content/uploads/2021/03/listgiant.png",
+     "kind": "og_image",
+     "source_page": "https://listgiant.com/"
+    },
+    {
+     "url": "https://www.listgiant.com/wp-content/uploads/2019/11/listgiant.png",
+     "kind": "og_image",
+     "source_page": "https://listgiant.com/do-not-sell-my-personal-info-all-other-states"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": "LISTGIANT",
+   "search": {
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://listgiant.com/",
+    "form_action": "https://www.listgiant.com/",
+    "inputs": [
+     {
+      "name": "s",
+      "type": "search",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": " Search",
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     },
+     {
+      "name": "my_type",
+      "type": "hidden",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     }
+    ],
+    "url_pattern": "https://www.listgiant.com/?s={s}",
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_checked": null,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://listgiant.com/do-not-sell-my-personal-info-all-other-states",
+    "final_url": "https://listgiant.com/do-not-sell-my-personal-info-all-other-states",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "do_not_sell"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [
+     "800.383.1381"
+    ],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": null,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": 30,
+    "processing_text": "If your record is found in our database, it will be deleted within 30 days of receipt of this form",
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "US-CA"
+    ],
+    "authorized_agent": null,
+    "data_categories": [],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://listgiant.com/",
+     "final_url": "https://listgiant.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Data Lists for Marketing | Leads | Emails | Custom Audiencesstarcheckcrossmenuchevron-down",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.listgiant.com/",
+     "final_url": "https://listgiant.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Data Lists for Marketing | Leads | Emails | Custom Audiencesstarcheckcrossmenuchevron-down",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://listgiant.com/do-not-sell-my-personal-info-all-other-states",
+     "final_url": "https://listgiant.com/do-not-sell-my-personal-info-all-other-states",
+     "status": 200,
+     "role": "catalog",
+     "title": "Do Not Sell My Info - All Other States - LISTGIANTcrossmenuchevron-down",
+     "liveness": "alive"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": "CA",
+    "locality": "Newbury Park",
+    "postal_code": "91320",
+    "street": "1461 Lawrence Dr.",
+    "postal_address": "1461 Lawrence Dr., Newbury Park, CA, 91320, US",
+    "coverage": [
+     "US-CA",
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "cppa_registry"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "listgiant.com",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": true,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "phone"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "truedata": {
+   "schema_version": "4.0.0",
+   "id": "truedata",
+   "name": "TrueData",
+   "category": "marketing",
+   "domain": "truedata.co",
+   "checked_at": "2026-12-04T05:42:40+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://truedata.co/",
+   "logo_url": "https://truedata.co/img/logo.png",
+   "images": [
+    {
+     "url": "https://truedata.co/favicon.ico",
+     "kind": "icon",
+     "source_page": "https://truedata.co/"
+    },
+    {
+     "url": "https://truedata.co/img/favicon.png",
+     "kind": "icon",
+     "source_page": "https://truedata.co/"
+    },
+    {
+     "url": "https://truedata.co/img/apple-touch-icon.png",
+     "kind": "apple_touch_icon",
+     "source_page": "https://truedata.co/"
+    },
+    {
+     "url": "https://truedata.co/img/logo.png",
+     "kind": "logo",
+     "source_page": "https://truedata.co/"
+    },
+    {
+     "url": "https://truedata.co/img/liveramp.png",
+     "kind": "logo",
+     "source_page": "https://truedata.co/"
+    },
+    {
+     "url": "https://truedata.co/img/transunion.png",
+     "kind": "logo",
+     "source_page": "https://truedata.co/"
+    },
+    {
+     "url": "https://truedata.co/img/tradedesk.png",
+     "kind": "logo",
+     "source_page": "https://truedata.co/"
+    },
+    {
+     "url": "https://truedata.co/img/id5.png",
+     "kind": "logo",
+     "source_page": "https://truedata.co/"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": true,
+    "method": "http_form_post",
+    "page_url": "https://truedata.co/",
+    "form_action": "https://truedata.co/server/contact.php",
+    "inputs": [
+     {
+      "name": "name",
+      "type": "text",
+      "canonical": "full_name",
+      "required": true,
+      "autocomplete": "name",
+      "placeholder": null,
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     },
+     {
+      "name": "email",
+      "type": "email",
+      "canonical": "email",
+      "required": true,
+      "autocomplete": "email",
+      "placeholder": null,
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     },
+     {
+      "name": "interest",
+      "type": "select",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null,
+      "options": [
+       "Audience Data",
+       "Curation",
+       "Partnership",
+       "Other"
+      ],
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     },
+     {
+      "name": "message",
+      "type": "text",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": "Tell us briefly about your audience or advertising needs.",
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     },
+     {
+      "name": "website",
+      "type": "text",
+      "canonical": null,
+      "required": false,
+      "autocomplete": "off",
+      "placeholder": null,
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     },
+     {
+      "name": "consent",
+      "type": "checkbox",
+      "canonical": null,
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     }
+    ],
+    "url_pattern": "https://truedata.co/server/contact.php",
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_checked": null,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://truedata.co/opt-out.html",
+    "final_url": "https://truedata.co/opt-out.html",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "do_not_sell"
+    ],
+    "channels": [
+     "web_form",
+     "email"
+    ],
+    "emails": [
+     {
+      "email": "privacy@twinedata.com",
+      "confidence": "related_domain",
+      "source_url": "https://truedata.co/"
+     },
+     {
+      "email": "hello@truedata.co",
+      "confidence": "uncertain",
+      "source_url": "https://truedata.co/"
+     },
+     {
+      "email": "dataprivacy@truedata.co",
+      "confidence": "extracted",
+      "source_url": "https://truedata.co/opt-out.html"
+     }
+    ],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [
+     {
+      "name": "email",
+      "type": "email",
+      "canonical": "email",
+      "required": true,
+      "autocomplete": "email",
+      "placeholder": null,
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     },
+     {
+      "name": "website",
+      "type": "text",
+      "canonical": null,
+      "required": false,
+      "autocomplete": "off",
+      "placeholder": null,
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     }
+    ],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": null,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": "https://truedata.co/server/contact.php",
+    "form_method": "http_form_post",
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "US-CA",
+     "EU"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers",
+     "commercial",
+     "internet_activity"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://truedata.co/",
+     "final_url": "https://truedata.co/",
+     "status": 200,
+     "role": "home",
+     "title": "TrueData — Identity-powered audience data",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.truedata.co/",
+     "final_url": "https://truedata.co/",
+     "status": 200,
+     "role": "home",
+     "title": "TrueData — Identity-powered audience data",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://truedata.co/opt-out.html",
+     "final_url": "https://truedata.co/opt-out.html",
+     "status": 200,
+     "role": "catalog",
+     "title": "Opt-out — TrueData",
+     "liveness": "alive"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": "CA",
+    "locality": "Los Angeles",
+    "postal_code": "90013",
+    "street": "1325 Palmetto St, Suite 108",
+    "postal_address": "1325 Palmetto St, Suite 108, Los Angeles, CA, 90013, US",
+    "coverage": [
+     "US-CA",
+     "EU",
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "cppa_registry"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "truedata.co",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": true,
+    "search_captcha": false,
+    "search_fields": [
+     "full_name",
+     "email"
+    ],
+    "removal_form_fillable": true,
+    "removal_email_usable": true,
+    "removal_fields": [
+     "email"
+    ],
+    "removal_path": "form",
+    "fully_automatable": true,
+    "usable_emails": [
+     "privacy@twinedata.com",
+     "dataprivacy@truedata.co"
+    ],
+    "search_required": [
+     "full_name",
+     "email"
+    ],
+    "removal_required": [
+     "email"
+    ],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": null
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "complete-mailing-lists": {
+   "schema_version": "4.0.0",
+   "id": "complete-mailing-lists",
+   "name": "Complete Mailing Lists",
+   "category": "marketing",
+   "domain": "completemailinglists.com",
+   "checked_at": "2026-12-04T05:42:34+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://www.completemailinglists.com/",
+   "logo_url": "https://www.completemailinglists.com/hs-fs/hubfs/logo.png?width=750&height=150&name=logo.png",
+   "images": [
+    {
+     "url": "https://www.completemailinglists.com/hubfs/Eric%20Woolf.png",
+     "kind": "icon",
+     "source_page": "https://www.completemailinglists.com/"
+    },
+    {
+     "url": "https://www.completemailinglists.com/hs-fs/hubfs/logo.png?width=750&height=150&name=logo.png",
+     "kind": "logo",
+     "source_page": "https://www.completemailinglists.com/"
+    },
+    {
+     "url": "https://www.completemailinglists.com/hs-fs/hubfs/imgi_1_MCNY_logo@2x.png?width=100&height=30&name=imgi_1_MCNY_logo@2x.png",
+     "kind": "logo",
+     "source_page": "https://www.completemailinglists.com/"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_checked": null,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://www.completemailinglists.com/consumer-privacy-request",
+    "final_url": "https://www.completemailinglists.com/consumer-privacy-request",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "do_not_sell"
+    ],
+    "channels": [
+     "email",
+     "phone"
+    ],
+    "emails": [
+     {
+      "email": "info@completemailinglists.com",
+      "confidence": "uncertain",
+      "source_url": "https://www.completemailinglists.com/"
+     }
+    ],
+    "phones": [
+     "(914) 771-6640",
+     "(855) 913-0715"
+    ],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": null,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.completemailinglists.com/consumer-privacy-request",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": true,
+    "data_categories": [
+     "employment"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://completemailinglists.com/",
+     "final_url": "https://www.completemailinglists.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Complete Mailing Lists - Buy Business Mailing Lists | Consumer Mailing Lists | Direct Mail Lists | Email Lists | Telemarketing Lists",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.completemailinglists.com/",
+     "final_url": "https://www.completemailinglists.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Complete Mailing Lists - Buy Business Mailing Lists | Consumer Mailing Lists | Direct Mail Lists | Email Lists | Telemarketing Lists",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.completemailinglists.com/consumer-privacy-request",
+     "final_url": "https://www.completemailinglists.com/consumer-privacy-request",
+     "status": 200,
+     "role": "catalog",
+     "title": "Complete Mailing Lists - Buy Business Mailing Lists | Consumer Mailing Lists | Direct Mail Lists | Email Lists | Telemarketing Lists",
+     "liveness": "alive"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": "NY",
+    "locality": "White Plains",
+    "postal_code": "10601",
+    "street": "190 East Post Rd - 2nd Floor",
+    "postal_address": "190 East Post Rd - 2nd Floor, White Plains, NY, 10601, US",
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "cppa_registry"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "completemailinglists.com",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "generic_inbox"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "growthcode": {
+   "schema_version": "4.0.0",
+   "id": "growthcode",
+   "name": "GrowthCode",
+   "category": "marketing",
+   "domain": "growthcode.io",
+   "checked_at": "2026-12-04T05:42:34+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://www.growthcode.io/",
+   "logo_url": "https://www.growthcode.io/_next/image?url=%2Flogo-full.png&w=384&q=75",
+   "images": [
+    {
+     "url": "https://www.growthcode.io/icon.png?icon.173e8yehiae~~.png",
+     "kind": "icon",
+     "source_page": "https://www.growthcode.io/"
+    },
+    {
+     "url": "https://www.growthcode.io/apple-icon.png?apple-icon.0e3o162arrx62.png",
+     "kind": "apple_touch_icon",
+     "source_page": "https://www.growthcode.io/"
+    },
+    {
+     "url": "https://www.growthcode.io/_next/image?url=%2Flogo-full.png&w=384&q=75",
+     "kind": "logo",
+     "source_page": "https://www.growthcode.io/"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_checked": null,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://www.growthcode.io/do-not-sell",
+    "final_url": "https://www.growthcode.io/do-not-sell",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "do_not_sell"
+    ],
+    "channels": [
+     "email",
+     "phone"
+    ],
+    "emails": [
+     {
+      "email": "delete@growthcode.io",
+      "confidence": "extracted",
+      "source_url": "https://www.growthcode.io/do-not-sell"
+     },
+     {
+      "email": "privacy@growthcode.io",
+      "confidence": "extracted",
+      "source_url": "https://www.growthcode.io/do-not-sell"
+     }
+    ],
+    "phones": [
+     "+1 (607) 414-2633"
+    ],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": null,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": 21,
+    "processing_text": "We process requests and confirm completion within 15 business days",
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "US-CA",
+     "US-TX"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers",
+     "internet_activity"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": true
+   },
+   "pages": [
+    {
+     "url": "https://growthcode.io/",
+     "final_url": "https://www.growthcode.io/",
+     "status": 200,
+     "role": "home",
+     "title": "GrowthCode — Independent signal infrastructure for publishers, platforms, and buyers",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.growthcode.io/",
+     "final_url": "https://www.growthcode.io/",
+     "status": 200,
+     "role": "home",
+     "title": "GrowthCode — Independent signal infrastructure for publishers, platforms, and buyers",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.growthcode.io/do-not-sell",
+     "final_url": "https://www.growthcode.io/do-not-sell",
+     "status": 200,
+     "role": "catalog",
+     "title": "Do Not Sell or Share My Personal Information — GrowthCode | GrowthCode",
+     "liveness": "alive"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": "NY",
+    "locality": "New York",
+    "postal_code": "10128",
+    "street": "47 East 88th Street",
+    "postal_address": "47 East 88th Street, New York, NY, 10128, US",
+    "coverage": [
+     "US-CA",
+     "US-TX",
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "cppa_registry"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "growthcode.io",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": true,
+    "removal_fields": [],
+    "removal_path": "email",
+    "fully_automatable": false,
+    "usable_emails": [
+     "delete@growthcode.io",
+     "privacy@growthcode.io"
+    ],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": null
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "nordic-data-resources": {
+   "schema_version": "4.0.0",
+   "id": "nordic-data-resources",
+   "name": "Nordic Data Resources",
+   "category": "marketing",
+   "domain": "nordicdataresources.com",
+   "checked_at": "2026-12-04T05:42:38+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://nordicdataresources.com/",
+   "logo_url": "https://nordicdataresources.com/images/logos/index-exchange.jpg",
+   "images": [
+    {
+     "url": "https://nordicdataresources.com/images/favicon/favicon.ico",
+     "kind": "icon",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/favicon/favicon-16x16.png",
+     "kind": "icon",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/favicon/favicon-32x32.png",
+     "kind": "icon",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/favicon/apple-touch-icon.png",
+     "kind": "apple_touch_icon",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/hero-city.jpg",
+     "kind": "og_image",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/index-exchange.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/openx.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/matterkind.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/adform.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/equativ.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/pubmatic.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/publicis.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/bidtheatre.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/images/logos/thetradedesk.jpg",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://nordicdataresources.com/linkedin-logo.png",
+     "kind": "logo",
+     "source_page": "https://nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/favicon/favicon.ico",
+     "kind": "icon",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/favicon/favicon-16x16.png",
+     "kind": "icon",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/favicon/favicon-32x32.png",
+     "kind": "icon",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/favicon/apple-touch-icon.png",
+     "kind": "apple_touch_icon",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/hero-city.jpg",
+     "kind": "og_image",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/logos/index-exchange.jpg",
+     "kind": "logo",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/logos/openx.jpg",
+     "kind": "logo",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/logos/matterkind.jpg",
+     "kind": "logo",
+     "source_page": "https://www.nordicdataresources.com/"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/images/logos/adform.jpg",
+     "kind": "logo",
+     "source_page": "https://www.nordicdataresources.com/"
+    }
+   ],
+   "theme_color": "#0d3b2b",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://nordicdataresources.com/",
+    "form_action": "https://nordicdataresources.com/",
+    "inputs": [
+     {
+      "name": "firstName",
+      "type": "text",
+      "canonical": "first_name",
+      "required": false,
+      "autocomplete": "given-name",
+      "placeholder": null,
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     },
+     {
+      "name": "lastName",
+      "type": "text",
+      "canonical": "last_name",
+      "required": false,
+      "autocomplete": "family-name",
+      "placeholder": null,
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     },
+     {
+      "name": "company",
+      "type": "text",
+      "canonical": null,
+      "required": false,
+      "autocomplete": "organization",
+      "placeholder": null,
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     },
+     {
+      "name": "email",
+      "type": "email",
+      "canonical": "email",
+      "required": false,
+      "autocomplete": "email",
+      "placeholder": "name@company.com",
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     },
+     {
+      "name": "consent",
+      "type": "checkbox",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     }
+    ],
+    "url_pattern": "https://nordicdataresources.com/?firstName={firstName}&lastName={lastName}&company={company}&email={email}&consent={consent}",
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_checked": null,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://www.nordicdataresources.com/opt-out/",
+    "final_url": "https://www.nordicdataresources.com/opt-out/",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "do_not_sell"
+    ],
+    "channels": [
+     "web_form",
+     "email"
+    ],
+    "emails": [
+     {
+      "email": "privacy@nordicdataresources.com",
+      "confidence": "extracted",
+      "source_url": "https://www.nordicdataresources.com/opt-out/"
+     }
+    ],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [
+     {
+      "name": "email-input",
+      "type": "email",
+      "canonical": "email",
+      "required": false,
+      "autocomplete": "email",
+      "placeholder": "E-mail",
+      "id": null,
+      "label": null,
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": null,
+      "disabled": null,
+      "readonly": null,
+      "checked": null,
+      "value": null
+     }
+    ],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": "custom",
+     "sitekey": "0x4AAAAAAFbOpHQozsn5cxBE",
+     "pages": [
+      "https://nordicdataresources.com/",
+      "https://www.nordicdataresources.com/",
+      "https://www.nordicdataresources.com/opt-out/"
+     ],
+     "checked": null,
+     "checked_url": null,
+     "detail": {
+      "mode": null,
+      "invisible": null,
+      "size": null,
+      "theme": null,
+      "action": null,
+      "badge": null,
+      "language": null,
+      "appearance": null,
+      "enterprise": null,
+      "api_domain": null,
+      "script_path": null,
+      "token_field": null,
+      "callback": null
+     }
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": "https://www.nordicdataresources.com/opt-out/",
+    "form_method": "http_get",
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "EU"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers",
+     "internet_activity"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://nordicdataresources.com/",
+     "final_url": "https://nordicdataresources.com/",
+     "status": 200,
+     "role": "home",
+     "title": "NDR — Nordic Data Resources · High-Precision Audience Intelligence",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/",
+     "final_url": "https://www.nordicdataresources.com/",
+     "status": 200,
+     "role": "home",
+     "title": "NDR — Nordic Data Resources · High-Precision Audience Intelligence",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.nordicdataresources.com/opt-out/",
+     "final_url": "https://www.nordicdataresources.com/opt-out/",
+     "status": 200,
+     "role": "catalog",
+     "title": "Opt-Out — NDR",
+     "liveness": "alive"
+    }
+   ],
+   "location": {
+    "country": "NO",
+    "region": "Oslo",
+    "locality": "Hønefoss",
+    "postal_code": "3511",
+    "street": "Hvervenmoveien 49",
+    "postal_address": "Hvervenmoveien 49, Hønefoss, Oslo, 3511, NO",
+    "coverage": [
+     "EU",
+     "NO"
+    ],
+    "search_regions": [],
+    "sources": [
+     "cppa_registry"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "nordicdataresources.com",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": false,
+    "search_captcha": true,
+    "search_fields": [
+     "first_name",
+     "last_name",
+     "email"
+    ],
+    "removal_form_fillable": false,
+    "removal_email_usable": true,
+    "removal_fields": [
+     "email"
+    ],
+    "removal_path": "email",
+    "fully_automatable": false,
+    "usable_emails": [
+     "privacy@nordicdataresources.com"
+    ],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": true,
+    "captcha_blocks_form": true,
+    "captcha_email_fallback": true,
+    "removal_blocker": null
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "urban-vpn-urban-cyber-security": {
+   "schema_version": "4.0.0",
+   "id": "urban-vpn-urban-cyber-security",
+   "name": "Urban VPN (Urban Cyber Security)",
+   "category": "other",
+   "domain": "urban-vpn.com",
+   "checked_at": "2026-12-04T05:42:42+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL loaded",
+   "homepage": "https://www.urban-vpn.com/",
+   "logo_url": "https://www.urban-vpn.com/wp-content/uploads/2025/04/chrome-1.svg",
+   "images": [
+    {
+     "url": "https://www.urban-vpn.com/wp-content/themes/urbanvpn/images/favicon/favicon.png",
+     "kind": "icon",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/themes/urbanvpn/images/favicon/favicon.svg",
+     "kind": "icon",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/themes/urbanvpn/images/favicon/favicon.ico",
+     "kind": "icon",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/themes/urbanvpn/images/favicon/apple-touch-icon.png",
+     "kind": "apple_touch_icon",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/uploads/2023/02/logo.svg",
+     "kind": "json_ld",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/uploads/2025/04/chrome-1.svg",
+     "kind": "logo",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/uploads/2025/01/read_write_web_logo-1.svg",
+     "kind": "logo",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/uploads/2025/04/logo-1.png",
+     "kind": "logo",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/uploads/2025/04/menu-chrome-2.svg",
+     "kind": "logo",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/uploads/2025/04/vector.svg",
+     "kind": "logo",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/uploads/2025/04/chrome.svg",
+     "kind": "logo",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/uploads/2025/04/group-1.svg",
+     "kind": "logo",
+     "source_page": "https://www.urban-vpn.com/"
+    },
+    {
+     "url": "https://www.urban-vpn.com/wp-content/uploads/2025/04/xmlid_197_.svg",
+     "kind": "logo",
+     "source_page": "https://www.urban-vpn.com/"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": "| Urban VPN",
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_checked": null,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://www.urban-vpn.com/about-us/privacy/",
+    "final_url": "https://www.urban-vpn.com/about-us/privacy/",
+    "http_status": 200,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": null,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.urban-vpn.com/about-us/privacy/",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "US-CA",
+     "US",
+     "GB"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://urban-vpn.com/",
+     "final_url": "https://www.urban-vpn.com/",
+     "status": 200,
+     "role": "home",
+     "title": "The Only FREE Premium VPN | Get The Best Free VPN | UrbanVPN",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.urban-vpn.com/",
+     "final_url": "https://www.urban-vpn.com/",
+     "status": 200,
+     "role": "home",
+     "title": "The Only FREE Premium VPN | Get The Best Free VPN | UrbanVPN",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.urban-vpn.com/about-us/privacy/",
+     "final_url": "https://www.urban-vpn.com/about-us/privacy/",
+     "status": 200,
+     "role": "catalog",
+     "title": "Privacy Policy | Urban VPN",
+     "liveness": "alive"
+    }
+   ],
+   "location": {
+    "country": null,
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US-CA",
+     "US",
+     "GB"
+    ],
+    "search_regions": [],
+    "sources": []
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "urban-vpn.com",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "no_channel"
    },
    "search_test": {
     "outcome": null,

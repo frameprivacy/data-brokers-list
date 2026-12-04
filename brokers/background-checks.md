@@ -2,7 +2,7 @@
 
 Background-check brands and arrest-record portals. A removal here does not erase the government record underneath it.
 
-69 entries. Link responses were checked on 2026-10-01 unless a note says otherwise.
+68 entries. Link responses were checked on 2026-10-01 unless a note says otherwise.
 
 | Broker | Opt-out / privacy URL | Notes |
 | --- | --- | --- |
@@ -21,7 +21,6 @@ Background-check brands and arrest-record portals. A removal here does not erase
 | FindMugshots | https://www.findmugshots.com/optout | Opt-out page, linked as "Do Not Sell My Info" on the homepage. The old path /google_remove.php returned HTTP 404 on 2026-10-28 and this page answered HTTP 200. No request was submitted. |
 | Florida Arrests | https://www.flarrests.org/request-portal | Arrests.org request portal for this state site. The portal URL was responding on 2026-10-01. |
 | FreeBackgroundCheck.org | https://www.freebackgroundcheck.org/ | Published privacy-request URL is the site root. Confirm a request form is on the page before sending information. 'Your Privacy Choices' web form + CAPTCHA + email confirmation. Checked 2026-11-03: the site answered HTTP 200 again (title "Free Background Check .org \| Free Background Checks Available"). It had closed every connection on 2026-10-26. |
-| FreeBackgroundChecks.com | https://freebackgroundchecks.com/optout/ | Opt-out or consumer privacy-request page. Email: privacy@freebackgroundchecks.com. Automated check on 2026-10-01 got HTTP 429. Checked 2026-10-24: freebackgroundchecks.com does not resolve (getaddrinfo failed; 1.1.1.1 and 8.8.8.8 returned SERVFAIL). example.com resolved from the same host. Checked 2026-11-03: freebackgroundchecks.com still does not resolve in DNS. The site looks offline. |
 | Georgia Arrests | https://www.georgiaarrests.org/request-portal | Arrests.org request portal for this state site. The portal URL was responding on 2026-10-01. |
 | Hawaii Arrests | https://www.hawaiiarrests.org/request-portal | Arrests.org request portal for this state site. The portal URL was responding on 2026-10-01. |
 | Idaho Arrests | https://www.idahoarrests.org/request-portal | Arrests.org request portal for this state site. The portal URL was responding on 2026-10-01. |
@@ -44,7 +43,7 @@ Background-check brands and arrest-record portals. A removal here does not erase
 | Missouri Arrests | https://www.missouriarrests.org/request-portal | Arrests.org request portal for this state site. The portal URL was responding on 2026-10-01. |
 | Montana Arrests | https://www.montanaarrests.org/request-portal | Arrests.org request portal for this state site. The portal URL was responding on 2026-10-01. |
 | MugshotLook | https://www.mugshotlook.com | Published privacy-request URL is the site root. Confirm a request form is on the page before sending information. Online form + email verification. |
-| Mugshots.com | https://mugshots.com/record-maintenance | Arrest-record and booking-photo database that calls itself a news organization. Records name the arrested person and give the booking state. Free search is a GET to /search.html with q. Checked 2026-10-24: q=John Smith: "John Smith ( 28843 results)". q=Alder Northwind: "No exact matches." The record maintenance page says it does not charge to remove or update records. It removes a record after an expungement, seal, no-information, record restriction, identity theft or death, sent as court documentation to mugshots.com1@gmail.com with the Mugshots.com ID. No terms page was found (/terms.html returned 404). No request was submitted. |
+| Mugshots.com | https://mugshots.com/record-maintenance | Arrest-record and booking-photo database that calls itself a news organization. Records name the arrested person and give the booking state. Free search is a GET to /search.html with q. Checked 2026-10-24: q=John Smith: "John Smith ( 28843 results)". q=Alder Northwind: "No exact matches." The record maintenance page says it does not charge to remove or update records. It removes a record after an expungement, seal, no-information, record restriction, identity theft or death, sent as court documentation to mugshots.com1@gmail.com with the Mugshots.com ID. No terms page was found (/terms.html returned 404). No request was submitted. Checked 2026-12-03: mugshots.com closed TLS connections from one network and returned HTTP 500 to another. Confirm in a browser. |
 | Nebraska Arrests | https://infotracer.com/do-not-sell-share-my-personal-information/ | Name search on this site has no CAPTCHA. Removal is the InfoTracer opt-out. Email: privacy@infotracer.com. Checked 2026-10-13. No search was submitted. |
 | Nevada Arrests | https://www.nevadaarrests.org/the-privacy-request-portal/ | Opt-out or consumer privacy-request page. |
 | New Hampshire Arrests | https://www.nharrests.org/request-portal | Arrests.org request portal for this state site. The portal URL was responding on 2026-10-01. |

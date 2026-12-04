@@ -6,7 +6,7 @@ anywho-intelius-peopleconnect,,instantcheckmate-peopleconnect|intelius-peoplecon
 beenverified,,,draft,47,research,,,,,voluntary,browser,,phone|email|city|region,,,,web_form,https://www.beenverified.com/app/optout/search,,,,,,,,,unknown,,,,,,14,30,,4,2000,,,challenge_page,,,,,2026-10-01
 california-drop,,,researching,85,launch,,,,,ccpa_delete|ccpa_opt_out,broker_confirmation_only,,,,,,drop,https://privacy.ca.gov/drop/,,,,,,false,,,unknown,,,,90,,92,30,,4,2000,,,challenge_page,,,,,2026-10-01
 canada411,,,researching,80,launch,,,,,voluntary,http_get,,,,,,web_form,https://www.canada411.ca/help.html?key=faq,,,,,false,false,,full_name|email|phone,unknown,,,,,,14,30,,4,2000,,,,,,,,2026-10-01
-canada411-yellow-pages-canada,,,researching,69,next,,,,,voluntary,none,,,,,,email,,phone,privacy@yp.ca,none,,,false,,,unknown,,,,,,14,30,,4,2000,,,,,,,,2026-10-01
+canada411-yellow-pages-canada,,,deprecated,69,next,,,,,voluntary,none,,,,,,email,,phone,privacy@yp.ca,none,,,false,,,unknown,,,,,,14,30,,4,2000,,,,,,,,2026-10-01
 checkpeople,,,researching,92,launch,,,,,voluntary,http_get,,full_name|city|region|phone,,,,web_form,https://checkpeople.com/opt-out,email,support@checkpeople.com,,,false,false,,email,unknown,,,,,,14,30,,4,2000,,,,,,,,2026-10-01
 cocofinder,,,researching,85,launch,,,,,voluntary,http_get,,,,,,web_form,https://cocofinder.com/remove-my-info,email,support@cocofinder.com,,,false,false,,phone,unknown,,,,,,14,30,,4,2000,,,,,,,,2026-10-01
 cyberbackgroundchecks,,,draft,40,research,,,,,voluntary,none,,,,,,web_form,https://www.cyberbackgroundchecks.com/removal,,,,,,,,,unknown,,,,,,14,30,,4,2000,,,challenge_page,,,,,2026-10-01
@@ -26,7 +26,7 @@ mylife,,,draft,45,research,,,,,voluntary,none,,,,,,web_form,https://www.mylife.c
 numlookup,,,researching,78,launch,,,,,voluntary,http_get,,phone|full_name|city|region,,,,web_form,https://www.numlookup.com/opt_out,phone,,,,false,,,,unknown,,,,,,14,30,,4,2000,,,,,,,,2026-10-01
 nuwber,,,draft,42,research,,,,,voluntary,none,,,,,,web_form,https://nuwber.com/removal/link,,,,,,,,,unknown,,,,,,14,30,,4,2000,,,hard_block,,,,,2026-10-01
 optoutprescreen-experian-equifax-transunion-innovis,,,researching,70,next,,,,,voluntary,none,,,,,,web_form,https://www.optoutprescreen.com/,postal_mail,,,,false,,,,unknown,,,,,,14,30,,4,2000,,,hard_block,,,,,2026-10-01
-peekyou,,,researching,59,next,,,,,voluntary,none,,,,,,web_form,https://www.peekyou.com/about/contact/optout/,email,support@atlas.net,,,,,,,unknown,,,,,,14,30,,4,2000,,,,,,,,2026-10-01
+peekyou,,,defunct,59,next,,,,,voluntary,none,,,,,,web_form,https://www.peekyou.com/about/contact/optout/,email,support@atlas.net,,,,,,,unknown,,,,,,14,30,,4,2000,,,,,,,,2026-10-01
 people-data-labs-inc,,,researching,50,next,,,,,voluntary,none,,,,,,web_form,https://privacy.peopledatalabs.com/policies?name=privacy-center#people-data-labs-privacy-center,,,,,,,,,unknown,,,,,,14,30,,4,2000,,,,,,,,2026-10-01
 peoplefinders-confi-chek,,,draft,42,research,,,,,voluntary,none,,,,,,web_form,https://www.peoplefinders.com/opt-out,,,,,,,,,unknown,,,,,,14,30,,4,2000,,,challenge_page,,,,,2026-10-01
 peoplesearchnow,,,draft,39,research,,,,,voluntary,none,,,,,,web_form,https://www.peoplesearchnow.com/opt-out,,,,,,,,,unknown,,,,,,14,30,,4,2000,,,challenge_page,,,,,2026-10-01

@@ -6,7 +6,6 @@ california-arrests,California Arrests,californiaarrests.org,alive,https://www.ca
 colorado-arrests,Colorado Arrests,coloradoarrests.org,alive,https://www.coloradoarrests.org/wp-content/uploads/2017/12/favicon_0.ico,http_get,https://www.coloradoarrests.org/,https://www.coloradoarrests.org/request-portal,,,turnstile,cloudflare
 findmugshots,FindMugshots,findmugshots.com,alive,https://www.findmugshots.com/_next/static/media/fm_logo.0520696b.svg,none,,https://www.findmugshots.com/optout,,,,
 florida-arrests,Florida Arrests,flarrests.org,alive,https://www.flarrests.org/wp-content/uploads/2017/12/favicon_0.ico,http_get,https://www.flarrests.org/,https://www.flarrests.org/request-portal/,phone,,turnstile,cloudflare
-freebackgroundchecks-com,FreeBackgroundChecks.com,freebackgroundchecks.com,robots_disallowed,,unknown,,https://freebackgroundchecks.com/optout/,,,,
 georgia-arrests,Georgia Arrests,georgiaarrests.org,alive,https://www.georgiaarrests.org/wp-content/uploads/2017/12/favicon_0.ico,http_get,https://www.georgiaarrests.org/,https://www.georgiaarrests.org/request-portal/,,,turnstile,cloudflare
 hawaii-arrests,Hawaii Arrests,hawaiiarrests.org,alive,https://www.hawaiiarrests.org/wp-content/uploads/2017/12/favicon_0.ico,http_get,https://www.hawaiiarrests.org/,https://www.hawaiiarrests.org/request-portal/,phone,,turnstile,
 idaho-arrests,Idaho Arrests,idahoarrests.org,alive,https://www.idahoarrests.org/wp-content/uploads/2024/10/cropped-logo.jpeg,http_get,https://www.idahoarrests.org/,https://www.idahoarrests.org/request-portal/,,,,
@@ -152,7 +151,7 @@ deep-root-analytics-llc,"Deep Root Analytics, LLC",deeprootanalytics.com,alive,,
 definitive-healthcare-llc,Definitive Healthcare LLC,definitivehc.com,alive,https://www.definitivehc.com/sites/default/files/logo/DFHC-logo-k.svg,http_get,https://www.definitivehc.com,https://www.definitivehc.com/privacy-center,email;phone,privacy@definitivehc.com,,
 delivr-ai-inc,Delivr.ai Inc,dsrp.pii.ai,robots_disallowed,,unknown,,https://dsrp.pii.ai/p/7886d230-6f28-42d6-ba95-7d141f0a6520/submit.html,,,,
 demand-science-us-llc,"Demand Science US, LLC",demandscience.com,alive,https://demandscience.com/wp-content/uploads/2022/05/whote-logo.svg,none,,https://demandscience.com/privacy-policy/,web_form;phone,,,
-demyst-data-ltd,"Demyst Data, Ltd",demyst.com,alive,https://www.demyst.com/_next/static/media/DemystLogo.eecb519f.svg,none,,https://www.demyst.com/privacy-policy,email,privacy@demystdata.com,recaptcha_v2,
+demyst-data-ltd,"Demyst Data, Ltd",demyst.com,error,https://www.demyst.com/_next/static/media/DemystLogo.eecb519f.svg,none,,https://www.demyst.com/privacy-policy,,,recaptcha_v2,
 digital-media-solutions-llc,"Digital Media Solutions, LLC",dmsunsub.io,alive,https://dms-privacy.my.onetrust.com/webform/506f8b15-11ff-4f18-95fa-48ff903e623f/favicon-v2.ico,unknown,,https://dms-privacy.my.onetrust.com/webform/506f8b15-11ff-4f18-95fa-48ff903e623f/4268d0f0-bd98-4afb-b33a-a7a922ae182a,,,,
 dobsearch,DOBSearch,dobsearch.com,alive,https://www.dobsearch.com/wp-content/uploads/2022/01/DOBSearch.png,http_get,https://www.dobsearch.com/,https://www.dobsearch.com/privacy-policy/,web_form,,recaptcha_v2,
 dstillery-inc,"Dstillery, Inc",dstillery.com,alive,https://dstillery.com/wp-content/uploads/2026/01/keynes_white.webp,http_get,https://dstillery.com/,https://dstillery.com/privacy-policy/,email;phone;official_portal,privacy@dstillery.com,,
@@ -175,8 +174,6 @@ foursquare-labs-inc,"Foursquare Labs, Inc.",location.foursquare.com,alive,https:
 getemail-io,GetEmail.io,getemail.io,robots_disallowed,,unknown,,https://getemail.io/privacy_policy/,,,,
 getemails-llc,GetEmails LLC,retention.com,alive,https://retention.com/_astro/retention-logo.Digb0mb6.svg,none,,https://www.retention.com/article-update-privacy-policy/,email;phone,support@retention.com,recaptcha_v2,
 glad-i-know,Glad I Know,gladiknow.com,robots_disallowed,,unknown,,https://gladiknow.com/opt-out,,,,
-governmentregistry-family,GovernmentRegistry family,govregistry.us,robots_disallowed,,unknown,,https://www.governmentregistry.org/opt-out,,,,
-governmentregistry-org,GovernmentRegistry.org,governmentregistry.org,robots_disallowed,,unknown,,https://www.governmentregistry.org/opt-out,,,,
 grayhair-software-llc,GrayHair Software LLC,grayhairsoftware.com,alive,https://grayhairsoftware.com/wp-content/uploads/2025/01/logo-e1736346504515.png,none,,https://grayhairsoftware.com/privacy-policy/,email;phone,engage@grayhairsoftware.com,,
 great-lakes-list-inc,"Great Lakes List, Inc.",greatlakeslists.com,alive,https://greatlakeslists.com/assets/logo-CS89iyKV.svg,none,,https://greatlakeslists.com/privacy-policy,,,,
 guidestar-direct-corp,"Guidestar Direct, Corp.",carneydirect.com,alive,https://www.carneydirect.com/wp-content/uploads/2018/04/carney_logo-300x69.png,none,,https://www.carneydirect.com/privacy-policy/,email;phone,privacy@carneydirect.com,,
@@ -314,7 +311,7 @@ beenverified,BeenVerified,beenverified.com,robots_disallowed,https://www.beenver
 bumper-beenverified-family,Bumper (BeenVerified family),bumper.com,robots_disallowed,https://www.bumper.com/content-assets/images/bumper-logo.svg,none,,https://www.beenverified.com/app/optout/search,postal_mail;phone,,recaptcha_v2,cloudflare
 checkpeople,CheckPeople,checkpeople.com,robots_disallowed,,unknown,,https://checkpeople.com/opt-out,,,,
 classmates-com,Classmates.com,classmates.com,blocked,,http_form_post,https://www.classmates.com/,https://www.classmates.com/about/privacy#p-8,,,,cloudflare
-cocofinder,CocoFinder,cocofinder.com,error,,unknown,,https://cocofinder.com/remove-my-info,,,,
+cocofinder,CocoFinder,cocofinder.com,alive,,none,,https://cocofinder.com/remove-my-info,,,,cloudflare
 cocofinder-net,CocoFinder.net,cocofinder.net,error,,unknown,,https://cocofinder.net/remove-my-info,,,,
 criminal-com-truthfinder,Criminal.com (TruthFinder),criminal.com,alive,https://criminal.com/criminal-logo.png,http_get,https://criminal.com/,https://app.truthfinder.com/privacy-center/,email,feedback@criminal.com,recaptcha_v2,
 criminalrecords-com-intelius,CriminalRecords.com (Intelius),criminalrecords.com,alive,https://static2.intelius.com/favicons/apple-touch-icon.png,http_get,https://www.criminalrecords.com/,https://app.intelius.com/privacy-center/,,,,
@@ -658,7 +655,7 @@ fastbase,Fastbase,fastbase.com,alive,https://www.fastbase.com/assets_leads_navig
 finalscout,FinalScout,finalscout.com,alive,https://finalscout.com/public/icons/logo-text.png,none,,https://finalscout.com/do-not-sell-my-info,web_form;email;phone,privacy@finalscout.com,turnstile,
 firmfuel,FirmFuel,firmfuel.com,alive,https://firmfuel.com/wp-content/uploads/2023/06/FirmFuel-Logo-2-325x100.png,none,,https://firmfuel.com/privacy-policy/,email;phone,privacy@benefitsbunny.com,recaptcha_v2,
 getprospect,GetProspect,getprospect.com,alive,https://getprospect.com/_next/image?url=https%3A%2F%2Fstatic.getprospect.com%2Fstrapi%2Flogo_a173dc14a2.png&w=32&q=90,http_get,https://getprospect.com/,https://getprospect.com/privacy,email,dima@getprospect.com,turnstile,
-infofree,InfoFree,infofree.com,alive,https://infofree.com/wp-content/uploads/2021/09/cropped-cropped-Infofree_-Lockup-1024x302.png,none,,https://privacycompliance.biz/other-infofree/,email;phone,info@infofree.com,recaptcha_v3,
+infofree,InfoFree,infofree.com,alive,https://infofree.com/wp-content/uploads/2021/09/cropped-cropped-Infofree_-Lockup-1024x302.png,none,,https://privacycompliance.biz/,email;phone,info@infofree.com,recaptcha_v3,
 intentmacro,IntentMacro,intentmacro.com,alive,https://intentmacro.com/wp-content/uploads/2020/02/logo.png,http_form_post,https://intentmacro.com/,https://intentmacro.com/ccpa-privacy/,web_form;email;postal_mail,privacy@pharosiq.com,,
 intentgine,Intentgine,intentgine.com,alive,https://intentgine.com/wp-content/uploads/2020/02/logo-2.png,http_form_post,https://intentgine.com/,https://intentgine.com/ccpa-privacy/,web_form;email,privacy@pharosiq.com,,
 la-county-arrest-records,LA County Arrest Records,lacountyarrestrecords.org,alive,https://www.lacountyarrestrecords.org/wp-content/uploads/2017/12/favicon_0.ico,http_get,https://www.lacountyarrestrecords.org/,https://www.lacountyarrestrecords.org/ccpa/,postal_mail;phone,,turnstile,
@@ -850,3 +847,14 @@ east-coast-memorial,East Coast Memorial,eastcoastmemorial.ca,alive,https://s3.am
 mysteinbach-obituaries,mySteinbach obituaries,mysteinbach.ca,alive,https://www.mysteinbach.ca/assets/template/web/images/global/logo-ms.png,none,,https://www.mysteinbach.ca/forms/contact-mysteinbach/,web_form;phone,,turnstile,
 reverse-canada,Reverse Canada,reversecanada.com,alive,https://www.reversecanada.com/images/logo-wide-ca.png,http_form_post,https://www.reversecanada.com/,https://www.reversecanada.com/contact.php,email;phone,residential@reversecanada.com,,
 phone-validator,Phone Validator,phonevalidator.com,alive,https://www.phonevalidator.com/assets/logo-square-cddcd6cf.png,http_form_post,https://www.phonevalidator.com/,https://www.phonevalidator.com/privacy-request,web_form;email,info@phonevalidator.com,turnstile,
+nuwber,Nuwber,nuwber.com,robots_disallowed,,unknown,,https://nuwber.com/removal/link,,,,
+radaris,Radaris,radaris.com,robots_disallowed,,unknown,,https://radaris.com/control/privacy,,,,
+officialusa,OfficialUSA,officialusa.com,error,,unknown,,https://www.officialusa.com/opt-out/,,,,
+clustrmaps,ClustrMaps,clustrmaps.com,error,,unknown,,https://clustrmaps.com/bl/opt-out,,,,
+neighbor-report,Neighbor.report,neighbor.report,robots_disallowed,,unknown,,https://neighbor.report/remove,,,,
+listgiant-giant-partners,ListGiant (Giant Partners),listgiant.com,alive,https://listgiant.com/wp-content/uploads/2021/02/favicon.png,http_get,https://listgiant.com/,https://listgiant.com/do-not-sell-my-personal-info-all-other-states,phone,,,
+truedata,TrueData,truedata.co,alive,https://truedata.co/img/logo.png,http_form_post,https://truedata.co/,https://truedata.co/opt-out.html,web_form;email,privacy@twinedata.com,,
+complete-mailing-lists,Complete Mailing Lists,completemailinglists.com,alive,https://www.completemailinglists.com/hs-fs/hubfs/logo.png?width=750&height=150&name=logo.png,none,,https://www.completemailinglists.com/consumer-privacy-request,email;phone,info@completemailinglists.com,,
+growthcode,GrowthCode,growthcode.io,alive,https://www.growthcode.io/_next/image?url=%2Flogo-full.png&w=384&q=75,none,,https://www.growthcode.io/do-not-sell,email;phone,delete@growthcode.io,,
+nordic-data-resources,Nordic Data Resources,nordicdataresources.com,alive,https://nordicdataresources.com/images/logos/index-exchange.jpg,http_get,https://nordicdataresources.com/,https://www.nordicdataresources.com/opt-out/,web_form;email,privacy@nordicdataresources.com,custom,
+urban-vpn-urban-cyber-security,Urban VPN (Urban Cyber Security),urban-vpn.com,alive,https://www.urban-vpn.com/wp-content/uploads/2025/04/chrome-1.svg,none,,https://www.urban-vpn.com/about-us/privacy/,,,,
