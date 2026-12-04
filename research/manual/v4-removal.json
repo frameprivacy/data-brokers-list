@@ -1,0 +1,56 @@
+{
+  "smartbackgroundchecks": {
+    "checked": "2026-12-04",
+    "evidence": "Browser check of https://www.smartbackgroundchecks.com/remove. /optout redirects here. Web form for the subject or an authorized agent, with first, middle and last name, the subject's email, a certification checkbox, and a reCAPTCHA (likely v2). An emailed link (expires in 24 hours) opens a second form to match the record. No account or ID document. The page says 3 days. A confirmation page and a confirmation email follow. No request was submitted.",
+    "email_verification": true,
+    "id_document": false,
+    "authorized_agent": true,
+    "processing_days": 3,
+    "processing_text": "The page says the request is processed in 3 days. After the first form, an emailed link that expires in 24 hours opens a second form to match the record, then a confirmation page and a confirmation email.",
+    "requires_profile_url": false
+  },
+  "usphonebook": {
+    "checked": "2026-12-04",
+    "evidence": "Browser check of https://www.usphonebook.com/removal. /opt-out redirects there. Same flow as SmartBackgroundChecks: first and last name and email required, subject or authorized agent, reCAPTCHA Enterprise, emailed link expiring in 24 hours then a second form, no account or ID, 3 days, confirmation page and email. No request was submitted.",
+    "email_verification": true,
+    "id_document": false,
+    "authorized_agent": true,
+    "processing_days": 3,
+    "processing_text": "The page says the request is processed in 3 days. After the first form, an emailed link that expires in 24 hours opens a second form to match the record, then a confirmation page and a confirmation email.",
+    "requires_profile_url": false,
+    "captcha_provider": "recaptcha_enterprise"
+  },
+  "unitedstatesphonebook-usphonebook": {
+    "checked": "2026-12-04",
+    "evidence": "Shares the USPhoneBook /removal form. Same 2026-12-04 browser check.",
+    "email_verification": true,
+    "id_document": false,
+    "authorized_agent": true,
+    "processing_days": 3,
+    "processing_text": "The page says the request is processed in 3 days. After the first form, an emailed link that expires in 24 hours opens a second form to match the record, then a confirmation page and a confirmation email.",
+    "requires_profile_url": false,
+    "captcha_provider": "recaptcha_enterprise"
+  },
+  "peoplefinders-confi-chek": {
+    "checked": "2026-12-04",
+    "evidence": "Browser check of https://www.peoplefinders.com/opt-out. It is a Do Not Sell My Personal Information page with a Right to Opt-out Next step. Later steps were not read. No request was submitted."
+  },
+  "whitepages": {
+    "checked": "2026-12-04",
+    "evidence": "Browser check of https://www.whitepages.com/suppression-requests. A 5-step flow. Step 1 is pasting the profile URL. Later steps were not read (a phone verification is likely). No request was submitted. The stored first-step fields are not enough to treat the request as complete.",
+    "requires_profile_url": true,
+    "form_not_complete": true
+  },
+  "whitepages-411-com": {
+    "checked": "2026-12-04",
+    "evidence": "Shares the Whitepages suppression form. Same 2026-12-04 browser check.",
+    "requires_profile_url": true,
+    "form_not_complete": true
+  },
+  "peoplesearch-whitepages": {
+    "checked": "2026-12-04",
+    "evidence": "Shares the Whitepages suppression form. Same 2026-12-04 browser check.",
+    "requires_profile_url": true,
+    "form_not_complete": true
+  }
+}

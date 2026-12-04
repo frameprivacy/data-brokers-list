@@ -72,6 +72,7 @@ MAPS_PATH = ROOT / "data" / "v1" / "broker-maps.json"
 LOG_PATH = ROOT / "research" / "evidence" / "v4.jsonl"
 SEARCH_FIELDS_PATH = ROOT / "research" / "manual" / "v4-search-fields.json"
 SEARCH_FORMS_PATH = ROOT / "research" / "manual" / "v4-search-forms.json"
+REMOVAL_OVERRIDES_PATH = ROOT / "research" / "manual" / "v4-removal.json"
 SEARCH_TEST_LOG = ROOT / "research" / "evidence" / "search-tests.jsonl"
 OUT_PATH = ROOT / "data" / "v4" / "brokers.json"
 CSV_PATH = ROOT / "data" / "v4" / "brokers.csv"
@@ -1247,6 +1248,47 @@ def attach_submission(records: dict[str, dict], raw: dict[str, dict]) -> None:
                 "email_verification": True if email_hit else None,
                 "id_document": True if id_hit else None,
             }
+
+
+
+def apply_removal_overrides(records: dict[str, dict]) -> None:
+    """Apply facts from a dated browser read in research/manual/v4-removal.json.
+
+    Only fills schema fields the page established. form_not_complete means later
+    steps were not read, so the stored first-step fields are not a complete path.
+    Evidence text stays in that file and in the catalog notes. No request is submitted.
+    """
+    if not REMOVAL_OVERRIDES_PATH.exists():
+        return
+    manual = json.loads(REMOVAL_OVERRIDES_PATH.read_text(encoding="utf-8"))
+    for record_id, entry in manual.items():
+        record = records.get(record_id)
+        if not record or not isinstance(entry, dict):
+            continue
+        removal = record["removal"]
+        legal = record["legal"]
+        auto = record["automation"]
+        if "requires_profile_url" in entry:
+            removal["requires_profile_url"] = entry["requires_profile_url"]
+        if entry.get("processing_text"):
+            removal["processing_text"] = entry["processing_text"]
+        if "processing_days" in entry:
+            removal["processing_days"] = entry["processing_days"]
+        if "authorized_agent" in entry:
+            legal["authorized_agent"] = entry["authorized_agent"]
+        if "email_verification" in entry:
+            auto["email_verification"] = entry["email_verification"]
+        if "id_document" in entry:
+            auto["id_document"] = entry["id_document"]
+        provider = entry.get("captcha_provider")
+        if provider and removal.get("captcha"):
+            removal["captcha"]["provider"] = provider
+        if entry.get("form_not_complete"):
+            auto["removal_form_fillable"] = False
+            if auto.get("removal_path") == "form":
+                auto["removal_path"] = "email" if auto.get("removal_email_usable") else None
+            auto["fully_automatable"] = bool(auto.get("search_fillable") and auto.get("removal_path"))
+        auto["removal_blocker"] = removal_blocker(record)
 
 
 def mark_shared(records: dict[str, dict]) -> None:
@@ -2864,6 +2906,7 @@ def compile_report(records: dict[str, dict], raw: dict[str, dict] | None = None)
     attach_legal(records, raw)
     for item in records.values():
         annotate(item)
+    apply_removal_overrides(records)
     attach_search_tests(records)
     mark_shared(records)
     counts = {
@@ -3260,7 +3303,7 @@ def write_outputs(report: dict) -> None:
         "",
         "The recrawl covers brokers whose v3 pages had loaded and still had no form, email, phone, postal address, portal, or CAPTCHA. It requests up to four unfetched same-site opt-out or privacy URLs, then opens the catalog URL and the homepage in a browser when a form is still missing.",
         "",
-        "A machine can fill a search when the stored inputs are present and that page has no CAPTCHA. The form has to ask for a name, phone number, or address. `search.captcha_provider` is the CAPTCHA on the search page. It is separate from the removal CAPTCHA. Lookup search is people-search, background-checks, and public-records. A search control the label rules left untagged can take a canonical value from [`research/manual/v4-search-fields.json`](../research/manual/v4-search-fields.json), which records the page evidence for each one. A control the scan already tagged keeps its value. A search form the scan missed or stored wrong (robots.txt kept it off the page, the controls have no name attribute, or another form was stored) can be replaced from [`research/manual/v4-search-forms.json`](../research/manual/v4-search-forms.json), which keeps the form read from the rendered page, where a synthetic search landed, and the date. `url_pattern` holds a result URL the page builds in script, with `{control}` placeholders. An entry there marked `not_a_person_search` clears a stored form that is not a search for a person: a contact, demo, or opt-out form, a site search, or a form that only forwards the name to another company through an affiliate or tracking link. An entry marked `paywall` keeps the form and sets `search.paywall` when a synthetic search returned no records without an account or a purchase, and `\"paywall\": false` clears a paywall read from homepage text when a synthetic search showed results without one. An entry marked `offline` sets `liveness` to `dead` when the domain no longer resolves. An entry may also set `liveness` and `liveness_detail` from that live read. An entry with `country_override` replaces the derived country. `country` may be null when the page covers more than one country, and `also_covers` adds those codes to `coverage`.",
+        "A machine can fill a search when the stored inputs are present and that page has no CAPTCHA. The form has to ask for a name, phone number, or address. `search.captcha_provider` is the CAPTCHA on the search page. It is separate from the removal CAPTCHA. Lookup search is people-search, background-checks, and public-records. A search control the label rules left untagged can take a canonical value from [`research/manual/v4-search-fields.json`](../research/manual/v4-search-fields.json), which records the page evidence for each one. A control the scan already tagged keeps its value. Removal facts from a dated browser read (processing time, email verification, ID, authorized agent, whether a profile URL is required, or that later form steps were not read) can be stored in [`research/manual/v4-removal.json`](../research/manual/v4-removal.json) and are applied when v4 is compiled. A search form the scan missed or stored wrong (robots.txt kept it off the page, the controls have no name attribute, or another form was stored) can be replaced from [`research/manual/v4-search-forms.json`](../research/manual/v4-search-forms.json), which keeps the form read from the rendered page, where a synthetic search landed, and the date. `url_pattern` holds a result URL the page builds in script, with `{control}` placeholders. An entry there marked `not_a_person_search` clears a stored form that is not a search for a person: a contact, demo, or opt-out form, a site search, or a form that only forwards the name to another company through an affiliate or tracking link. An entry marked `paywall` keeps the form and sets `search.paywall` when a synthetic search returned no records without an account or a purchase, and `\"paywall\": false` clears a paywall read from homepage text when a synthetic search showed results without one. An entry marked `offline` sets `liveness` to `dead` when the domain no longer resolves. An entry may also set `liveness` and `liveness_detail` from that live read. An entry with `country_override` replaces the derived country. `country` may be null when the page covers more than one country, and `also_covers` adds those codes to `coverage`.",
         "",
         "`search_test` is on every broker. `outcome` is `results` when the response is a results page, `no_results` when the site said nobody matched, `submitted` when the form was accepted and the page was still a form, a loader, or something else, `unfilled` when a required field had no synthetic value, and `challenge` when the response was a bot wall. `page_kind` is `results`, `empty`, `loader`, `form`, or `other`. `result_count` is the number the page stated, or 0 when it stated that nobody matched, and null when the page stated no number. `http_status` is the response status. `path_prefix` is the first segment of the response path. `fields_sent` and `missing` are field names only. Brokers that were not tested keep every value null. The query, the response body, record text, and listing URLs are not stored.",
         "",
