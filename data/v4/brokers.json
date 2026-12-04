@@ -1,6 +1,6 @@
 {
  "schema_version": "4.0.0",
- "checked_at": "2026-12-04T06:19:29+00:00",
+ "checked_at": "2026-12-04T06:25:27+00:00",
  "method": "v3 records, with privacy and removal mailboxes on another domain kept as related_domain. Brokers whose loaded pages published no removal channel were crawled again for unfetched same-site opt-out and privacy URLs, then the catalog URL and homepage were opened once in a browser when those pages still showed no form. That recrawl honors robots.txt. A later pass reads the catalog URL and homepage of brokers whose robots.txt had disallowed the research client. A search pass reads homepages whose public search form was missing, including pages robots.txt had disallowed, and stores a name, phone, or address form. Those passes submit no form, no login, and no CAPTCHA. A legal pass re-reads stored privacy and terms text and fetches an unread privacy or terms page when robots.txt allows it. A network pass looks up public DNS and the site certificate, and reads response headers for the removal URL when robots.txt allows it. A later pass adds IPv6, SPF, DMARC, DKIM selectors, CAA, DNSSEC, the address block, certificate dates, RDAP registration, and the removal response's security headers. A captcha pass re-reads the removal URL and the search page for a widget. A browser reads the page when the static HTML has no widget and the page has a removal form, a stored CAPTCHA, or a public search form. A later pass reads the public widget settings, including whether it is a checkbox, an invisible check, or a score. A form pass re-reads stored search and removal forms for labels, limits, autocomplete, the submit button, and hidden field names. A browser opens when the static HTML does not contain the stored fields. Nothing is submitted. A search test then submits one synthetic query on each broker whose search and removal are both fillable, or with --searchable on each broker with a public search. A robots.txt disallow does not stop the test or count against a search; when --robots is set the log only notes it as robots_disallowed. Brokers whose homepage robots.txt disallowed the research client were later opened in a browser, and their liveness is the result of that read. Removal forms are not submitted and CAPTCHAs are not solved. search_test is on every broker. It stores the outcome, status, field names, the first path segment, the page kind, and a result count when the page states one. A loader page is followed to the count endpoint. The response body, record text, and listing URLs are not stored.",
  "broker_count": 859,
  "counts": {
@@ -29,7 +29,7 @@
   "with_region": 489,
   "with_locality": 369,
   "with_removal_action": 154,
-  "shared_removal": 58,
+  "shared_removal": 60,
   "email_verification": 30,
   "id_document": 1,
   "with_privacy": 641,
@@ -156965,7 +156965,9 @@
     ],
     "email_verification": true,
     "id_document": false,
-    "shared_removal_ids": [],
+    "shared_removal_ids": [
+     "usphonebook"
+    ],
     "removal_captcha": true,
     "captcha_blocks_form": true,
     "captcha_email_fallback": false,
@@ -159205,7 +159207,7 @@
     "captcha_detail": null
    },
    "removal": {
-    "url": "https://www.usphonebook.com/opt-out",
+    "url": "https://www.usphonebook.com/removal",
     "final_url": "https://www.usphonebook.com/removal",
     "http_status": 200,
     "kinds": [
@@ -159722,7 +159724,7 @@
     "removal_host": "usphonebook.com",
     "same_site": true,
     "https": true,
-    "redirected": true,
+    "redirected": false,
     "redirect_count": 0,
     "form_enctype": null,
     "content_type": "text/html",
@@ -159771,7 +159773,9 @@
     ],
     "email_verification": true,
     "id_document": false,
-    "shared_removal_ids": [],
+    "shared_removal_ids": [
+     "unitedstatesphonebook-usphonebook"
+    ],
     "removal_captcha": true,
     "captcha_blocks_form": true,
     "captcha_email_fallback": false,
