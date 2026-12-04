@@ -43,7 +43,7 @@ from urllib.parse import urljoin, urlparse
 
 from jsonschema import Draft202012Validator
 
-from catalog import ROOT, load_catalog
+from catalog import ROOT, assign_ids, load_catalog
 from map_brokers import MappingFetcher, classify_role, load_parents, norm_url, utc_now
 from scan_v3 import (
     DATA_CATEGORIES,
@@ -2899,9 +2899,20 @@ def attach_search_tests(records: dict[str, dict]) -> None:
         }
 
 
+
+def sync_catalog_urls(records: dict[str, dict]) -> None:
+    """Keep removal.url on the current catalog opt-out URL."""
+    by_id = {row["id"]: row for row in assign_ids(load_catalog())}
+    for record_id, record in records.items():
+        row = by_id.get(record_id)
+        if row and row.get("url") and record["removal"].get("url") != row["url"]:
+            record["removal"]["url"] = row["url"]
+
+
 def compile_report(records: dict[str, dict], raw: dict[str, dict] | None = None) -> dict:
     if raw is None:
         raw = load_done(LOG_PATH)
+    sync_catalog_urls(records)
     attach_submission(records, raw)
     attach_legal(records, raw)
     for item in records.values():
