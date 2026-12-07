@@ -1,8 +1,8 @@
 {
  "schema_version": "3.0.0",
- "checked_at": "2026-12-07T10:30:51+00:00",
+ "checked_at": "2026-12-07T10:37:56+00:00",
  "method": "Public pages only: homepage, catalog URL, and mapped privacy, contact, and legal links. robots.txt honored. No form submitted, no login, no CAPTCHA solved. A browser opened lookup homepages the static fetch never read, and catalog URLs that were blocked or failed, when robots.txt allowed the URL. Image fields are URLs, not copied files. People-search listing URLs are not stored. Null means the fetched page did not establish that fact. Every catalog id has a record.",
- "broker_count": 858,
+ "broker_count": 861,
  "counts": {
   "liveness": {
    "alive": 693,
@@ -180596,6 +180596,286 @@
      "status": 200,
      "role": "catalog",
      "title": "Contact Us | Coopérative funéraire de l'estrie",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "addresssearch": {
+   "schema_version": "3.0.0",
+   "id": "addresssearch",
+   "name": "AddressSearch",
+   "category": "people-search",
+   "domain": "addresssearch.com",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "alive",
+   "liveness_detail": "Name search GET returned HTTP 200 and the page said No Results for the synthetic name on 2026-12-07.",
+   "homepage": "https://www.addresssearch.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://www.addresssearch.com/",
+    "form_action": null,
+    "inputs": [
+     {
+      "name": "fname",
+      "type": "text",
+      "canonical": "first_name",
+      "required": true
+     },
+     {
+      "name": "lname",
+      "type": "text",
+      "canonical": "last_name",
+      "required": true
+     },
+     {
+      "name": "location",
+      "type": "text",
+      "canonical": "city",
+      "required": false
+     }
+    ],
+    "url_pattern": "https://www.addresssearch.com/results.php?type=forward&fname={fname}&lname={lname}&location={location}",
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": false,
+    "login_wall": false
+   },
+   "removal": {
+    "url": "https://www.addresssearch.com/privacy-policy.php",
+    "final_url": "https://www.addresssearch.com/privacy-policy.php",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.addresssearch.com/privacy-policy.php",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://www.addresssearch.com/privacy-policy.php",
+     "final_url": "https://www.addresssearch.com/privacy-policy.php",
+     "status": 200,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "doximity": {
+   "schema_version": "3.0.0",
+   "id": "doximity",
+   "name": "Doximity",
+   "category": "people-search",
+   "domain": "doximity.com",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "alive",
+   "liveness_detail": "Clinician directory and privacy policy answered HTTP 200 on 2026-12-07. A name-and-place results URL was not verified.",
+   "homepage": "https://www.doximity.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": "https://www.canada411.ca/",
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://www.doximity.com/privacy",
+    "final_url": "https://www.doximity.com/privacy",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.doximity.com/privacy",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://www.doximity.com/privacy",
+     "final_url": "https://www.doximity.com/privacy",
+     "status": 200,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "locateplus": {
+   "schema_version": "3.0.0",
+   "id": "locateplus",
+   "name": "LocatePLUS",
+   "category": "background-checks",
+   "domain": "locateplus.com",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "alive",
+   "liveness_detail": "Skip-tracing site. Privacy policy answered HTTP 200. The people page had no public name form.",
+   "homepage": "https://locateplus.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": "https://www.canada411.ca/",
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://locateplus.com/privacy-policy/",
+    "final_url": "https://locateplus.com/privacy-policy/",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://locateplus.com/privacy-policy/",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://locateplus.com/privacy-policy/",
+     "final_url": "https://locateplus.com/privacy-policy/",
+     "status": 200,
+     "role": "opt_out",
+     "title": "",
      "liveness": "alive"
     }
    ]
