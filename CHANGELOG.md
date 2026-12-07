@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-07 search pass
+
+Read-only search check. The only name used was the synthetic name Test Example, in Springfield, IL or Toronto, ON. No opt-out form was submitted, no account was created, and no captcha was solved.
+
+- Canada411's results URL now includes `stype=si`. A plain GET received HTTP 202 and an AWS WAF challenge, so Frame should open it in a browser.
+- Remembering.ca's obituary search is a GET with `filter_obitsfirstname` and `filter_obitslastname`. A plain GET received a Cloudflare challenge.
+- East Coast Memorial's obituary search is a GET to `/obituaries/obituary-listings?searchName=`. The page answered HTTP 200. The filtered list is drawn by script, so a browser read is required before calling the page empty. The static HTML still shows the unfiltered list.
+- NPIR.org's own search stays behind Cloudflare. The federal NPPES API (`npiregistry.cms.hhs.gov/api/`) answered HTTP 200 with `result_count` 0 for the synthetic name in Illinois. That API is now the stored search.
+- SEC EDGAR was not added. It is a government filings index, not a data broker a person opts out of.
+- FindPeopleFast.net, RealPeopleSearch, and SearchPeopleFree.net answered a Cloudflare challenge, not a confirmed outage, and no results URL was verified. Infobel answered a Cloudflare challenge (HTTP 403); this check did not see HTTP 410. Brady List's host answered a Cloudflare challenge, and bradylist.org closed the connection.
+
 ## 2026-12-07
 
 Read-only refresh of every catalog opt-out URL and homepage. Requests were GET only. No form was submitted and no email was sent.
