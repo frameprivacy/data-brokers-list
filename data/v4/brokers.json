@@ -1,8 +1,8 @@
 {
  "schema_version": "4.0.0",
- "checked_at": "2026-12-07T10:30:51+00:00",
+ "checked_at": "2026-12-07T10:37:56+00:00",
  "method": "v3 records, with privacy and removal mailboxes on another domain kept as related_domain. Brokers whose loaded pages published no removal channel were crawled again for unfetched same-site opt-out and privacy URLs, then the catalog URL and homepage were opened once in a browser when those pages still showed no form. That recrawl honors robots.txt. A later pass reads the catalog URL and homepage of brokers whose robots.txt had disallowed the research client. A search pass reads homepages whose public search form was missing, including pages robots.txt had disallowed, and stores a name, phone, or address form. Those passes submit no form, no login, and no CAPTCHA. A legal pass re-reads stored privacy and terms text and fetches an unread privacy or terms page when robots.txt allows it. A network pass looks up public DNS and the site certificate, and reads response headers for the removal URL when robots.txt allows it. A later pass adds IPv6, SPF, DMARC, DKIM selectors, CAA, DNSSEC, the address block, certificate dates, RDAP registration, and the removal response's security headers. A captcha pass re-reads the removal URL and the search page for a widget. A browser reads the page when the static HTML has no widget and the page has a removal form, a stored CAPTCHA, or a public search form. A later pass reads the public widget settings, including whether it is a checkbox, an invisible check, or a score. A form pass re-reads stored search and removal forms for labels, limits, autocomplete, the submit button, and hidden field names. A browser opens when the static HTML does not contain the stored fields. Nothing is submitted. A search test then submits one synthetic query on each broker whose search and removal are both fillable, or with --searchable on each broker with a public search. A robots.txt disallow does not stop the test or count against a search; when --robots is set the log only notes it as robots_disallowed. Brokers whose homepage robots.txt disallowed the research client were later opened in a browser, and their liveness is the result of that read. Removal forms are not submitted and CAPTCHAs are not solved. search_test is on every broker. It stores the outcome, status, field names, the first path segment, the page kind, and a result count when the page states one. A loader page is followed to the count endpoint. The response body, record text, and listing URLs are not stored.",
- "broker_count": 858,
+ "broker_count": 868,
  "counts": {
   "with_related_email": 135,
   "with_form": 199,
@@ -351460,6 +351460,2250 @@
     "captcha_blocks_form": false,
     "captcha_email_fallback": false,
     "removal_blocker": null
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "addresssearch": {
+   "schema_version": "4.0.0",
+   "id": "addresssearch",
+   "name": "AddressSearch",
+   "category": "people-search",
+   "domain": "addresssearch.com",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "alive",
+   "liveness_detail": "Name search GET returned HTTP 200 and the page said No Results for the synthetic name on 2026-12-07.",
+   "homepage": "https://www.addresssearch.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://www.addresssearch.com/",
+    "form_action": null,
+    "inputs": [
+     {
+      "name": "fname",
+      "type": "text",
+      "canonical": "first_name",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": "First name",
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": false,
+      "disabled": false,
+      "readonly": false,
+      "checked": false,
+      "value": null
+     },
+     {
+      "name": "lname",
+      "type": "text",
+      "canonical": "last_name",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": "Last name",
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": false,
+      "disabled": false,
+      "readonly": false,
+      "checked": false,
+      "value": null
+     },
+     {
+      "name": "location",
+      "type": "text",
+      "canonical": "city",
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": "City",
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": false,
+      "disabled": false,
+      "readonly": false,
+      "checked": false,
+      "value": null
+     }
+    ],
+    "url_pattern": "https://www.addresssearch.com/results.php?type=forward&fname={fname}&lname={lname}&location={location}",
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": false,
+    "login_wall": false,
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": false,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_checked": true,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://www.addresssearch.com/privacy-policy.php",
+    "final_url": "https://www.addresssearch.com/privacy-policy.php",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": false,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.addresssearch.com/privacy-policy.php",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://www.addresssearch.com/privacy-policy.php",
+     "final_url": "https://www.addresssearch.com/privacy-policy.php",
+     "status": 200,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "alive"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "page"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "addresssearch.com",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": 0,
+    "form_enctype": "urlencoded",
+    "content_type": "text/html",
+    "hsts": false,
+    "hsts_max_age": null,
+    "hsts_subdomains": false,
+    "hsts_preload": false,
+    "http_version": "http/1.1",
+    "http3": false,
+    "frame_options": null,
+    "nosniff": false,
+    "referrer_policy": null,
+    "csp": false,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": true,
+    "search_captcha": false,
+    "search_fields": [
+     "first_name",
+     "last_name",
+     "city"
+    ],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [
+     "first_name",
+     "last_name"
+    ],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "phone"
+   },
+   "search_test": {
+    "outcome": "no_results",
+    "http_status": 200,
+    "path_prefix": "results.php",
+    "fields_sent": [
+     "first_name",
+     "last_name",
+     "city"
+    ],
+    "missing": [],
+    "page_kind": "empty",
+    "result_count": 0,
+    "checked_at": "2026-12-07T10:37:56+00:00"
+   }
+  },
+  "opennpi": {
+   "schema_version": "4.0.0",
+   "id": "opennpi",
+   "name": "OpenNPI",
+   "category": "public-records",
+   "domain": "opennpi.com",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "alive",
+   "liveness_detail": "Provider search page answered HTTP 200 on 2026-12-07. An empty-state phrase was not on that page.",
+   "homepage": "https://opennpi.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": "https://opennpi.com/",
+    "form_action": null,
+    "inputs": [
+     {
+      "name": "q",
+      "type": "text",
+      "canonical": "full_name",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": "Name",
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": false,
+      "disabled": false,
+      "readonly": false,
+      "checked": false,
+      "value": null
+     }
+    ],
+    "url_pattern": null,
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": false,
+    "login_wall": false,
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": false,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_checked": true,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://opennpi.com/contact",
+    "final_url": "https://opennpi.com/contact",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": false,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://opennpi.com/contact",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://opennpi.com/contact",
+     "final_url": "https://opennpi.com/contact",
+     "status": 200,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "alive"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "domain",
+     "site_name"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "opennpi.com",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": 0,
+    "form_enctype": "urlencoded",
+    "content_type": "text/html",
+    "hsts": false,
+    "hsts_max_age": null,
+    "hsts_subdomains": false,
+    "hsts_preload": false,
+    "http_version": "http/1.1",
+    "http3": false,
+    "frame_options": null,
+    "nosniff": false,
+    "referrer_policy": null,
+    "csp": false,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "phone"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "doximity": {
+   "schema_version": "4.0.0",
+   "id": "doximity",
+   "name": "Doximity",
+   "category": "people-search",
+   "domain": "doximity.com",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "alive",
+   "liveness_detail": "Clinician directory and privacy policy answered HTTP 200 on 2026-12-07. A name-and-place results URL was not verified.",
+   "homepage": "https://www.doximity.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": "https://www.canada411.ca/",
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": null,
+    "login_wall": null,
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": false,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_checked": true,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://www.doximity.com/privacy",
+    "final_url": "https://www.doximity.com/privacy",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": false,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.doximity.com/privacy",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://www.doximity.com/privacy",
+     "final_url": "https://www.doximity.com/privacy",
+     "status": 200,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "alive"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "domain",
+     "site_name"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "doximity.com",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": 0,
+    "form_enctype": "urlencoded",
+    "content_type": "text/html",
+    "hsts": false,
+    "hsts_max_age": null,
+    "hsts_subdomains": false,
+    "hsts_preload": false,
+    "http_version": "http/1.1",
+    "http3": false,
+    "frame_options": null,
+    "nosniff": false,
+    "referrer_policy": null,
+    "csp": false,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "phone"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "locateplus": {
+   "schema_version": "4.0.0",
+   "id": "locateplus",
+   "name": "LocatePLUS",
+   "category": "background-checks",
+   "domain": "locateplus.com",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "alive",
+   "liveness_detail": "Skip-tracing site. Privacy policy answered HTTP 200. The people page had no public name form.",
+   "homepage": "https://locateplus.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": false,
+    "method": "none",
+    "page_url": "https://www.canada411.ca/",
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": null,
+    "login_wall": null,
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": false,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_checked": true,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://locateplus.com/privacy-policy/",
+    "final_url": "https://locateplus.com/privacy-policy/",
+    "http_status": 200,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": false,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://locateplus.com/privacy-policy/",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://locateplus.com/privacy-policy/",
+     "final_url": "https://locateplus.com/privacy-policy/",
+     "status": 200,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "alive"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "domain",
+     "site_name"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "locateplus.com",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": 0,
+    "form_enctype": "urlencoded",
+    "content_type": "text/html",
+    "hsts": false,
+    "hsts_max_age": null,
+    "hsts_subdomains": false,
+    "hsts_preload": false,
+    "http_version": "http/1.1",
+    "http3": false,
+    "frame_options": null,
+    "nosniff": false,
+    "referrer_policy": null,
+    "csp": false,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "phone"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "everyjoe": {
+   "schema_version": "4.0.0",
+   "id": "everyjoe",
+   "name": "EveryJoe",
+   "category": "people-search",
+   "domain": "everyjoe.com",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Cloudflare challenge on 2026-12-07. Not marked dead. Search was not verified.",
+   "homepage": "https://www.everyjoe.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": "https://www.canada411.ca/",
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": null,
+    "login_wall": null,
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": false,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_checked": true,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://www.everyjoe.com/do-not-sell/",
+    "final_url": "https://www.everyjoe.com/do-not-sell/",
+    "http_status": 403,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": false,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": "cloudflare",
+    "outcome": "challenge_page"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.everyjoe.com/do-not-sell/",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://www.everyjoe.com/do-not-sell/",
+     "final_url": "https://www.everyjoe.com/do-not-sell/",
+     "status": 403,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "blocked"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "domain",
+     "site_name"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "everyjoe.com",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": 0,
+    "form_enctype": "urlencoded",
+    "content_type": "text/html",
+    "hsts": false,
+    "hsts_max_age": null,
+    "hsts_subdomains": false,
+    "hsts_preload": false,
+    "http_version": "http/1.1",
+    "http3": false,
+    "frame_options": null,
+    "nosniff": false,
+    "referrer_policy": null,
+    "csp": false,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": false,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "phone"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "men-stopping-violence": {
+   "schema_version": "4.0.0",
+   "id": "men-stopping-violence",
+   "name": "Men Stopping Violence",
+   "category": "people-search",
+   "domain": "menstoppingviolence.org",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Cloudflare challenge on 2026-12-07. Not marked dead. Search was not verified.",
+   "homepage": "https://www.menstoppingviolence.org/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": "https://www.canada411.ca/",
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": null,
+    "login_wall": null,
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": false,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_checked": true,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://www.menstoppingviolence.org/opt-out/",
+    "final_url": "https://www.menstoppingviolence.org/opt-out/",
+    "http_status": 403,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": false,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": "cloudflare",
+    "outcome": "challenge_page"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.menstoppingviolence.org/opt-out/",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://www.menstoppingviolence.org/opt-out/",
+     "final_url": "https://www.menstoppingviolence.org/opt-out/",
+     "status": 403,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "blocked"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "domain",
+     "site_name"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "menstoppingviolence.org",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": 0,
+    "form_enctype": "urlencoded",
+    "content_type": "text/html",
+    "hsts": false,
+    "hsts_max_age": null,
+    "hsts_subdomains": false,
+    "hsts_preload": false,
+    "http_version": "http/1.1",
+    "http3": false,
+    "frame_options": null,
+    "nosniff": false,
+    "referrer_policy": null,
+    "csp": false,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": false,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "phone"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "unpan": {
+   "schema_version": "4.0.0",
+   "id": "unpan",
+   "name": "UNPAN people search",
+   "category": "people-search",
+   "domain": "unpan.org",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Cloudflare challenge on 2026-12-07. Not marked dead. Search was not verified.",
+   "homepage": "https://unpan.org/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": "https://www.canada411.ca/",
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": null,
+    "login_wall": null,
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": false,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_checked": true,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://unpan.org/opt-out",
+    "final_url": "https://unpan.org/opt-out",
+    "http_status": 403,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": false,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": "cloudflare",
+    "outcome": "challenge_page"
+   },
+   "legal": {
+    "privacy_policy_url": "https://unpan.org/opt-out",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://unpan.org/opt-out",
+     "final_url": "https://unpan.org/opt-out",
+     "status": 403,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "blocked"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "domain",
+     "site_name"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "unpan.org",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": 0,
+    "form_enctype": "urlencoded",
+    "content_type": "text/html",
+    "hsts": false,
+    "hsts_max_age": null,
+    "hsts_subdomains": false,
+    "hsts_preload": false,
+    "http_version": "http/1.1",
+    "http3": false,
+    "frame_options": null,
+    "nosniff": false,
+    "referrer_policy": null,
+    "csp": false,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": false,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "phone"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "clustal": {
+   "schema_version": "4.0.0",
+   "id": "clustal",
+   "name": "Clustal",
+   "category": "people-search",
+   "domain": "clustal.org",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Cloudflare challenge on 2026-12-07. Not marked dead. Search was not verified.",
+   "homepage": "https://www.clustal.org/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": "https://www.canada411.ca/",
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": null,
+    "login_wall": null,
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": false,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_checked": true,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://www.clustal.org/privacy-control",
+    "final_url": "https://www.clustal.org/privacy-control",
+    "http_status": 403,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": false,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": "cloudflare",
+    "outcome": "challenge_page"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.clustal.org/privacy-control",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://www.clustal.org/privacy-control",
+     "final_url": "https://www.clustal.org/privacy-control",
+     "status": 403,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "blocked"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "domain",
+     "site_name"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "clustal.org",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": 0,
+    "form_enctype": "urlencoded",
+    "content_type": "text/html",
+    "hsts": false,
+    "hsts_max_age": null,
+    "hsts_subdomains": false,
+    "hsts_preload": false,
+    "http_version": "http/1.1",
+    "http3": false,
+    "frame_options": null,
+    "nosniff": false,
+    "referrer_policy": null,
+    "csp": false,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": false,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "phone"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "npidb": {
+   "schema_version": "4.0.0",
+   "id": "npidb",
+   "name": "NPIdb",
+   "category": "public-records",
+   "domain": "npidb.org",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Cloudflare challenge on 2026-12-07. Not marked dead. Search was not verified.",
+   "homepage": "https://npidb.org/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": "https://www.canada411.ca/",
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": null,
+    "login_wall": null,
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": false,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_checked": true,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://npidb.org/privacy",
+    "final_url": "https://npidb.org/privacy",
+    "http_status": 403,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": false,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": "cloudflare",
+    "outcome": "challenge_page"
+   },
+   "legal": {
+    "privacy_policy_url": "https://npidb.org/privacy",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://npidb.org/privacy",
+     "final_url": "https://npidb.org/privacy",
+     "status": 403,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "blocked"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "domain",
+     "site_name"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "npidb.org",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": 0,
+    "form_enctype": "urlencoded",
+    "content_type": "text/html",
+    "hsts": false,
+    "hsts_max_age": null,
+    "hsts_subdomains": false,
+    "hsts_preload": false,
+    "http_version": "http/1.1",
+    "http3": false,
+    "frame_options": null,
+    "nosniff": false,
+    "referrer_policy": null,
+    "csp": false,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": false,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "phone"
+   },
+   "search_test": {
+    "outcome": null,
+    "http_status": null,
+    "path_prefix": null,
+    "fields_sent": [],
+    "missing": [],
+    "page_kind": null,
+    "result_count": null,
+    "checked_at": null
+   }
+  },
+  "npiprofile": {
+   "schema_version": "4.0.0",
+   "id": "npiprofile",
+   "name": "NPI Profile",
+   "category": "public-records",
+   "domain": "npiprofile.com",
+   "checked_at": "2026-12-07T10:37:56+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Cloudflare challenge on 2026-12-07. Not marked dead. Search was not verified.",
+   "homepage": "https://npiprofile.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": "#fff200",
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": "https://www.canada411.ca/",
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [
+     "/search"
+    ],
+    "paywall": null,
+    "login_wall": null,
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": false,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_checked": true,
+    "captcha_detail": null
+   },
+   "removal": {
+    "url": "https://npiprofile.com/privacy",
+    "final_url": "https://npiprofile.com/privacy",
+    "http_status": 403,
+    "kinds": [
+     "opt_out",
+     "unsubscribe"
+    ],
+    "channels": [
+     "phone"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": false,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": "onetrust",
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": "cloudflare",
+    "outcome": "challenge_page"
+   },
+   "legal": {
+    "privacy_policy_url": "https://npiprofile.com/privacy",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers"
+    ],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://npiprofile.com/privacy",
+     "final_url": "https://npiprofile.com/privacy",
+     "status": 403,
+     "role": "opt_out",
+     "title": "",
+     "liveness": "blocked"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "domain",
+     "site_name"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "npiprofile.com",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": 0,
+    "form_enctype": "urlencoded",
+    "content_type": "text/html",
+    "hsts": false,
+    "hsts_max_age": null,
+    "hsts_subdomains": false,
+    "hsts_preload": false,
+    "http_version": "http/1.1",
+    "http3": false,
+    "frame_options": null,
+    "nosniff": false,
+    "referrer_policy": null,
+    "csp": false,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": false,
+    "search_fillable": false,
+    "search_captcha": false,
+    "search_fields": [],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "phone"
    },
    "search_test": {
     "outcome": null,

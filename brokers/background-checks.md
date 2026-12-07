@@ -2,7 +2,7 @@
 
 Background-check brands and arrest-record portals. A removal here does not erase the government record underneath it.
 
-68 entries. A full read-only link recheck was run on 2026-12-07. Search URLs checked with a synthetic name are dated in the notes.
+69 entries. A full read-only link recheck was run on 2026-12-07. Search URLs checked with a synthetic name are dated in the notes.
 
 | Broker | Opt-out / privacy URL | Notes |
 | --- | --- | --- |
@@ -33,6 +33,7 @@ Background-check brands and arrest-record portals. A removal here does not erase
 | Kentucky Arrests | https://www.kentuckyarrests.org/request-portal | Arrests.org request portal for this state site. The portal URL was responding on 2026-10-01. |
 | LA County Arrest Records | https://www.lacountyarrestrecords.org/ccpa/ | Opt-out or consumer privacy-request page. |
 | LexisNexis | https://consumer.risk.lexisnexis.com/opt | LexisNexis Risk Solutions opt-out for direct marketing, FCRA prescreen lists (including SageStream), and some public-safety suppressions. Some choices require documents. Law-enforcement and FCRA-regulated products are not fully removed. Instructions: https://www.lexisnexis.com/en-us/privacy/for-consumers/opt-out-of-lexisnexis.page. https://optout.lexisnexis.com/ redirects here. |
+| LocatePLUS | https://locateplus.com/privacy-policy/ | US skip-tracing and investigative data site. The privacy policy at this URL answered HTTP 200 on 2026-12-07. The people-search marketing page had no public name form, so the search is not automatable. No request was submitted. |
 | Louisiana Arrests | https://www.louisianaarrests.org/request-portal | Arrests.org request portal for this state site. The portal URL was responding on 2026-10-01. Checked 2026-10-24: the request portal answered HTTP 200. The homepage search script sends the name to infotracer.net/loading, and the on-site /Results URL returned HTTP 404. That InfoTracer page was not opened. |
 | Maine Arrests | https://infotracer.com/do-not-sell-share-my-personal-information/ | Name search on this site has no CAPTCHA. Removal is the InfoTracer opt-out. Email: privacy@infotracer.com. Checked 2026-10-13. No search was submitted. |
 | Maryland Arrests | https://infotracer.com/do-not-sell-share-my-personal-information/ | Name search on this site has no CAPTCHA. Removal is the InfoTracer opt-out. Email: privacy@infotracer.com. Checked 2026-10-13. No search was submitted. |
