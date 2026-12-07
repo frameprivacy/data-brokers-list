@@ -5,8 +5,9 @@
 Compared the people-search category with the Yael Writes opt-out list (updated 2026-12-05), the 2019 glamrock data-broker list, and live checks of those missing names. The only name used was the synthetic name Test Example. No opt-out form was submitted and no page HTML was stored.
 
 - AddressSearch (`addresssearch.com`) was added. Its name search is a GET and the page said No Results for the synthetic name. The privacy policy answered HTTP 200.
-- OpenNPI, Doximity, and LocatePLUS were added as live sites. Their searches are not automatable: OpenNPI's results page had no empty-state sentence, Doximity had no verified name-and-place results URL, and LocatePLUS had no public name form.
-- EveryJoe, Men Stopping Violence, UNPAN, Clustal, NPIdb, and NPI Profile were added. Each opt-out or privacy URL answered a Cloudflare challenge, so they are blocked, not dead, and not automatable.
+- Doximity and LocatePLUS were added as live sites. Their searches are not automatable: Doximity had no verified name-and-place results URL, and LocatePLUS had no public name form.
+- Men Stopping Violence, UNPAN, Clustal, and EveryJoe were not added. They are a nonprofit, a public-administration network, bioinformatics software, and a lifestyle blog, and there is no evidence here that they sell personal data.
+- OpenNPI, NPIdb, and NPI Profile were not added. They republish the public NPPES provider record and were not shown to publish home or personal details beyond that record.
 - PhoneDetective.com redirects to NumberGuru, which is already listed. Ameridex.com is now a decking company. Wink.com is a smart-home site. Those were not added.
 
 ## 2026-12-07 search pass
