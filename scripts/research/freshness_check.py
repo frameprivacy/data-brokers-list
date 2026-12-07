@@ -18,6 +18,7 @@ import bootstrap_path
 
 bootstrap_path.install()
 
+import argparse
 import json
 import ssl
 import threading
@@ -173,6 +174,20 @@ def classify(row: dict, catalog_status: str) -> str:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--rewrite-v1",
+        action="store_true",
+        help="Overwrite the frozen v1 freshness report. Without this flag the command does not write.",
+    )
+    args = parser.parse_args()
+    if not args.rewrite_v1:
+        print(
+            "The v1 freshness report is a frozen snapshot and was not rewritten. "
+            "Run python scripts/research/link_check.py for a read-only recheck of the current catalog. "
+            "Pass --rewrite-v1 only when you mean to replace data/v1/freshness-report.json."
+        )
+        raise SystemExit(2)
     rows = assign_ids(load_catalog())
     by_url: dict[str, list[dict]] = defaultdict(list)
     for row in rows:

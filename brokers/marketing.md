@@ -2,7 +2,7 @@
 
 Marketing and audience brokers. The link is an opt-out or the privacy page the company publishes for consumer requests.
 
-137 entries. Link responses were checked on 2026-10-01 unless a note says otherwise.
+136 entries. A full read-only link recheck was run on 2026-12-07. Earlier check dates stay in the notes.
 
 | Broker | Opt-out / privacy URL | Notes |
 | --- | --- | --- |
@@ -20,14 +20,14 @@ Marketing and audience brokers. The link is an opt-out or the privacy page the c
 | Agile Education Marketing, LLC | https://agile-ed.com/privacy-choices/ | Privacy choices page with the Privacy Request Portal, a Do Not Sell or Share request path, and delete or correct requests. Email: personal_data_opt_out@agile-ed.com. On 2026-11-23 the old URL (https://agile-ed.com/california-privacy-rights/) redirected to this page, which answered HTTP 200. |
 | AGR Marketing Solutions LLC | https://agrmarketingsolutions.com/privacy-policy/ | Privacy notice or privacy-policy page. Use the state-rights, do-not-sell, or request section. |
 | AlikeAudience, Inc. | https://www.alikeaudience.com/privacy-policy/ | Privacy notice or privacy-policy page. Use the state-rights, do-not-sell, or request section. |
-| AllPeople | https://allpeople.com/removal | Opt-out or consumer privacy-request page. Automated checks on 2026-10-01 (HTTP 403) and 2026-11-03 (HTTP 403) were blocked. Open the link in a browser. |
+| AllPeople | https://allpeople.com/removal | Opt-out or consumer privacy-request page. Automated checks on 2026-10-01 (HTTP 403) and 2026-11-03 (HTTP 403) were blocked. Open the link in a browser. Checked 2026-12-07: the page answered HTTP 200. No request was submitted. |
 | AllPeople.biz | https://allpeople.biz/removal | Opt-out or consumer privacy-request page. Automated checks on 2026-10-01 (HTTP 403) and 2026-11-03 (HTTP 403) were blocked. Open the link in a browser. |
 | Alpine Digital Group, Inc. | https://alpinedigitalgroup.com/privacy-rights | Lead generation company that runs insurance and home services quote sites (the California registry lists selectmypolicy.com, selectyourinsurance.com and remodel-guru.com). The Privacy Rights page links a Privacy Request Form for access, deletion and opt-out of sale or sharing, and takes requests at compliance@alpinedigitalgroup.com. Registered with the California data broker registry. Checked 2026-11-01: the page answered HTTP 200. No request was submitted. |
 | AmeriList | https://www.amerilist.com/optout | Opt-out page for AmeriList marketing lists. |
 | Anymail Finder | https://app.anymailfinder.com/opt_out | Opt-out or consumer privacy-request page. |
 | AroundDeal | https://www.arounddeal.com/remove-profile | Opt-out or consumer privacy-request page. |
 | Astoria Company Marketing LLC | https://astoriacompany.com/privacy-policy/ | Privacy notice or privacy-policy page. Use the state-rights, do-not-sell, or request section. |
-| AtData (formerly TowerData) | https://privacyportal-cdn.onetrust.com/dsarwebform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6214ac53-9059-474d-a847-800250556e9d.html | Web opt-out form. Email: privacy@atdata.com. Open-dataset difficulty: easy. |
+| AtData (formerly TowerData) | https://privacyportal-cdn.onetrust.com/dsarwebform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6214ac53-9059-474d-a847-800250556e9d.html | Web opt-out form. Email: privacy@atdata.com. Open-dataset difficulty: easy. Checked 2026-12-07: towerdata.com redirects to atdata.com, and the old TowerData CCPA form opens this same OneTrust portal. The separate TowerData row was merged here. No request was submitted. |
 | Audience Acuity LLC | https://audienceacuity.com/california/ | Opt-out or consumer privacy-request page. An automated check on 2026-10-01 got HTTP 403. A recheck on 2026-11-03 loaded the page (HTTP 200). |
 | Audience Mix LLC | https://www.audiencemix.net/do-no-sell-or-share-my-personal-informat | Privacy notice or privacy-policy page. Use the state-rights, do-not-sell, or request section. Email: privacy@audiencemix.net. Privacy-rights page submitted to the California Data Broker Registry. |
 | AudiencePoint Inc. | https://audiencepoint.com/privacy-policy/ | Consumer privacy requests: privacy@audiencepoint.com. The old /cpra/ path returned HTTP 404 on 2026-10-24. This privacy policy answered HTTP 200. No request was submitted. |
@@ -129,11 +129,10 @@ Marketing and audience brokers. The link is an opt-out or the privacy page the c
 | Spectrum Mailing Lists | https://spectrummailinglists.com/privacy-statement/ | Privacy notice or privacy-policy page. Use the state-rights, do-not-sell, or request section. |
 | Speedeon Data LLC | https://speedeondata.com/privacy-policy/ | Privacy notice or privacy-policy page. Use the state-rights, do-not-sell, or request section. |
 | Sprouts.ai | https://sprouts.ai/privacy-request | Opt-out or consumer privacy-request page. |
-| Statara Solutions LLC | https://statara.com/privacy/ | Opt-out or consumer privacy-request page. Automated checks on 2026-10-01 (HTTP 403) and 2026-11-03 (HTTP 403) were blocked. Open the link in a browser. |
+| Statara Solutions LLC | https://statara.com/privacy-2/ | Opt-out or consumer privacy-request page. Automated checks on 2026-10-01 (HTTP 403) and 2026-11-03 (HTTP 403) were blocked. Open the link in a browser. Checked 2026-12-07: /privacy/ redirected to /privacy-2/ (title "Privacy Policy - Statara Solutions"), which answered HTTP 200. No request was submitted. |
 | Stirista, LLC | https://www.stirista.com/privacy-policy/ | Privacy notice or privacy-policy page. Use the state-rights, do-not-sell, or request section. |
 | Tapad, Inc. | https://crportal.tapad.com/#/ | Published opt-out URL is the site root. Confirm a request form is on the page before sending information. |
 | The Trade Desk | https://adsrvr.org/ | The Trade Desk data access portal for cookie and device choices. Privacy policy: https://www.thetradedesk.com/legal/privacy. |
-| TowerData, Inc. | https://www.towerdata.com/ccpa-form | Opt-out or consumer privacy-request page. Email: privacy@towerdata.com. An automated check on 2026-10-01 got HTTP 403. A recheck on 2026-11-03 loaded the page (HTTP 200). |
 | TrueData | https://truedata.co/opt-out.html | Opt-out page with two web forms, one by email address and one by mobile advertising ID. Email: dataprivacy@truedata.co. The page says the company formerly named TrueData Solutions, Inc. now operates as Twine Data, Inc. (privacy@twinedata.com) and takes its own requests at https://twinedata.com. TrueData Solutions is in the 2026 California data broker registry. Checked 2026-12-03: HTTP 200. |
 | Versium Analytics Inc. | https://versium.com/california-privacy-policy/ | Privacy notice or privacy-policy page. Use the state-rights, do-not-sell, or request section. An automated check on 2026-10-01 got HTTP 429. A recheck on 2026-11-03 loaded the page (HTTP 200). On 2026-10-29 the old URL (https://versium.com/ccpa-privacy-policy) redirected here, and this page answered HTTP 200. No request was submitted. |
 | VoilaNorbert | https://www.voilanorbert.com/privacy-policy/ | Privacy notice or privacy-policy page. Use the state-rights, do-not-sell, or request section. |

@@ -28,7 +28,9 @@ Builds and refreshes the v1 evidence layer. v1 is a frozen snapshot of the earli
 | `python scripts/research/fetch_evidence.py --batch all` | `research/evidence/url-evidence.jsonl` |
 | `python scripts/research/build_dataset.py` | `data/v1/broker-opt-outs.enriched.json` and the generated broker tables |
 | `python scripts/research/validate_dataset.py` | Check only. Warns that v1 is a frozen snapshot |
-| `python scripts/research/freshness_check.py` | `data/v1/freshness-report.json` |
+| `python scripts/research/freshness_check.py` | Refuses to write unless `--rewrite-v1` is set. The v1 report is a frozen snapshot |
+| `python scripts/research/link_check.py` | `research/evidence/link-check.jsonl`. GET only. Does not change the catalog |
+| `python scripts/research/validate_catalog.py` | Check only. CSV, profiles, schemas, and category tables |
 | `python scripts/research/browser_inspect.py` | Headless read of a page. No form is submitted |
 | `python scripts/research/apply_browser_pass.py` | Merges a browser pass into the v1 records |
 | `python scripts/research/fetch_registries.py` | `data/v1/registry-matches.json` |

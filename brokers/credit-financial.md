@@ -2,7 +2,7 @@
 
 Credit bureaus, the prescreen opt-out, and related financial-data companies. A marketing opt-out is separate from a credit freeze.
 
-18 entries. Link responses were checked on 2026-10-01 unless a note says otherwise.
+18 entries. A full read-only link recheck was run on 2026-12-07. Earlier check dates stay in the notes.
 
 | Broker | Opt-out / privacy URL | Notes |
 | --- | --- | --- |

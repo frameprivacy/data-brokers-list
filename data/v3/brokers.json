@@ -1,15 +1,16 @@
 {
  "schema_version": "3.0.0",
- "checked_at": "2026-12-04T05:43:42+00:00",
+ "checked_at": "2026-12-07T04:02:14+00:00",
  "method": "Public pages only: homepage, catalog URL, and mapped privacy, contact, and legal links. robots.txt honored. No form submitted, no login, no CAPTCHA solved. A browser opened lookup homepages the static fetch never read, and catalog URLs that were blocked or failed, when robots.txt allowed the URL. Image fields are URLs, not copied files. People-search listing URLs are not stored. Null means the fetched page did not establish that fact. Every catalog id has a record.",
- "broker_count": 859,
+ "broker_count": 858,
  "counts": {
   "liveness": {
-   "alive": 697,
-   "blocked": 50,
-   "error": 23,
+   "alive": 693,
+   "blocked": 55,
+   "dead": 2,
+   "error": 20,
    "opt_out_missing": 1,
-   "robots_disallowed": 88
+   "robots_disallowed": 87
   },
   "with_logo": 737,
   "with_image": 737,
@@ -675,7 +676,7 @@
    "removal": {
     "url": "https://www.backgroundcheckers.net/optOut/name/landing",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -2939,7 +2940,7 @@
    "removal": {
     "url": "https://www.inmatessearcher.com/optOut/name/landing",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -10800,7 +10801,7 @@
    "removal": {
     "url": "https://www.chexsystems.com/optout",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -11781,7 +11782,7 @@
    "removal": {
     "url": "https://consumer.risk.lexisnexis.com/opt",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -11873,7 +11874,7 @@
    "removal": {
     "url": "https://www.transunion.com/consumer-privacy",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -11965,7 +11966,7 @@
    "removal": {
     "url": "https://6sense.com/privacy-policy/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -12387,7 +12388,7 @@
    "removal": {
     "url": "https://clients.accurateappend.com/public/optout/capture",
     "final_url": "https://clients.accurateappend.com/public/optout/capture",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -16943,7 +16944,7 @@
    "removal": {
     "url": "https://cognism.privacy.saymine.io/cognism",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -21354,7 +21355,7 @@
    "removal": {
     "url": "https://www.lotame.com/privacy/information-privacy-choices-services/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -22295,7 +22296,7 @@
    "removal": {
     "url": "https://apps.melissa.com/user/consumerprivacy.aspx",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -22733,7 +22734,7 @@
    "removal": {
     "url": "https://privacychoices.home.neustar/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -24183,7 +24184,7 @@
    "removal": {
     "url": "https://login.seamless.ai/personalDataRequest",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -24488,9 +24489,9 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://statara.com/privacy/",
-    "final_url": null,
-    "http_status": null,
+    "url": "https://statara.com/privacy-2/",
+    "final_url": "https://statara.com/privacy-2/",
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -24894,203 +24895,6 @@
      "role": "home",
      "title": "",
      "liveness": "dead"
-    }
-   ]
-  },
-  "towerdata-inc": {
-   "schema_version": "3.0.0",
-   "id": "towerdata-inc",
-   "name": "TowerData, Inc.",
-   "category": "marketing",
-   "domain": "towerdata.com",
-   "checked_at": "2026-10-12T23:27:21+00:00",
-   "liveness": "alive",
-   "liveness_detail": "catalog URL redirected and the final page loaded",
-   "homepage": "https://atdata.com/",
-   "logo_url": "https://atdata.com/wp-content/uploads/atdata-logo-exp-col.png",
-   "images": [
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/09/cropped-atdata-site-icon-32x32.png",
-     "kind": "icon",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/09/cropped-atdata-site-icon-192x192.png",
-     "kind": "icon",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/09/cropped-atdata-site-icon-180x180.png",
-     "kind": "apple_touch_icon",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/09/atdata-site-image.jpg",
-     "kind": "og_image",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/05/AtData_logo.png",
-     "kind": "json_ld",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/atdata-logo-exp-col.png",
-     "kind": "logo",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/atdata-logo-exp-whi.png",
-     "kind": "logo",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/08/natureconservatory-hm-logo.png",
-     "kind": "logo",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/08/mazda-hm-logo.png",
-     "kind": "logo",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/08/skims-hm-logo.png",
-     "kind": "logo",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/08/campingworld-hm-logo.png",
-     "kind": "logo",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/08/adidas-hm-logo.png",
-     "kind": "logo",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/08/stellantis-hm-logo.png",
-     "kind": "logo",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/08/staples-hm-logo.png",
-     "kind": "logo",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/08/newyorktimes-hm-logo.png",
-     "kind": "logo",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://atdata.com/wp-content/uploads/2023/09/honda-hm-logo-v2.png",
-     "kind": "logo",
-     "source_page": "https://atdata.com/"
-    },
-    {
-     "url": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/favicon-v2.ico",
-     "kind": "icon",
-     "source_page": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4"
-    }
-   ],
-   "theme_color": null,
-   "languages": [
-    "en"
-   ],
-   "legal_name": "AtData",
-   "search": {
-    "available": false,
-    "method": "none",
-    "page_url": null,
-    "form_action": null,
-    "inputs": [],
-    "url_pattern": null,
-    "directory_prefixes": [],
-    "paywall": null,
-    "login_wall": null
-   },
-   "removal": {
-    "url": "https://www.towerdata.com/ccpa-form",
-    "final_url": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4",
-    "http_status": 200,
-    "kinds": [
-     "opt_out"
-    ],
-    "channels": [
-     "phone"
-    ],
-    "emails": [],
-    "phones": [
-     "1-332-245-4415"
-    ],
-    "postal_address": null,
-    "portal": null,
-    "form_fields": [],
-    "csrf_field_name": null,
-    "requires_profile_url": null,
-    "captcha": {
-     "provider": "recaptcha_v2",
-     "sitekey": null,
-     "pages": [
-      "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4"
-     ]
-    },
-    "consent_vendor": "cookiebot",
-    "success_text": null,
-    "suppression_not_deletion": null,
-    "processing_days": null,
-    "processing_text": null
-   },
-   "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
-   },
-   "legal": {
-    "privacy_policy_url": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4",
-    "terms_url": null,
-    "automation_prohibited": null,
-    "automation_clause": null,
-    "residency": [],
-    "authorized_agent": null,
-    "data_categories": [
-     "identifiers",
-     "commercial"
-    ]
-   },
-   "pages": [
-    {
-     "url": "https://towerdata.com/",
-     "final_url": "https://atdata.com/",
-     "status": 200,
-     "role": "home",
-     "title": "AtData - Email Address Intelligence",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://www.towerdata.com/",
-     "final_url": "https://atdata.com/",
-     "status": 200,
-     "role": "home",
-     "title": "AtData - Email Address Intelligence",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://www.towerdata.com/ccpa-form",
-     "final_url": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4",
-     "status": 200,
-     "role": "catalog",
-     "title": "Privacy Web Form",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4",
-     "final_url": "https://privacyportal.onetrust.com/webform/b38ccfa3-c14a-451e-bf1d-974d1e278b7c/6e9b1df1-280c-4754-b92c-02f50ae1f1f4",
-     "status": 200,
-     "role": "other",
-     "title": "Privacy Web Form",
-     "liveness": "alive"
     }
    ]
   },
@@ -26910,7 +26714,7 @@
    "removal": {
     "url": "https://360-media-direct.privacy.saymine.io/360_Media_Direct",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -27085,7 +26889,7 @@
    "removal": {
     "url": "https://privacy.5x5data.com/5x5/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -30078,7 +29882,7 @@
    "removal": {
     "url": "https://www.arivify.com/removal",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -31356,7 +31160,7 @@
    "removal": {
     "url": "https://blis.com/privacy-centre/",
     "final_url": "https://blis.com/privacy-centre/",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "do_not_sell"
     ],
@@ -32610,7 +32414,7 @@
    "removal": {
     "url": "https://www.checksecrets.com/optOut/name/landing",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -34388,7 +34192,7 @@
    "removal": {
     "url": "https://www.costar.com/about/privacy-notice",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -35003,7 +34807,7 @@
    "removal": {
     "url": "https://datadecisionsgroup.com/privacy-policy/",
     "final_url": "https://datadecisionsgroup.com/privacy-policy/",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -37489,7 +37293,7 @@
    "removal": {
     "url": "https://dsrp.pii.ai/p/7886d230-6f28-42d6-ba95-7d141f0a6520/submit.html",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -38687,7 +38491,7 @@
    "removal": {
     "url": "https://ekata.com/privacy-policy/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -38779,7 +38583,7 @@
    "removal": {
     "url": "https://www.enformion.com/privacy-policy/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -42111,7 +41915,7 @@
    "removal": {
     "url": "https://getemail.io/privacy_policy/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -42479,7 +42283,7 @@
    "removal": {
     "url": "https://gladiknow.com/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -44979,7 +44783,7 @@
    "removal": {
     "url": "https://www.personsearchers.com/optOut/name/landing",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -45079,7 +44883,7 @@
    "removal": {
     "url": "https://www.privatereports.com/optOut/name/landingPage",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -45298,7 +45102,7 @@
    "removal": {
     "url": "https://information.com/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -47627,7 +47431,7 @@
    "removal": {
     "url": "https://kiwisearches.com/privacy",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -47807,7 +47611,7 @@
    "removal": {
     "url": "https://www.rbarrel.com/privacy-center/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -48280,7 +48084,7 @@
    "removal": {
     "url": "https://www.l2-data.com/california-privacy-rights-for-california-residents-only/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -50034,7 +49838,7 @@
    "removal": {
     "url": "https://lookify.io/opt-out",
     "final_url": "https://lookify.io/opt-out",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -50854,7 +50658,7 @@
    "removal": {
     "url": "https://mediawallah.com/privacy-policy/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 202,
     "kinds": [
      "opt_out"
     ],
@@ -52245,7 +52049,7 @@
    "removal": {
     "url": "https://namesandfacts.com/do-not-sell-my-info",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "do_not_sell"
     ],
@@ -52680,9 +52484,9 @@
    "name": "NumLooker",
    "category": "other",
    "domain": "numlooker.com",
-   "checked_at": "2026-10-12T23:23:21+00:00",
-   "liveness": "error",
-   "liveness_detail": "ReadTimeout: HTTPSConnectionPool(host='numlooker.com', port=443): Read timed out. (read timeout=18)",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Cloudflare challenge (HTTP 403, \"Just a moment\") on 2026-12-07. Earlier checks timed out or returned HTTP 502. A block is not proof the site is gone.",
    "homepage": "https://numlooker.com/",
    "logo_url": null,
    "images": [],
@@ -52703,7 +52507,7 @@
    "removal": {
     "url": "https://numlooker.com/remove-my-info",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -56496,7 +56300,7 @@
    "removal": {
     "url": "https://www.propertyiq.com/opt-out/address-search",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -58845,9 +58649,9 @@
    "name": "Rhetorik Limited",
    "category": "other",
    "domain": "rhetorik.com",
-   "checked_at": "2026-10-12T23:24:59+00:00",
+   "checked_at": "2026-12-07T04:02:14+00:00",
    "liveness": "alive",
-   "liveness_detail": "catalog URL loaded",
+   "liveness_detail": "Site is back. Homepage and do-not-sell page answered HTTP 200 on 2026-12-07. The stored search form is a contact form, not a person search.",
    "homepage": "https://rhetorik.com/",
    "logo_url": "https://rhetorik.com/wp-content/uploads/2025/06/rhetorik-a-lightcast-company-logo.png",
    "images": [
@@ -59561,7 +59365,7 @@
    "removal": {
     "url": "https://salutarydata.com/privacy-opt-out-and-disclosure-form/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -63978,7 +63782,7 @@
    "removal": {
     "url": "https://privacy.targetsmart.com/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -64308,170 +64112,6 @@
      "status": 200,
      "role": "legal",
      "title": "Legal Relationship of a Foster Parent",
-     "liveness": "alive"
-    }
-   ]
-  },
-  "terminus-software-inc": {
-   "schema_version": "3.0.0",
-   "id": "terminus-software-inc",
-   "name": "Terminus Software, Inc.",
-   "category": "other",
-   "domain": "terminus.com",
-   "checked_at": "2026-10-12T23:26:54+00:00",
-   "liveness": "alive",
-   "liveness_detail": "catalog URL loaded",
-   "homepage": "https://demandscience.com?utm_campaign=terminus-redirect",
-   "logo_url": "https://demandscience.com/wp-content/uploads/2022/05/whote-logo.svg",
-   "images": [
-    {
-     "url": "https://demandscience.com/wp-content/uploads/2023/05/cropped-favicon-32x32.png",
-     "kind": "icon",
-     "source_page": "https://demandscience.com?utm_campaign=terminus-redirect"
-    },
-    {
-     "url": "https://demandscience.com/wp-content/uploads/2023/05/cropped-favicon-192x192.png",
-     "kind": "icon",
-     "source_page": "https://demandscience.com?utm_campaign=terminus-redirect"
-    },
-    {
-     "url": "https://demandscience.com/wp-content/uploads/2023/05/cropped-favicon-180x180.png",
-     "kind": "apple_touch_icon",
-     "source_page": "https://demandscience.com?utm_campaign=terminus-redirect"
-    },
-    {
-     "url": "https://demandscience.com/wp-content/uploads/2026/07/demandscience-dark-progress-ring.svg",
-     "kind": "og_image",
-     "source_page": "https://demandscience.com?utm_campaign=terminus-redirect"
-    },
-    {
-     "url": "https://demandscience.com/wp-content/uploads/2022/05/ds-logo.svg",
-     "kind": "json_ld",
-     "source_page": "https://demandscience.com?utm_campaign=terminus-redirect"
-    },
-    {
-     "url": "https://demandscience.com/wp-content/uploads/2022/05/whote-logo.svg",
-     "kind": "logo",
-     "source_page": "https://demandscience.com?utm_campaign=terminus-redirect"
-    },
-    {
-     "url": "https://demandscience.com/wp-content/uploads/2024/02/demandscience_horizontal_white.svg",
-     "kind": "logo",
-     "source_page": "https://demandscience.com?utm_campaign=terminus-redirect"
-    },
-    {
-     "url": "https://demandscience.com/wp-content/uploads/2025/02/homepage.jpg",
-     "kind": "og_image",
-     "source_page": "https://demandscience.com/privacy-policy?utm_campaign=terminus-redirect"
-    }
-   ],
-   "theme_color": null,
-   "languages": [
-    "en"
-   ],
-   "legal_name": "DemandScience",
-   "search": {
-    "available": false,
-    "method": "none",
-    "page_url": null,
-    "form_action": null,
-    "inputs": [],
-    "url_pattern": null,
-    "directory_prefixes": [],
-    "paywall": null,
-    "login_wall": null
-   },
-   "removal": {
-    "url": "https://demandscience.com/privacy-policy?utm_campaign=terminus-redirect",
-    "final_url": "https://demandscience.com/privacy-policy?utm_campaign=terminus-redirect",
-    "http_status": 200,
-    "kinds": [
-     "opt_out"
-    ],
-    "channels": [
-     "web_form",
-     "phone"
-    ],
-    "emails": [],
-    "phones": [
-     "+1-857-770-1744"
-    ],
-    "postal_address": null,
-    "portal": null,
-    "form_fields": [
-     {
-      "name": "811663_117947pi_811663_117947",
-      "type": "email",
-      "canonical": "email",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": "Enter business email"
-     },
-     {
-      "name": "privacy_policy_sidebar",
-      "type": "checkbox",
-      "canonical": null,
-      "required": true,
-      "autocomplete": null,
-      "placeholder": null
-     }
-    ],
-    "csrf_field_name": null,
-    "requires_profile_url": null,
-    "captcha": {
-     "provider": null,
-     "sitekey": null,
-     "pages": []
-    },
-    "consent_vendor": "trustarc",
-    "success_text": null,
-    "suppression_not_deletion": null,
-    "processing_days": null,
-    "processing_text": null
-   },
-   "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
-   },
-   "legal": {
-    "privacy_policy_url": "https://demandscience.com/privacy-policy?utm_campaign=terminus-redirect",
-    "terms_url": null,
-    "automation_prohibited": null,
-    "automation_clause": null,
-    "residency": [
-     "US-CA",
-     "US"
-    ],
-    "authorized_agent": null,
-    "data_categories": [
-     "identifiers",
-     "internet_activity",
-     "employment"
-    ]
-   },
-   "pages": [
-    {
-     "url": "https://terminus.com/",
-     "final_url": "https://demandscience.com?utm_campaign=terminus-redirect",
-     "status": 200,
-     "role": "home",
-     "title": "DemandScience | B2B Buyer Intelligence for More PipelineSearchSearch",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://www.terminus.com/",
-     "final_url": "https://demandscience.com?utm_campaign=terminus-redirect",
-     "status": 200,
-     "role": "home",
-     "title": "DemandScience | B2B Buyer Intelligence for More PipelineSearchSearch",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://demandscience.com/privacy-policy?utm_campaign=terminus-redirect",
-     "final_url": "https://demandscience.com/privacy-policy?utm_campaign=terminus-redirect",
-     "status": 200,
-     "role": "catalog",
-     "title": "Privacy Policy - DemandScienceSearchSearch",
      "liveness": "alive"
     }
    ]
@@ -65209,7 +64849,7 @@
    "removal": {
     "url": "https://trestleiq.com/privacy-policy/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -66695,9 +66335,9 @@
    "name": "US Data Corporation",
    "category": "other",
    "domain": "usdatacorporation.com",
-   "checked_at": "2026-10-12T23:27:49+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "error",
+   "liveness_detail": "Opt-out page and homepage answered HTTP 502 on 2026-12-07. The domain still resolves.",
    "homepage": "https://usdatacorporation.com/",
    "logo_url": null,
    "images": [],
@@ -66718,7 +66358,7 @@
    "removal": {
     "url": "https://www.usdatacorporation.com/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 502,
     "kinds": [
      "opt_out"
     ],
@@ -69111,7 +68751,7 @@
    "removal": {
     "url": "https://www.weinform.org/optOut/name/landing",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -69376,7 +69016,7 @@
    "removal": {
     "url": "https://www.winrdata.com/privacy-policy/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -69689,7 +69329,7 @@
    "removal": {
     "url": "https://www.wyty.com/remove/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -71464,7 +71104,7 @@
    "removal": {
     "url": "https://www.truthfinder.com/opt-out/v2/submit/",
     "final_url": "https://app.truthfinder.com/privacy-center/",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -71608,7 +71248,7 @@
    "removal": {
     "url": "https://www.beenverified.com/app/optout/search",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -71831,7 +71471,7 @@
    "removal": {
     "url": "https://www.beenverified.com/app/optout/search",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -71972,7 +71612,7 @@
    "removal": {
     "url": "https://checkpeople.com/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -72129,7 +71769,7 @@
    "removal": {
     "url": "https://www.classmates.com/about/privacy#p-8",
     "final_url": "https://www.classmates.com/about/privacy#p-8",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -72208,9 +71848,9 @@
    "name": "CocoFinder",
    "category": "people-search",
    "domain": "cocofinder.com",
-   "checked_at": "2026-12-04T05:42:39+00:00",
-   "liveness": "alive",
-   "liveness_detail": "catalog URL loaded",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Cloudflare challenge (HTTP 403, \"Just a moment\") on 2026-12-07. Earlier checks timed out or returned HTTP 502. A block is not proof the site is gone.",
    "homepage": "https://cocofinder.com/",
    "logo_url": null,
    "images": [],
@@ -72231,7 +71871,7 @@
    "removal": {
     "url": "https://cocofinder.com/remove-my-info",
     "final_url": "https://cocofinder.com/remove-my-info",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -72300,9 +71940,9 @@
    "name": "CocoFinder.net",
    "category": "people-search",
    "domain": "cocofinder.net",
-   "checked_at": "2026-10-12T23:15:05+00:00",
-   "liveness": "error",
-   "liveness_detail": "ReadTimeout: HTTPSConnectionPool(host='cocofinder.com', port=443): Read timed out. (read timeout=18)",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Cloudflare challenge (HTTP 403, \"Just a moment\") on 2026-12-07. Earlier checks timed out or returned HTTP 502. A block is not proof the site is gone.",
    "homepage": "https://cocofinder.net/",
    "logo_url": null,
    "images": [],
@@ -72323,7 +71963,7 @@
    "removal": {
     "url": "https://cocofinder.net/remove-my-info",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -72508,7 +72148,7 @@
    "removal": {
     "url": "https://www.truthfinder.com/opt-out/v2/submit/",
     "final_url": "https://app.truthfinder.com/privacy-center/",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -72954,7 +72594,7 @@
    "removal": {
     "url": "https://www.cyberbackgroundchecks.com/removal",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -73987,9 +73627,9 @@
    "name": "FastPeopleSearch.io",
    "category": "people-search",
    "domain": "fastpeoplesearch.io",
-   "checked_at": "2026-10-12T23:17:58+00:00",
-   "liveness": "error",
-   "liveness_detail": "ReadTimeout: HTTPSConnectionPool(host='fastpeoplesearch.io', port=443): Read timed out. (read timeout=18)",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Cloudflare challenge (HTTP 403, \"Just a moment\") on 2026-12-07. Earlier checks timed out or returned HTTP 502. A block is not proof the site is gone.",
    "homepage": "https://fastpeoplesearch.io/",
    "logo_url": null,
    "images": [],
@@ -74010,7 +73650,7 @@
    "removal": {
     "url": "https://fastpeoplesearch.io/remove-my-info",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -74102,7 +73742,7 @@
    "removal": {
     "url": "https://findpeoplefast.net/company/remove-my-info",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -74194,7 +73834,7 @@
    "removal": {
     "url": "https://www.findpeoplesearch.com/customerservice/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -74336,7 +73976,7 @@
    "removal": {
     "url": "https://www.freepeopledirectory.com/optout",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -74451,7 +74091,7 @@
    "removal": {
     "url": "https://freepeoplesearch.com/privacy-policy/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -74563,7 +74203,7 @@
    "removal": {
     "url": "https://www.beenverified.com/app/optout/search",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -75003,7 +74643,7 @@
    "removal": {
     "url": "https://www.peoplesearch123.com/optOut/name/landing",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -75128,7 +74768,7 @@
    "removal": {
     "url": "https://www.peoplesearcher.com/optOut/name/landing",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -75261,7 +74901,7 @@
    "removal": {
     "url": "https://www.peoplesearchusa.org/optOut/name/landing",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -75616,7 +75256,7 @@
    "removal": {
     "url": "https://clicksearch.us/optout",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -76144,7 +75784,7 @@
    "removal": {
     "url": "https://www.truthfinder.com/privacy-center",
     "final_url": "https://app.truthfinder.com/privacy-center/",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -77302,7 +76942,7 @@
    "removal": {
     "url": "https://www.beenverified.com/app/optout/search",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -77470,7 +77110,7 @@
    "removal": {
     "url": "https://www.truthfinder.com/opt-out/v2/submit/",
     "final_url": "https://app.truthfinder.com/privacy-center/",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -77612,7 +77252,7 @@
    "removal": {
     "url": "https://www.beenverified.com/app/optout/search",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -77902,9 +77542,9 @@
    "name": "OpenPeopleSearch",
    "category": "people-search",
    "domain": "openpeoplesearch.com",
-   "checked_at": "2026-10-12T23:22:18+00:00",
+   "checked_at": "2026-12-07T04:02:14+00:00",
    "liveness": "alive",
-   "liveness_detail": "catalog URL loaded",
+   "liveness_detail": "Homepage is the Open People Search API and /Consumer is \"Remove My Info\". Both answered HTTP 200 on 2026-12-07.",
    "homepage": "https://openpeoplesearch.com/",
    "logo_url": "https://openpeoplesearch.com/img/OPS-logo.png",
    "images": [
@@ -78110,7 +77750,7 @@
    "removal": {
     "url": "https://www.beenverified.com/app/optout/search",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -79116,7 +78756,7 @@
    "removal": {
     "url": "https://www.peoplefinders.com/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -79238,7 +78878,7 @@
    "removal": {
     "url": "https://www.beenverified.com/app/optout/search",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -79578,7 +79218,7 @@
    "removal": {
     "url": "https://www.peoplesearchnow.com/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -79767,7 +79407,7 @@
    "removal": {
     "url": "https://www.beenverified.com/app/optout/search",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -79933,7 +79573,7 @@
    "removal": {
     "url": "https://www.peoplewhiz.com/remove-my-info",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -81010,7 +80650,7 @@
    "removal": {
     "url": "https://www.privaterecords.net/optOut/name/landing",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -81687,7 +81327,7 @@
    "removal": {
     "url": "https://realpeoplesearch.com/about/remove-my-info",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -81889,7 +81529,7 @@
    "removal": {
     "url": "https://members.recordsfinder.com/ccpaOptOut",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -82099,7 +81739,7 @@
    "removal": {
     "url": "https://www.truthfinder.com/opt-out/v2/submit/",
     "final_url": "https://app.truthfinder.com/privacy-center/",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -82285,7 +81925,7 @@
    "removal": {
     "url": "https://www.truthfinder.com/opt-out/v2/submit/",
     "final_url": "https://app.truthfinder.com/privacy-center/",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -83112,7 +82752,7 @@
    "removal": {
     "url": "https://searchpeoplefree.net/resource/remove-my-info",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -83229,9 +82869,9 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://members.searchquarry.com/opt-out",
-    "final_url": null,
-    "http_status": null,
+    "url": "https://www.searchquarry.com/privacy-choices/",
+    "final_url": "https://www.searchquarry.com/privacy-choices/",
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -85134,7 +84774,7 @@
    "removal": {
     "url": "https://www.spyfly.com/help-center/privacy",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -85309,7 +84949,7 @@
    "removal": {
     "url": "https://members.staterecords.org/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -85680,7 +85320,7 @@
    "removal": {
     "url": "https://thatsthem.com/optout",
     "final_url": "https://thatsthem.com/optout",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "opt_out",
      "do_not_sell"
@@ -86260,9 +85900,9 @@
    "name": "TruePeopleSearch.net",
    "category": "people-search",
    "domain": "truepeoplesearch.net",
-   "checked_at": "2026-10-12T23:29:00+00:00",
-   "liveness": "error",
-   "liveness_detail": "ReadTimeout: HTTPSConnectionPool(host='truepeoplesearch.net', port=443): Read timed out. (read timeout=18)",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Cloudflare challenge (HTTP 403, \"Just a moment\") on 2026-12-07. Earlier checks timed out or returned HTTP 502. A block is not proof the site is gone.",
    "homepage": "https://truepeoplesearch.net/",
    "logo_url": null,
    "images": [],
@@ -86283,7 +85923,7 @@
    "removal": {
     "url": "https://truepeoplesearch.net/remove-my-info",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -86657,7 +86297,7 @@
    "removal": {
     "url": "https://ufind.name/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -86984,7 +86624,7 @@
    "removal": {
     "url": "https://unmask.com/opt-out/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -87076,7 +86716,7 @@
    "removal": {
     "url": "https://uspeoplesearch.com/purge-my-data/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -87622,7 +87262,7 @@
    "removal": {
     "url": "https://www.usatrace.com/your-privacy/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 202,
     "kinds": [
      "opt_out"
     ],
@@ -87821,7 +87461,7 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.usphonebook.com/opt-out",
+    "url": "https://www.usphonebook.com/removal",
     "final_url": "https://www.usphonebook.com/removal",
     "http_status": 200,
     "kinds": [
@@ -88335,7 +87975,7 @@
    "removal": {
     "url": "https://veripages.com/inner/control-privacy",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -89492,7 +89132,7 @@
    "removal": {
     "url": "https://njpropertyrecords.com/redaction",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -89805,7 +89445,7 @@
    "removal": {
     "url": "https://dashboard.propertyrec.com/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 429,
     "kinds": [
      "opt_out"
     ],
@@ -89999,7 +89639,7 @@
    "removal": {
     "url": "https://dashboard.propertyrecord.com/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 429,
     "kinds": [
      "opt_out"
     ],
@@ -90174,7 +89814,7 @@
    "removal": {
     "url": "https://dashboard.propertyrecs.com/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 429,
     "kinds": [
      "opt_out"
     ],
@@ -90330,7 +89970,7 @@
    "removal": {
     "url": "https://dashboard.propertyrecs.com/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 429,
     "kinds": [
      "opt_out"
     ],
@@ -90851,7 +90491,7 @@
    "removal": {
     "url": "https://dashboard.publicrecords.us/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 429,
     "kinds": [
      "opt_out"
     ],
@@ -107383,7 +107023,7 @@
    "removal": {
     "url": "https://www.fastbackgroundcheck.com/",
     "final_url": "https://www.fastbackgroundcheck.com/",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "do_not_sell"
     ],
@@ -112935,7 +112575,7 @@
    "removal": {
     "url": "https://www.commercesignals.com",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -125134,90 +124774,6 @@
     }
    ]
   },
-  "411locate": {
-   "schema_version": "3.0.0",
-   "id": "411locate",
-   "name": "411Locate",
-   "category": "people-search",
-   "domain": "411locate.com",
-   "checked_at": "2026-10-12T23:10:09+00:00",
-   "liveness": "alive",
-   "liveness_detail": "catalog URL loaded",
-   "homepage": "https://411locate.com/",
-   "logo_url": null,
-   "images": [],
-   "theme_color": null,
-   "languages": [],
-   "legal_name": null,
-   "search": {
-    "available": false,
-    "method": "none",
-    "page_url": null,
-    "form_action": null,
-    "inputs": [],
-    "url_pattern": null,
-    "directory_prefixes": [],
-    "paywall": null,
-    "login_wall": null
-   },
-   "removal": {
-    "url": "https://www.411locate.com/",
-    "final_url": "https://411locate.com/",
-    "http_status": 200,
-    "kinds": [
-     "opt_out"
-    ],
-    "channels": [],
-    "emails": [],
-    "phones": [],
-    "postal_address": null,
-    "portal": null,
-    "form_fields": [],
-    "csrf_field_name": null,
-    "requires_profile_url": null,
-    "captcha": {
-     "provider": null,
-     "sitekey": null,
-     "pages": []
-    },
-    "consent_vendor": null,
-    "success_text": null,
-    "suppression_not_deletion": null,
-    "processing_days": null,
-    "processing_text": null
-   },
-   "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
-   },
-   "legal": {
-    "privacy_policy_url": null,
-    "terms_url": null,
-    "automation_prohibited": null,
-    "automation_clause": null,
-    "residency": [],
-    "authorized_agent": null,
-    "data_categories": []
-   },
-   "pages": [
-    {
-     "url": "https://411locate.com/",
-     "final_url": "https://411locate.com/",
-     "status": 200,
-     "role": "home",
-     "title": "",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://www.411locate.com/",
-     "final_url": "https://www.411locate.com/",
-     "status": 200,
-     "role": "home",
-     "title": "",
-     "liveness": "alive"
-    }
-   ]
-  },
   "americaphonebook": {
    "schema_version": "3.0.0",
    "id": "americaphonebook",
@@ -126488,8 +126044,8 @@
     "login_wall": null
    },
    "removal": {
-    "url": "https://www.phonebooks.com/",
-    "final_url": "https://www.spydialer.com/",
+    "url": "https://www.spydialer.com/optout",
+    "final_url": "https://www.spydialer.com/optout",
     "http_status": 200,
     "kinds": [
      "opt_out"
@@ -127070,7 +126626,7 @@
    "removal": {
     "url": "https://www.usapeopledata.com/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -132620,7 +132176,7 @@
    "removal": {
     "url": "https://app.irbsearch.com/Rosa/personaldata/optout",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -132896,7 +132452,7 @@
    "removal": {
     "url": "https://kaspr.privacy.saymine.io/kaspr",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -134210,7 +133766,7 @@
    "removal": {
     "url": "https://www.propertyshark.com/mason/text/privacy_policy.html",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -135017,7 +134573,7 @@
    "removal": {
     "url": "https://adsrvr.org/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -135103,7 +134659,7 @@
    "removal": {
     "url": "https://www.tracers.com/do-not-sell/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "do_not_sell"
     ],
@@ -135195,7 +134751,7 @@
    "removal": {
     "url": "https://www.transunion.ca/legal/privacy-policy",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -135733,7 +135289,7 @@
    "removal": {
     "url": "https://voteref.com/Content/PrivacyPolicy",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -136499,7 +136055,7 @@
    "removal": {
     "url": "https://youradchoices.com/control",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -138368,7 +137924,7 @@
    "removal": {
     "url": "https://www.adapt.io/check-my-email",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -139890,7 +139446,7 @@
    "removal": {
     "url": "https://allpeople.com/removal",
     "final_url": "https://allpeople.com/removal",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -140959,7 +140515,7 @@
    "removal": {
     "url": "https://giglio-bradylist.com/request-removal-0",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -141108,7 +140664,7 @@
    "removal": {
     "url": "https://www.buzzfile.com/Company/Remove",
     "final_url": "https://www.buzzfile.com/Company/Remove",
-    "http_status": 200,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -141919,7 +141475,7 @@
    "removal": {
     "url": "https://dashboard.courtrec.com/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 202,
     "kinds": [
      "opt_out"
     ],
@@ -143236,7 +142792,7 @@
    "removal": {
     "url": "https://www.fmadata.com/opt-out-requests/new",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -146769,7 +146325,7 @@
    "removal": {
     "url": "https://npir.org/privacy",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -147312,7 +146868,7 @@
    "removal": {
     "url": "https://nexsales.com/privacy-policy",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -149992,7 +149548,7 @@
    "removal": {
     "url": "https://validnumber.com/doc/privacy/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -158354,220 +157910,6 @@
     }
    ]
   },
-  "cooperative-funeraire-de-l-estrie": {
-   "schema_version": "3.0.0",
-   "id": "cooperative-funeraire-de-l-estrie",
-   "name": "Coopérative funéraire de l'Estrie",
-   "category": "other",
-   "domain": "coopfuneraireestrie.com",
-   "checked_at": "2026-11-02T09:57:08+00:00",
-   "liveness": "alive",
-   "liveness_detail": "catalog URL redirected and the final page loaded",
-   "homepage": "https://coopfuneraireestrie.com/en",
-   "logo_url": "https://coopfuneraireestrie.com/web/image/129696-f5546446/logos%20Espace%20Famille-VF-header.webp",
-   "images": [
-    {
-     "url": "https://coopfuneraireestrie.com/web/image/website/1/favicon?unique=5c24a20",
-     "kind": "apple_touch_icon",
-     "source_page": "https://coopfuneraireestrie.com/en"
-    },
-    {
-     "url": "https://coopfuneraireestrie.com/web/image/189063-edc75208/Logo_Noir%402x%20%283%29.png",
-     "kind": "og_image",
-     "source_page": "https://coopfuneraireestrie.com/en"
-    },
-    {
-     "url": "https://coopfuneraireestrie.com/web/image/129696-f5546446/logos%20Espace%20Famille-VF-header.webp",
-     "kind": "logo",
-     "source_page": "https://coopfuneraireestrie.com/en"
-    },
-    {
-     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo/Coop%C3%A9rative%20fun%C3%A9raire%20de%20l'estrie?unique=5c24a20",
-     "kind": "logo",
-     "source_page": "https://coopfuneraireestrie.com/en"
-    },
-    {
-     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo?unique=5c24a20",
-     "kind": "og_image",
-     "source_page": "https://coopfuneraireestrie.com/en/contactus"
-    },
-    {
-     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo/300x300?unique=5c24a20",
-     "kind": "twitter_image",
-     "source_page": "https://coopfuneraireestrie.com/en/contactus"
-    }
-   ],
-   "theme_color": null,
-   "languages": [
-    "en"
-   ],
-   "legal_name": null,
-   "search": {
-    "available": true,
-    "method": "http_get",
-    "page_url": "https://coopfuneraireestrie.com/en",
-    "form_action": "https://coopfuneraireestrie.com/en/website/search",
-    "inputs": [
-     {
-      "name": "search",
-      "type": "search",
-      "canonical": "full_name",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": "Search..."
-     },
-     {
-      "name": "order",
-      "type": "hidden",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     }
-    ],
-    "url_pattern": "https://coopfuneraireestrie.com/en/website/search?search={search}",
-    "directory_prefixes": [],
-    "paywall": null,
-    "login_wall": null
-   },
-   "removal": {
-    "url": "https://coopfuneraireestrie.com/nous-joindre",
-    "final_url": "https://coopfuneraireestrie.com/en/contactus",
-    "http_status": 200,
-    "kinds": [
-     "opt_out"
-    ],
-    "channels": [
-     "web_form"
-    ],
-    "emails": [],
-    "phones": [],
-    "postal_address": null,
-    "portal": null,
-    "form_fields": [
-     {
-      "name": "name",
-      "type": "text",
-      "canonical": "full_name",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "phone",
-      "type": "tel",
-      "canonical": "phone",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "email_from",
-      "type": "email",
-      "canonical": "email",
-      "required": true,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "company",
-      "type": "text",
-      "canonical": null,
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "subject",
-      "type": "text",
-      "canonical": null,
-      "required": true,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "description",
-      "type": "text",
-      "canonical": null,
-      "required": true,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "email_to",
-      "type": "hidden",
-      "canonical": "email",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     },
-     {
-      "name": "website_form_signature",
-      "type": "hidden",
-      "canonical": "signature",
-      "required": false,
-      "autocomplete": null,
-      "placeholder": null
-     }
-    ],
-    "csrf_field_name": null,
-    "requires_profile_url": null,
-    "captcha": {
-     "provider": null,
-     "sitekey": null,
-     "pages": []
-    },
-    "consent_vendor": null,
-    "success_text": null,
-    "suppression_not_deletion": null,
-    "processing_days": null,
-    "processing_text": null
-   },
-   "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
-   },
-   "legal": {
-    "privacy_policy_url": null,
-    "terms_url": null,
-    "automation_prohibited": null,
-    "automation_clause": null,
-    "residency": [
-     "CA-QC"
-    ],
-    "authorized_agent": null,
-    "data_categories": [
-     "identifiers",
-     "internet_activity"
-    ]
-   },
-   "pages": [
-    {
-     "url": "https://coopfuneraireestrie.com/",
-     "final_url": "https://coopfuneraireestrie.com/en",
-     "status": 200,
-     "role": "home",
-     "title": "Accueil | Coopérative funéraire de l'estrie",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://www.coopfuneraireestrie.com/",
-     "final_url": "https://coopfuneraireestrie.com/en",
-     "status": 200,
-     "role": "home",
-     "title": "Accueil | Coopérative funéraire de l'estrie",
-     "liveness": "alive"
-    },
-    {
-     "url": "https://coopfuneraireestrie.com/nous-joindre",
-     "final_url": "https://coopfuneraireestrie.com/en/contactus",
-     "status": 200,
-     "role": "catalog",
-     "title": "Contact Us | Coopérative funéraire de l'estrie",
-     "liveness": "alive"
-    }
-   ]
-  },
   "residence-funeraire-lac-st-jean": {
    "schema_version": "3.0.0",
    "id": "residence-funeraire-lac-st-jean",
@@ -162434,9 +161776,9 @@
    "name": "Mugshots.com",
    "category": "background-checks",
    "domain": "mugshots.com",
-   "checked_at": "2026-10-25T04:17:53+00:00",
-   "liveness": "alive",
-   "liveness_detail": "catalog URL loaded",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "dead",
+   "liveness_detail": "mugshots.com has no address in public DNS on 2026-12-07 (Cloudflare DNS NOERROR, no A record). Connections fail.",
    "homepage": "https://mugshots.com/",
    "logo_url": "https://mugshots.com/favicon.png",
    "images": [
@@ -163166,7 +162508,7 @@
    "removal": {
     "url": "https://www.npinumberlookup.org/contact.php",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -164343,7 +163685,7 @@
    "removal": {
     "url": "https://funerairepassagefuneral.ca/en/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -164851,7 +164193,7 @@
    "removal": {
     "url": "https://www.remembering.ca/static/support",
     "final_url": "https://www.remembering.ca/static/support",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -166569,7 +165911,7 @@
    "removal": {
     "url": "https://www.barrietoday.com/privacy",
     "final_url": "https://www.barrietoday.com/privacy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -166755,7 +166097,7 @@
    "removal": {
     "url": "https://www.timminstoday.com/privacy-policy",
     "final_url": "https://www.timminstoday.com/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -166927,7 +166269,7 @@
    "removal": {
     "url": "https://www.newmarkettoday.ca/other/privacy-policy",
     "final_url": "https://www.newmarkettoday.ca/other/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -167021,7 +166363,7 @@
    "removal": {
     "url": "https://www.cambridgetoday.ca/other/privacy-policy",
     "final_url": "https://www.cambridgetoday.ca/other/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -167662,7 +167004,7 @@
    "removal": {
     "url": "https://www.bradfordtoday.ca/other/privacy-policy",
     "final_url": "https://www.bradfordtoday.ca/other/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -167835,7 +167177,7 @@
    "removal": {
     "url": "https://www.innisfiltoday.ca/other/privacy-policy",
     "final_url": "https://www.innisfiltoday.ca/other/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -168010,7 +167352,7 @@
    "removal": {
     "url": "https://www.midlandtoday.ca/other/privacy-policy",
     "final_url": "https://www.midlandtoday.ca/other/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -168102,7 +167444,7 @@
    "removal": {
     "url": "https://www.stalbertgazette.com/other/privacy-policy",
     "final_url": "https://www.stalbertgazette.com/other/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -168242,7 +167584,7 @@
    "removal": {
     "url": "https://canadacompanyregistry.ca/privacy",
     "final_url": "https://canadacompanyregistry.ca/privacy",
-    "http_status": 200,
+    "http_status": 530,
     "kinds": [
      "do_not_sell"
     ],
@@ -168913,7 +168255,7 @@
    "removal": {
     "url": "https://assistance.pagesjaunes.fr/hc/fr/articles/360017929780-Je-suis-un-particulier-et-je-souhaite-effacer-l-ensemble-de-mes-donn%C3%A9es-sur-PagesBlanches",
     "final_url": "https://assistance.pagesjaunes.fr/hc/fr/articles/360017929780-Je-suis-un-particulier-et-je-souhaite-effacer-l-ensemble-de-mes-donn%C3%A9es-sur-PagesBlanches",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -170399,7 +169741,7 @@
    "removal": {
     "url": "https://www.moosejawtoday.com/other/privacy-policy",
     "final_url": "https://www.moosejawtoday.com/other/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -170491,7 +169833,7 @@
    "removal": {
     "url": "https://www.tbnewswatch.com/privacy-policy",
     "final_url": "https://www.tbnewswatch.com/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -170583,7 +169925,7 @@
    "removal": {
     "url": "https://www.burlingtontoday.com/other/privacy-policy",
     "final_url": "https://www.burlingtontoday.com/other/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -170675,7 +170017,7 @@
    "removal": {
     "url": "https://www.miltontoday.ca/other/privacy-policy",
     "final_url": "https://www.miltontoday.ca/other/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -170767,7 +170109,7 @@
    "removal": {
     "url": "https://www.thoroldtoday.ca/other/privacy-policy",
     "final_url": "https://www.thoroldtoday.ca/other/privacy-policy",
-    "http_status": 403,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -170859,7 +170201,7 @@
    "removal": {
     "url": "https://www.eniro.se/hjalp/villkor/integritetspolicy",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -170951,7 +170293,7 @@
    "removal": {
     "url": "https://www.gulesider.no/hjelp/vilkar/personvernerklaering",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -171043,7 +170385,7 @@
    "removal": {
     "url": "https://www.krak.dk/hjaelp/vilkaar/privatlivspolitik",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -171761,7 +171103,7 @@
    "removal": {
     "url": "https://albertasunshinelist.ca/privacy-policy/",
     "final_url": null,
-    "http_status": null,
+    "http_status": 200,
     "kinds": [
      "opt_out"
     ],
@@ -175290,9 +174632,9 @@
    "name": "411.ca",
    "category": "people-search",
    "domain": "411.ca",
-   "checked_at": "2026-11-02T06:49:00+00:00",
-   "liveness": "alive",
-   "liveness_detail": "catalog URL loaded",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "error",
+   "liveness_detail": "Privacy page and homepage answered HTTP 502 on 2026-12-07. The domain still resolves.",
    "homepage": "https://411.ca/",
    "logo_url": "https://411.ca/resources/img/favicons/apple-touch-icon-57x57.png",
    "images": [
@@ -175472,7 +174814,7 @@
    "removal": {
     "url": "https://411.ca/privacy-policy",
     "final_url": "https://411.ca/privacy-policy",
-    "http_status": 200,
+    "http_status": 502,
     "kinds": [
      "opt_out"
     ],
@@ -179311,7 +178653,7 @@
    "removal": {
     "url": "https://nuwber.com/removal/link",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -179403,7 +178745,7 @@
    "removal": {
     "url": "https://radaris.com/control/privacy",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -179564,9 +178906,9 @@
    "name": "ClustrMaps",
    "category": "people-search",
    "domain": "clustrmaps.com",
-   "checked_at": "2026-12-04T05:42:33+00:00",
-   "liveness": "error",
-   "liveness_detail": "SSLError: HTTPSConnectionPool(host='clustrmaps.com', port=443): Max retries exceeded with url: /bl/opt-out (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "dead",
+   "liveness_detail": "clustrmaps.com publishes 127.0.0.1 in public DNS on 2026-12-07, and connections to the opt-out URL were refused.",
    "homepage": "https://clustrmaps.com/",
    "logo_url": null,
    "images": [],
@@ -179587,7 +178929,7 @@
    "removal": {
     "url": "https://clustrmaps.com/bl/opt-out",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -179679,7 +179021,7 @@
    "removal": {
     "url": "https://neighbor.report/remove",
     "final_url": null,
-    "http_status": null,
+    "http_status": 403,
     "kinds": [
      "opt_out"
     ],
@@ -180814,6 +180156,413 @@
      "status": 200,
      "role": "catalog",
      "title": "Privacy Policy | Urban VPN",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "societe-com": {
+   "schema_version": "3.0.0",
+   "id": "societe-com",
+   "name": "Societe.com",
+   "category": "public-records",
+   "domain": "societe.com",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "alive",
+   "liveness_detail": "Opt-out page answered HTTP 200 on 2026-12-07. Search was not established on this pass.",
+   "homepage": "https://www.societe.com/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": null,
+   "languages": [],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+    "final_url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+    "http_status": 200,
+    "kinds": [],
+    "channels": [
+     "email"
+    ],
+    "emails": [
+     {
+      "email": "dpo@societe.com",
+      "confidence": "extracted",
+      "source_url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html"
+     }
+    ],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": false,
+    "data_categories": []
+   },
+   "pages": [
+    {
+     "url": "https://www.societe.com/",
+     "final_url": "https://www.societe.com/",
+     "status": 200,
+     "role": "home",
+     "title": "Societe.com personal data policy",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+     "final_url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+     "status": 200,
+     "role": "opt_out",
+     "title": "Societe.com personal data policy",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "endole": {
+   "schema_version": "3.0.0",
+   "id": "endole",
+   "name": "Endole",
+   "category": "people-search",
+   "domain": "endole.co.uk",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "alive",
+   "liveness_detail": "Opt-out page answered HTTP 200 on 2026-12-07. Search was not established on this pass.",
+   "homepage": "https://www.endole.co.uk/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": null,
+   "languages": [],
+   "legal_name": null,
+   "search": {
+    "available": null,
+    "method": "unknown",
+    "page_url": null,
+    "form_action": null,
+    "inputs": [],
+    "url_pattern": null,
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://www.endole.co.uk/help/contact-us/?opt-out=1",
+    "final_url": "https://www.endole.co.uk/help/contact-us/?opt-out=1",
+    "http_status": 200,
+    "kinds": [],
+    "channels": [
+     "web_form"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [
+     {
+      "name": "name",
+      "type": "text",
+      "canonical": "full_name",
+      "required": true
+     },
+     {
+      "name": "email",
+      "type": "text",
+      "canonical": "email",
+      "required": true
+     },
+     {
+      "name": "relationship",
+      "type": "text",
+      "canonical": null,
+      "required": true
+     }
+    ],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.endole.co.uk/help/privacy-policy/",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": false,
+    "data_categories": []
+   },
+   "pages": [
+    {
+     "url": "https://www.endole.co.uk/",
+     "final_url": "https://www.endole.co.uk/",
+     "status": 200,
+     "role": "home",
+     "title": "Endole email opt-out",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.endole.co.uk/help/contact-us/?opt-out=1",
+     "final_url": "https://www.endole.co.uk/help/contact-us/?opt-out=1",
+     "status": 200,
+     "role": "opt_out",
+     "title": "Endole email opt-out",
+     "liveness": "alive"
+    }
+   ]
+  },
+  "cooperative-funeraire-de-l-estrie": {
+   "schema_version": "3.0.0",
+   "id": "cooperative-funeraire-de-l-estrie",
+   "name": "Coopérative funéraire de l'Estrie",
+   "category": "other",
+   "domain": "coopfuneraireestrie.com",
+   "checked_at": "2026-12-07T04:02:14+00:00",
+   "liveness": "alive",
+   "liveness_detail": "catalog URL redirected and the final page loaded",
+   "homepage": "https://coopfuneraireestrie.com/en",
+   "logo_url": "https://coopfuneraireestrie.com/web/image/129696-f5546446/logos%20Espace%20Famille-VF-header.webp",
+   "images": [
+    {
+     "url": "https://coopfuneraireestrie.com/web/image/website/1/favicon?unique=5c24a20",
+     "kind": "apple_touch_icon",
+     "source_page": "https://coopfuneraireestrie.com/en"
+    },
+    {
+     "url": "https://coopfuneraireestrie.com/web/image/189063-edc75208/Logo_Noir%402x%20%283%29.png",
+     "kind": "og_image",
+     "source_page": "https://coopfuneraireestrie.com/en"
+    },
+    {
+     "url": "https://coopfuneraireestrie.com/web/image/129696-f5546446/logos%20Espace%20Famille-VF-header.webp",
+     "kind": "logo",
+     "source_page": "https://coopfuneraireestrie.com/en"
+    },
+    {
+     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo/Coop%C3%A9rative%20fun%C3%A9raire%20de%20l'estrie?unique=5c24a20",
+     "kind": "logo",
+     "source_page": "https://coopfuneraireestrie.com/en"
+    },
+    {
+     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo?unique=5c24a20",
+     "kind": "og_image",
+     "source_page": "https://coopfuneraireestrie.com/en/contactus"
+    },
+    {
+     "url": "https://coopfuneraireestrie.com/web/image/website/1/logo/300x300?unique=5c24a20",
+     "kind": "twitter_image",
+     "source_page": "https://coopfuneraireestrie.com/en/contactus"
+    }
+   ],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": null,
+   "search": {
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://coopfuneraireestrie.com/en",
+    "form_action": "https://coopfuneraireestrie.com/en/website/search",
+    "inputs": [
+     {
+      "name": "search",
+      "type": "search",
+      "canonical": "full_name",
+      "required": false,
+      "autocomplete": null,
+      "placeholder": "Search..."
+     },
+     {
+      "name": "order",
+      "type": "hidden",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     }
+    ],
+    "url_pattern": "https://coopfuneraireestrie.com/en/website/search?search={search}",
+    "directory_prefixes": [],
+    "paywall": null,
+    "login_wall": null
+   },
+   "removal": {
+    "url": "https://coopfuneraireestrie.com/en/contactus",
+    "final_url": "https://coopfuneraireestrie.com/en/contactus",
+    "http_status": 200,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [
+     "web_form"
+    ],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [
+     {
+      "name": "name",
+      "type": "text",
+      "canonical": "full_name",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "phone",
+      "type": "tel",
+      "canonical": "phone",
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "email_from",
+      "type": "email",
+      "canonical": "email",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "company",
+      "type": "text",
+      "canonical": null,
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "subject",
+      "type": "text",
+      "canonical": null,
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "description",
+      "type": "text",
+      "canonical": null,
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "email_to",
+      "type": "hidden",
+      "canonical": "email",
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     },
+     {
+      "name": "website_form_signature",
+      "type": "hidden",
+      "canonical": "signature",
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null
+     }
+    ],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": []
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": null,
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [
+     "CA-QC"
+    ],
+    "authorized_agent": null,
+    "data_categories": [
+     "identifiers",
+     "internet_activity"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://coopfuneraireestrie.com/",
+     "final_url": "https://coopfuneraireestrie.com/en",
+     "status": 200,
+     "role": "home",
+     "title": "Accueil | Coopérative funéraire de l'estrie",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.coopfuneraireestrie.com/",
+     "final_url": "https://coopfuneraireestrie.com/en",
+     "status": 200,
+     "role": "home",
+     "title": "Accueil | Coopérative funéraire de l'estrie",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://coopfuneraireestrie.com/nous-joindre",
+     "final_url": "https://coopfuneraireestrie.com/en/contactus",
+     "status": 200,
+     "role": "catalog",
+     "title": "Contact Us | Coopérative funéraire de l'estrie",
      "liveness": "alive"
     }
    ]

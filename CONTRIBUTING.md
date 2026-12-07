@@ -22,6 +22,12 @@ Research, automation, and profile commands live in subfolders of `scripts/`. The
 
 ## After editing the CSV
 
+Check the catalog before you commit:
+
+`python scripts/research/validate_catalog.py`
+
+That checks the CSV shape, URL format, pinned ids, the v3 and v4 profiles, and the category tables. It does not fetch pages.
+
 Regenerate `brokers/*.md` so each file is a table:
 
 `| Broker | Opt-out / privacy URL | Notes |`
