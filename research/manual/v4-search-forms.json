@@ -660,11 +660,12 @@
     "evidence": "The stored search form on https://www.plungedigital.com/ is a sales, demo, newsletter, or contact form, not a search for a person: submit button \"Send\", controls First name; Last name; Company *; Email *; Phone; Street Address; Address Line 2; City. Frame planned it as a name search and would have typed the person's name into a sales lead or contact form."
   },
   "rhetorik-limited": {
-    "checked": "2026-10-29",
+    "checked": "2026-12-07",
     "not_a_person_search": true,
     "kind": "contact",
-    "evidence": "rhetorik.com no longer serves its site. On 2026-10-29 (about 14:40 CST) the homepage, www.rhetorik.com and the catalog opt-out URL /do-not-sell-my-info/ all redirected to /cgi-sys/suspendedpage.cgi, a hosting page titled \"Site indisponible\" that says \"Ce site est présentement indisponible.\" No listings or forms load. No request was submitted. Earlier note (2026-10-18): The stored search form on https://rhetorik.com/request-a-demo/ is a sales, demo, newsletter, or contact form, not a search for a person: submit button \"Submit Form\", controls Updates; First Name; Last Name; Phone; Email; Message. Frame planned it as a name search and would have typed the person's name into a sales lead or contact form.",
-    "offline": true
+    "evidence": "rhetorik.com no longer serves its site. On 2026-10-29 (about 14:40 CST) the homepage, www.rhetorik.com and the catalog opt-out URL /do-not-sell-my-info/ all redirected to /cgi-sys/suspendedpage.cgi, a hosting page titled \"Site indisponible\" that says \"Ce site est présentement indisponible.\" No listings or forms load. No request was submitted. Earlier note (2026-10-18): The stored search form on https://rhetorik.com/request-a-demo/ is a sales, demo, newsletter, or contact form, not a search for a person: submit button \"Submit Form\", controls Updates; First Name; Last Name; Phone; Email; Message. Frame planned it as a name search and would have typed the person's name into a sales lead or contact form. Checked 2026-12-07: the homepage and /do-not-sell-my-info/ both answered HTTP 200 (titles \"Homepage - Rhetorik\" and \"Do Not Sell My Info\"). The hosting suspension page is gone. The stored search form is still a sales contact form, not a person search. No request was submitted.",
+    "liveness": "alive",
+    "liveness_detail": "Site is back. Homepage and do-not-sell page answered HTTP 200 on 2026-12-07. The stored search form is a contact form, not a person search."
   },
   "ventiveiq-llc": {
     "checked": "2026-10-18",
@@ -2640,14 +2641,14 @@
     "country": "US"
   },
   "peoplewhiz-network-mashpanel-com": {
-    "checked": "2026-10-19",
+    "checked": "2026-12-07",
     "offline": true,
-    "evidence": "mashpanel.com is no longer a working people search. The homepage (title \"Usa People Search for free on mashpanel.com\") is a static restore. The catalog's search URL (https://www.mashpanel.com/searchResults?firstName=John&lastName=Smith, fetched 2026-10-19) returns a 1 KB notice: \"The DEMO version only includes 4 pages: http://mashpanel.com http://mashpanel.com/remove.html http://mashpanel.com/about-us.html http://mashpanel.com/contact-us.html ... Visit https://www.waybackmachinedownloader.com/... to buy a fully functioning site\". No search runs and no records are shown. The record's stored country (CA) is left as is; with the site offline, Frame no longer plans it."
+    "evidence": "mashpanel.com is no longer a working people search. The homepage (title \"Usa People Search for free on mashpanel.com\") is a static restore. The catalog's search URL (https://www.mashpanel.com/searchResults?firstName=John&lastName=Smith, fetched 2026-10-19) returns a 1 KB notice: \"The DEMO version only includes 4 pages: http://mashpanel.com http://mashpanel.com/remove.html http://mashpanel.com/about-us.html http://mashpanel.com/contact-us.html ... Visit https://www.waybackmachinedownloader.com/... to buy a fully functioning site\". No search runs and no records are shown. The record's stored country (CA) is left as is; with the site offline, Frame no longer plans it. Checked 2026-12-07: GET /searchResults?firstName=John&lastName=Smith still returns the demo notice that only four pages are included and links to a site-downloader product. /remove answers HTTP 200. No working people search. No request was submitted."
   },
   "411locate": {
-    "checked": "2026-10-19",
+    "checked": "2026-12-07",
     "offline": true,
-    "evidence": "https://411locate.com/ redirects to forsale.godaddy.com/forsale/411locate.com (the domain is listed for sale; 2026-10-19). No people search runs there."
+    "evidence": "https://411locate.com/ redirects to forsale.godaddy.com/forsale/411locate.com (the domain is listed for sale; 2026-10-19). No people search runs there. Checked 2026-12-07: the root still serves only a script to /lander, and /lander redirects to forsale.godaddy.com/forsale/www.411locate.com. The catalog row moved to removed-brokers.csv."
   },
   "bumper-beenverified-family": {
     "checked": "2026-10-24",
@@ -2722,9 +2723,9 @@
     "evidence": "The stored GET /search/search.php?fname=…&lname=…&city=…&state=… redirects to www.truthfinder.com/search/ with affiliate parameters (utm_source=REVEN), a TruthFinder question funnel (\"What else do you know about John Smith?\"). The search is TruthFinder's (catalog entry truthfinder-peopleconnect). Checked 2026-10-19."
   },
   "findpeoplesearch": {
-    "checked": "2026-10-19",
+    "checked": "2026-12-07",
     "offline": true,
-    "evidence": "https://www.findpeoplesearch.com/ redirects to an article on searchhounds.com (\"how to search prison and jail records online\"; 2026-10-19). No people search runs on the domain any more."
+    "evidence": "https://www.findpeoplesearch.com/ redirects to an article on searchhounds.com (\"how to search prison and jail records online\"; 2026-10-19). No people search runs on the domain any more. Checked 2026-12-07: the connection closed during TLS before a page loaded. The earlier redirect off the domain was not re-read. No request was submitted."
   },
   "infomatics-llc-network-privatereports-com": {
     "checked": "2026-10-19",
@@ -5362,11 +5363,11 @@
     "captcha_widget": false
   },
   "mugshots-com": {
-    "checked": "2026-10-24",
+    "checked": "2026-12-07",
     "country": "US",
-    "liveness": "alive",
-    "liveness_detail": "mugshots.com answered HTTP 200 on 2026-10-24. A name search returned arrest records.",
-    "evidence": "Arrest-record and booking-photo database that calls itself a news organization. Records name the arrested person and give the booking state. Free search is a GET to /search.html with q. The record maintenance page says it does not charge to remove or update records and removes a record after an expungement, seal, no-information, record restriction, identity theft or death, sent as court documentation to mugshots.com1@gmail.com. No terms page was found (/terms.html returned 404). Nothing was submitted.",
+    "liveness": "dead",
+    "liveness_detail": "mugshots.com has no address in public DNS on 2026-12-07 (Cloudflare DNS NOERROR, no A record). Connections fail.",
+    "evidence": "Arrest-record and booking-photo database that calls itself a news organization. Records name the arrested person and give the booking state. Free search is a GET to /search.html with q. The record maintenance page says it does not charge to remove or update records and removes a record after an expungement, seal, no-information, record restriction, identity theft or death, sent as court documentation to mugshots.com1@gmail.com. No terms page was found (/terms.html returned 404). Nothing was submitted. Checked 2026-12-07: Cloudflare DNS returned NOERROR with no address for mugshots.com, and a direct connection failed with \"No address associated with hostname\". No request was submitted.",
     "result_check": "GET /search.html?q=John Smith: \"John Smith ( 28843 results)\". q=Alder Northwind: \"No exact matches.\" (2026-10-24).",
     "form": {
       "method": "http_get",
@@ -5392,34 +5393,39 @@
     "captcha_widget": false
   },
   "numlooker": {
-    "checked": "2026-10-26",
-    "offline": true,
+    "checked": "2026-12-07",
     "country": "US",
-    "evidence": "numlooker.com did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://numlooker.com/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted."
+    "evidence": "numlooker.com did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://numlooker.com/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted. Checked 2026-12-07: the homepage and the removal URL answered a Cloudflare challenge (HTTP 403, title \"Just a moment\") instead of the earlier timeout or HTTP 502. That is a block, not proof the site is gone. No request was submitted.",
+    "liveness": "blocked",
+    "liveness_detail": "Checked 2026-12-07: the homepage and the removal URL answered a Cloudflare challenge (HTTP 403, title \"Just a moment\") instead of the earlier timeout or HTTP 502. That is a block, not proof the site is gone. No request was submitted."
   },
   "cocofinder": {
-    "checked": "2026-10-26",
-    "offline": true,
+    "checked": "2026-12-07",
     "country": "US",
-    "evidence": "cocofinder.com did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://cocofinder.com/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted."
+    "evidence": "cocofinder.com did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://cocofinder.com/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted. Checked 2026-12-07: the homepage and the removal URL answered a Cloudflare challenge (HTTP 403, title \"Just a moment\") instead of the earlier timeout or HTTP 502. That is a block, not proof the site is gone. No request was submitted.",
+    "liveness": "blocked",
+    "liveness_detail": "Checked 2026-12-07: the homepage and the removal URL answered a Cloudflare challenge (HTTP 403, title \"Just a moment\") instead of the earlier timeout or HTTP 502. That is a block, not proof the site is gone. No request was submitted."
   },
   "cocofinder-net": {
-    "checked": "2026-10-26",
-    "offline": true,
+    "checked": "2026-12-07",
     "country": "US",
-    "evidence": "cocofinder.net did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://cocofinder.net/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted."
+    "evidence": "cocofinder.net did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://cocofinder.net/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted. Checked 2026-12-07: the homepage and the removal URL answered a Cloudflare challenge (HTTP 403, title \"Just a moment\") instead of the earlier timeout or HTTP 502. That is a block, not proof the site is gone. No request was submitted.",
+    "liveness": "blocked",
+    "liveness_detail": "Checked 2026-12-07: the homepage and the removal URL answered a Cloudflare challenge (HTTP 403, title \"Just a moment\") instead of the earlier timeout or HTTP 502. That is a block, not proof the site is gone. No request was submitted."
   },
   "fastpeoplesearch-io": {
-    "checked": "2026-10-26",
-    "offline": true,
+    "checked": "2026-12-07",
     "country": "US",
-    "evidence": "fastpeoplesearch.io did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://fastpeoplesearch.io/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted."
+    "evidence": "fastpeoplesearch.io did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://fastpeoplesearch.io/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted. Checked 2026-12-07: the homepage and the removal URL answered a Cloudflare challenge (HTTP 403, title \"Just a moment\") instead of the earlier timeout or HTTP 502. That is a block, not proof the site is gone. No request was submitted.",
+    "liveness": "blocked",
+    "liveness_detail": "Checked 2026-12-07: the homepage and the removal URL answered a Cloudflare challenge (HTTP 403, title \"Just a moment\") instead of the earlier timeout or HTTP 502. That is a block, not proof the site is gone. No request was submitted."
   },
   "truepeoplesearch-net": {
-    "checked": "2026-10-26",
-    "offline": true,
+    "checked": "2026-12-07",
     "country": "US",
-    "evidence": "truepeoplesearch.net did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://truepeoplesearch.net/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted."
+    "evidence": "truepeoplesearch.net did not load on 2026-10-25 or 2026-10-26. Its name servers still answer (Cloudflare addresses from dns.google), but every request to https://truepeoplesearch.net/ and /remove-my-info from a US host returned Cloudflare error 522 (\"Connection timed out\": Cloudflare could not reach the site's own server) or timed out, in four checks over about an hour, and a second network also timed out. The catalog crawl on 2026-10-12 had already timed out on it. No page, search or removal form loads, so nothing about the person is shown. No request was submitted. Checked 2026-12-07: the homepage and the removal URL answered a Cloudflare challenge (HTTP 403, title \"Just a moment\") instead of the earlier timeout or HTTP 502. That is a block, not proof the site is gone. No request was submitted.",
+    "liveness": "blocked",
+    "liveness_detail": "Checked 2026-12-07: the homepage and the removal URL answered a Cloudflare challenge (HTTP 403, title \"Just a moment\") instead of the earlier timeout or HTTP 502. That is a block, not proof the site is gone. No request was submitted."
   },
   "blockshopper": {
     "checked": "2026-10-26",
@@ -7554,16 +7560,17 @@
     "country_override": true
   },
   "openpeoplesearch": {
-    "checked": "2026-10-28",
-    "offline": true,
+    "checked": "2026-12-07",
     "country": "US",
-    "evidence": "openpeoplesearch.com no longer runs a people search. The homepage answered HTTP 200 on 2026-10-28 (00:40 and again at 01:31, CST) and its only content is the notice \"Sorry, this service has been discontinued. Thanks for stopping by!\" above the footer (\"The Open Data People, Inc.\"). No search form is shown and no listings load. No request was submitted."
+    "evidence": "openpeoplesearch.com no longer runs a people search. The homepage answered HTTP 200 on 2026-10-28 (00:40 and again at 01:31, CST) and its only content is the notice \"Sorry, this service has been discontinued. Thanks for stopping by!\" above the footer (\"The Open Data People, Inc.\"). No search form is shown and no listings load. No request was submitted. Checked 2026-12-07: the homepage is titled \"The Official Open People Search API\" and no longer shows the discontinued notice. /Consumer still answers HTTP 200, title \"Remove My Info\". No request was submitted.",
+    "liveness": "alive",
+    "liveness_detail": "Homepage is the Open People Search API and /Consumer is \"Remove My Info\". Both answered HTTP 200 on 2026-12-07."
   },
   "northcarolinapublicrecords-org-truthfinder": {
-    "checked": "2026-10-28",
+    "checked": "2026-12-07",
     "offline": true,
     "country": "US",
-    "evidence": "northcarolinapublicrecords.org no longer resolves. DNS-over-HTTPS lookups returned NXDOMAIN (status 3, no address) from dns.google and from cloudflare-dns.com on 2026-10-28, in two checks about an hour apart (CST); example.com resolved from the same host. The site shows no listings. The catalog opt-out page is TruthFinder's (truthfinder.com/opt-out/v2/submit/), which TruthFinder's own entry keeps."
+    "evidence": "northcarolinapublicrecords.org no longer resolves. DNS-over-HTTPS lookups returned NXDOMAIN (status 3, no address) from dns.google and from cloudflare-dns.com on 2026-10-28, in two checks about an hour apart (CST); example.com resolved from the same host. The site shows no listings. The catalog opt-out page is TruthFinder's (truthfinder.com/opt-out/v2/submit/), which TruthFinder's own entry keeps. Checked 2026-12-07: the domain resolves again. The homepage says Privacy Bee seized northcarolinapublicrecords.org and took it offline. The catalog opt-out remains TruthFinder's. No request was submitted."
   },
   "national-cellular-directory": {
     "checked": "2026-10-28",
@@ -7583,9 +7590,9 @@
     "result_check": "GET /residential-telephone-directory/search?name=John Smith&location=London and name=Quillon Vanderwekken (2026-10-28, CST): reCAPTCHA expired notice, no result rows."
   },
   "kiwi-searches": {
-    "checked": "2026-10-29",
+    "checked": "2026-12-07",
     "offline": true,
-    "evidence": "kiwisearches.com no longer runs a people search. On 2026-10-29 (about 14:40 CST) the homepage and the catalog privacy URL /privacy both answered HTTP 200 with an Italian casino ranking page titled \"Top Nuovi Casino Non AAMS - Classifica 2026\". No search form, listings, or privacy notice for the old service is shown. No request was submitted."
+    "evidence": "kiwisearches.com no longer runs a people search. On 2026-10-29 (about 14:40 CST) the homepage and the catalog privacy URL /privacy both answered HTTP 200 with an Italian casino ranking page titled \"Top Nuovi Casino Non AAMS - Classifica 2026\". No search form, listings, or privacy notice for the old service is shown. No request was submitted. Checked 2026-12-07: the homepage and the privacy URL answered a Cloudflare challenge (HTTP 403), so the casino page could not be re-read. No request was submitted."
   },
   "teranet-geowarehouse": {
     "checked": "2026-10-29",
