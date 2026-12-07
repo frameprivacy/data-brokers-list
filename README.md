@@ -1,6 +1,6 @@
 # Data broker opt-out list
 
-A catalog of **859** data broker, people-search, and consumer-reporting opt-out or privacy-request pages. Each row is a real URL, first checked on **2026-10-01**. A full read-only recheck was run on **2026-12-07**. Later rechecks are dated in the notes.
+A catalog of **858** data broker, people-search, and consumer-reporting opt-out or privacy-request pages. Each row is a real URL, first checked on **2026-10-01**. A full read-only recheck was run on **2026-12-07**. Later rechecks are dated in the notes.
 
 This is a directory of links, not a removal service. Read the [disclaimer](DISCLAIMER.md) before you use it. Pages move, forms ask for different ID, and a successful request on one site does not remove you from the rest.
 
@@ -58,9 +58,9 @@ Search the CSV before you send extra personal details. Notes say when a page ret
 | Background checks | [brokers/background-checks.md](brokers/background-checks.md) | 68 |
 | Marketing | [brokers/marketing.md](brokers/marketing.md) | 136 |
 | Credit and financial | [brokers/credit-financial.md](brokers/credit-financial.md) | 18 |
-| Public records | [brokers/public-records.md](brokers/public-records.md) | 110 |
+| Public records | [brokers/public-records.md](brokers/public-records.md) | 109 |
 | Other | [brokers/other.md](brokers/other.md) | 344 |
-| **Total** | [opt-outs.csv](opt-outs.csv) | **859** |
+| **Total** | [opt-outs.csv](opt-outs.csv) | **858** |
 
 `opt-outs.csv` is the source of truth for links. The Markdown files are tables generated from it. Column definitions and the check date are in [SOURCES.md](SOURCES.md).
 

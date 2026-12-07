@@ -2,7 +2,7 @@
 
 Court, voter, property, and other public-record aggregators. Taking a profile off one of these sites does not seal the official record.
 
-110 entries. A full read-only link recheck was run on 2026-12-07. Search URLs checked with a synthetic name are dated in the notes.
+109 entries. A full read-only link recheck was run on 2026-12-07. Search URLs checked with a synthetic name are dated in the notes.
 
 | Broker | Opt-out / privacy URL | Notes |
 | --- | --- | --- |
@@ -54,7 +54,6 @@ Court, voter, property, and other public-record aggregators. Taking a profile of
 | SBA Loan Data | https://www.sbaloandata.org/privacy | Privacy notice or privacy-policy page. Use the state-rights, do-not-sell, or request section. |
 | SealedRecords | https://www.sealedrecords.net | Published privacy-request URL is the site root. Confirm a request form is on the page before sending information. Email: support@sealedrecords.net. Web form. |
 | SearchPublicRecords | https://www.searchpublicrecords.com/help-center/privacy-requests | Web form + CAPTCHA + email verification. Open-dataset difficulty: moderate. |
-| SEC EDGAR full-text search | https://www.sec.gov/privacy | US public full-text search of EDGAR filings, which can name people in ownership and insider forms. The search is a GET to https://efts.sec.gov/LATEST/search-index with q set to the quoted name. Checked 2026-12-07: the API answered HTTP 200 and hits.total.value was 0 for the synthetic test name. Filings are public records. The privacy page at this URL returned HTTP 403 to this client. No request was submitted. |
 | Societe.com | https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html | French company-information site run by SOCIETE SAS. It republishes registry filings and names company directors. The personal-data policy at this URL, read on 2026-12-07 (HTTP 200), says Societe.com is the controller and that people can use access, correction, objection, erasure, restriction, and portability rights. The policy names the data protection officer at dpo@societe.com and also points at contact forms. No name search was run on this pass, and no request was submitted. |
 | StateRecords.org network (alabamacourtrecords.us) | https://alabamacourtrecords.us/optout/ | Opt-out or consumer privacy-request page. Email: privacy@courtrecords.us. |
 | StateRecords.org network (alaskacourtrecords.us) | https://alaskacourtrecords.us/optout/ | Opt-out or consumer privacy-request page. Email: privacy@courtrecords.us. |
