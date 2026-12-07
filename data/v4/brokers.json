@@ -1,8 +1,8 @@
 {
  "schema_version": "4.0.0",
- "checked_at": "2026-12-07T04:02:14+00:00",
+ "checked_at": "2026-12-07T10:30:51+00:00",
  "method": "v3 records, with privacy and removal mailboxes on another domain kept as related_domain. Brokers whose loaded pages published no removal channel were crawled again for unfetched same-site opt-out and privacy URLs, then the catalog URL and homepage were opened once in a browser when those pages still showed no form. That recrawl honors robots.txt. A later pass reads the catalog URL and homepage of brokers whose robots.txt had disallowed the research client. A search pass reads homepages whose public search form was missing, including pages robots.txt had disallowed, and stores a name, phone, or address form. Those passes submit no form, no login, and no CAPTCHA. A legal pass re-reads stored privacy and terms text and fetches an unread privacy or terms page when robots.txt allows it. A network pass looks up public DNS and the site certificate, and reads response headers for the removal URL when robots.txt allows it. A later pass adds IPv6, SPF, DMARC, DKIM selectors, CAA, DNSSEC, the address block, certificate dates, RDAP registration, and the removal response's security headers. A captcha pass re-reads the removal URL and the search page for a widget. A browser reads the page when the static HTML has no widget and the page has a removal form, a stored CAPTCHA, or a public search form. A later pass reads the public widget settings, including whether it is a checkbox, an invisible check, or a score. A form pass re-reads stored search and removal forms for labels, limits, autocomplete, the submit button, and hidden field names. A browser opens when the static HTML does not contain the stored fields. Nothing is submitted. A search test then submits one synthetic query on each broker whose search and removal are both fillable, or with --searchable on each broker with a public search. A robots.txt disallow does not stop the test or count against a search; when --robots is set the log only notes it as robots_disallowed. Brokers whose homepage robots.txt disallowed the research client were later opened in a browser, and their liveness is the result of that read. Removal forms are not submitted and CAPTCHAs are not solved. search_test is on every broker. It stores the outcome, status, field names, the first path segment, the page kind, and a result count when the page states one. A loader page is followed to the count endpoint. The response body, record text, and listing URLs are not stored.",
- "broker_count": 858,
+ "broker_count": 859,
  "counts": {
   "with_related_email": 135,
   "with_form": 199,
@@ -128131,9 +128131,9 @@
    "name": "FindPeopleFast.net",
    "category": "people-search",
    "domain": "findpeoplefast.net",
-   "checked_at": "2026-10-12T23:16:34+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-07T10:30:51+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Homepage answered a Cloudflare challenge on 2026-12-07. Not marked dead. No results URL was verified.",
    "homepage": "https://findpeoplefast.net/",
    "logo_url": null,
    "images": [],
@@ -128203,8 +128203,8 @@
     }
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "challenge_page"
    },
    "legal": {
     "privacy_policy_url": null,
@@ -145271,9 +145271,9 @@
    "name": "RealPeopleSearch",
    "category": "people-search",
    "domain": "realpeoplesearch.com",
-   "checked_at": "2026-10-12T23:24:08+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-07T10:30:51+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Homepage answered a Cloudflare challenge on 2026-12-07. Not marked dead. No results URL was verified.",
    "homepage": "https://realpeoplesearch.com/",
    "logo_url": null,
    "images": [],
@@ -145343,8 +145343,8 @@
     }
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "challenge_page"
    },
    "legal": {
     "privacy_policy_url": null,
@@ -148320,9 +148320,9 @@
    "name": "SearchPeopleFree.net",
    "category": "people-search",
    "domain": "searchpeoplefree.net",
-   "checked_at": "2026-10-12T23:25:18+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-07T10:30:51+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Homepage answered a Cloudflare challenge on 2026-12-07. Not marked dead. No results URL was verified.",
    "homepage": "https://searchpeoplefree.net/",
    "logo_url": null,
    "images": [],
@@ -148392,8 +148392,8 @@
     }
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "challenge_page"
    },
    "legal": {
     "privacy_policy_url": null,
@@ -262621,7 +262621,7 @@
    "name": "Canada411",
    "category": "people-search",
    "domain": "canada411.ca",
-   "checked_at": "2026-10-12T23:12:47+00:00",
+   "checked_at": "2026-12-07T10:30:51+00:00",
    "liveness": "alive",
    "liveness_detail": "catalog URL loaded",
    "homepage": "https://www.canada411.ca/",
@@ -262739,7 +262739,7 @@
       "value": null
      }
     ],
-    "url_pattern": "https://www.canada411.ca/search/?what={what}&where={where}",
+    "url_pattern": "https://www.canada411.ca/search/?stype=si&what={what}&where={where}",
     "directory_prefixes": [
      "/search"
     ],
@@ -262805,8 +262805,8 @@
     }
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "aws_waf",
+    "outcome": "challenge_page"
    },
    "legal": {
     "privacy_policy_url": null,
@@ -262973,14 +262973,17 @@
     "removal_blocker": "phone"
    },
    "search_test": {
-    "outcome": null,
-    "http_status": null,
-    "path_prefix": null,
-    "fields_sent": [],
+    "outcome": "challenge",
+    "http_status": 202,
+    "path_prefix": "search",
+    "fields_sent": [
+     "full_name",
+     "city"
+    ],
     "missing": [],
-    "page_kind": null,
+    "page_kind": "other",
     "result_count": null,
-    "checked_at": null
+    "checked_at": "2026-12-07T10:30:51+00:00"
    }
   },
   "white-pages-canada": {
@@ -271436,9 +271439,9 @@
    "name": "Brady List",
    "category": "public-records",
    "domain": "giglio-bradylist.com",
-   "checked_at": "2026-10-12T23:17:25+00:00",
-   "liveness": "robots_disallowed",
-   "liveness_detail": "robots.txt disallows this client",
+   "checked_at": "2026-12-07T10:30:51+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "giglio-bradylist.com answered a Cloudflare challenge on 2026-12-07. bradylist.org closed the connection before a page loaded.",
    "homepage": "https://giglio-bradylist.com/",
    "logo_url": null,
    "images": [],
@@ -271508,8 +271511,8 @@
     }
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "challenge_page"
    },
    "legal": {
     "privacy_policy_url": null,
@@ -282059,7 +282062,7 @@
    "name": "NPIR.org",
    "category": "other",
    "domain": "npir.org",
-   "checked_at": "2026-10-12T23:21:47+00:00",
+   "checked_at": "2026-12-07T10:30:51+00:00",
    "liveness": "blocked",
    "liveness_detail": "The homepage npir.org answered HTTP 403 in a browser on 2026-10-24, titled \"Just a moment... (Cloudflare challenge)\". The challenge was not solved.",
    "homepage": "https://npir.org/",
@@ -282071,18 +282074,64 @@
    "search": {
     "available": true,
     "method": "http_get",
-    "page_url": "https://npir.org/",
-    "form_action": "https://npir.org/npi",
+    "page_url": "https://npiregistry.cms.hhs.gov/search",
+    "form_action": null,
     "inputs": [
      {
-      "name": "search",
-      "type": "search",
-      "canonical": "full_name",
+      "name": "first_name",
+      "type": "text",
+      "canonical": "first_name",
       "required": true,
       "autocomplete": null,
-      "placeholder": "Search by name or NPI number",
+      "placeholder": null,
       "id": null,
-      "label": null,
+      "label": "First name",
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": false,
+      "disabled": false,
+      "readonly": false,
+      "checked": false,
+      "value": null
+     },
+     {
+      "name": "last_name",
+      "type": "text",
+      "canonical": "last_name",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": "Last name",
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": false,
+      "disabled": false,
+      "readonly": false,
+      "checked": false,
+      "value": null
+     },
+     {
+      "name": "state",
+      "type": "text",
+      "canonical": "region",
+      "required": false,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": "State",
       "inputmode": null,
       "pattern": null,
       "minlength": null,
@@ -282098,10 +282147,10 @@
       "value": null
      }
     ],
-    "url_pattern": null,
+    "url_pattern": "https://npiregistry.cms.hhs.gov/api/?version=2.1&first_name={first_name}&last_name={last_name}&state={state}&limit=50",
     "directory_prefixes": [],
-    "paywall": null,
-    "login_wall": null,
+    "paywall": false,
+    "login_wall": false,
     "form_meta": {
      "id": null,
      "name": null,
@@ -282288,7 +282337,9 @@
     "search_fillable": true,
     "search_captcha": false,
     "search_fields": [
-     "full_name"
+     "first_name",
+     "last_name",
+     "region"
     ],
     "removal_form_fillable": false,
     "removal_email_usable": false,
@@ -282297,7 +282348,8 @@
     "fully_automatable": false,
     "usable_emails": [],
     "search_required": [
-     "full_name"
+     "first_name",
+     "last_name"
     ],
     "removal_required": [],
     "email_verification": null,
@@ -282309,16 +282361,18 @@
     "removal_blocker": "bot_wall"
    },
    "search_test": {
-    "outcome": "challenge",
-    "http_status": 403,
-    "path_prefix": "npi",
+    "outcome": "no_results",
+    "http_status": 200,
+    "path_prefix": "api",
     "fields_sent": [
-     "full_name"
+     "first_name",
+     "last_name",
+     "region"
     ],
     "missing": [],
-    "page_kind": null,
-    "result_count": null,
-    "checked_at": "2026-10-25T03:33:58+00:00"
+    "page_kind": "empty",
+    "result_count": 0,
+    "checked_at": "2026-12-07T10:30:51+00:00"
    }
   },
   "nevada-arrests": {
@@ -319638,7 +319692,7 @@
    "name": "Remembering.ca (Postmedia Obituaries)",
    "category": "other",
    "domain": "remembering.ca",
-   "checked_at": "2026-10-26T10:37:50+00:00",
+   "checked_at": "2026-12-07T10:30:51+00:00",
    "liveness": "alive",
    "liveness_detail": "remembering.ca loaded in a browser on 2026-10-26 and a name search returned obituaries. Plain HTTP clients get a Cloudflare challenge.",
    "homepage": "https://www.remembering.ca/",
@@ -319651,17 +319705,40 @@
     "available": true,
     "method": "http_get",
     "page_url": "https://www.remembering.ca/obituaries/all-categories/search",
-    "form_action": "https://www.remembering.ca/obituaries/all-categories/search",
+    "form_action": null,
     "inputs": [
      {
-      "name": "ap_search_keyword",
+      "name": "filter_obitsfirstname",
       "type": "text",
-      "canonical": "full_name",
-      "required": false,
+      "canonical": "first_name",
+      "required": true,
       "autocomplete": null,
       "placeholder": null,
       "id": null,
-      "label": "Keyword",
+      "label": "First name",
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": false,
+      "disabled": false,
+      "readonly": false,
+      "checked": false,
+      "value": null
+     },
+     {
+      "name": "filter_obitslastname",
+      "type": "text",
+      "canonical": "last_name",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": "Last name",
       "inputmode": null,
       "pattern": null,
       "minlength": null,
@@ -319677,10 +319754,10 @@
       "value": null
      }
     ],
-    "url_pattern": "https://www.remembering.ca/obituaries/all-categories/search?search_type=advanced&ap_search_keyword={ap_search_keyword}",
+    "url_pattern": "https://www.remembering.ca/obituaries/all-categories/search?search_type=advanced&filter_obitsfirstname={filter_obitsfirstname}&filter_obitslastname={filter_obitslastname}",
     "directory_prefixes": [],
-    "paywall": null,
-    "login_wall": null,
+    "paywall": false,
+    "login_wall": false,
     "form_meta": {
      "id": null,
      "name": null,
@@ -319735,7 +319812,7 @@
    },
    "bot_defense": {
     "vendor": "cloudflare",
-    "outcome": "hard_block"
+    "outcome": "challenge_page"
    },
    "legal": {
     "privacy_policy_url": null,
@@ -319847,7 +319924,8 @@
     "search_fillable": true,
     "search_captcha": false,
     "search_fields": [
-     "full_name"
+     "first_name",
+     "last_name"
     ],
     "removal_form_fillable": false,
     "removal_email_usable": false,
@@ -319855,7 +319933,10 @@
     "removal_path": null,
     "fully_automatable": false,
     "usable_emails": [],
-    "search_required": [],
+    "search_required": [
+     "first_name",
+     "last_name"
+    ],
     "removal_required": [],
     "email_verification": null,
     "id_document": null,
@@ -319870,12 +319951,13 @@
     "http_status": 403,
     "path_prefix": "obituaries",
     "fields_sent": [
-     "full_name"
+     "first_name",
+     "last_name"
     ],
     "missing": [],
-    "page_kind": null,
+    "page_kind": "other",
     "result_count": null,
-    "checked_at": "2026-10-26T10:40:24+00:00"
+    "checked_at": "2026-12-07T10:30:51+00:00"
    }
   },
   "sootoday-obituaries": {
@@ -340956,9 +341038,9 @@
    "name": "Infobel Canada",
    "category": "people-search",
    "domain": "infobel.com",
-   "checked_at": "2026-11-02T06:48:59+00:00",
-   "liveness": "alive",
-   "liveness_detail": "catalog URL loaded",
+   "checked_at": "2026-12-07T10:30:51+00:00",
+   "liveness": "blocked",
+   "liveness_detail": "Homepage and /en/canada answered a Cloudflare challenge (HTTP 403) on 2026-12-07. This check did not see HTTP 410.",
    "homepage": "https://www.infobel.com/fr/world",
    "logo_url": "https://www.infobel.com/Content/images/logos/infobel-logo-white.png",
    "images": [
@@ -341047,8 +341129,8 @@
     }
    },
    "bot_defense": {
-    "vendor": null,
-    "outcome": "none"
+    "vendor": "cloudflare",
+    "outcome": "challenge_page"
    },
    "legal": {
     "privacy_policy_url": "https://www.infobel.com/en/canada/Landing/PersonalDataProtection",
@@ -345678,7 +345760,7 @@
    "name": "East Coast Memorial",
    "category": "other",
    "domain": "eastcoastmemorial.ca",
-   "checked_at": "2026-11-04T23:50:03+00:00",
+   "checked_at": "2026-12-07T10:30:51+00:00",
    "liveness": "alive",
    "liveness_detail": "eastcoastmemorial.ca answered HTTP 200 on 2026-11-04.",
    "homepage": "https://www.eastcoastmemorial.ca/",
@@ -345696,15 +345778,39 @@
    ],
    "legal_name": null,
    "search": {
-    "available": false,
-    "method": "none",
-    "page_url": null,
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://www.eastcoastmemorial.ca/obituaries/obituary-listings",
     "form_action": null,
-    "inputs": [],
-    "url_pattern": null,
+    "inputs": [
+     {
+      "name": "searchName",
+      "type": "text",
+      "canonical": "full_name",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": "Name",
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": false,
+      "disabled": false,
+      "readonly": false,
+      "checked": false,
+      "value": null
+     }
+    ],
+    "url_pattern": "https://www.eastcoastmemorial.ca/obituaries/obituary-listings?searchName={searchName}",
     "directory_prefixes": [],
-    "paywall": null,
-    "login_wall": null,
+    "paywall": false,
+    "login_wall": false,
     "form_meta": {
      "id": null,
      "name": null,
@@ -345715,7 +345821,7 @@
     },
     "captcha_provider": null,
     "captcha_sitekey": null,
-    "captcha_checked": null,
+    "captcha_checked": true,
     "captcha_detail": null
    },
    "removal": {
@@ -345883,18 +345989,22 @@
    },
    "automation": {
     "search_scanned": true,
-    "search_fillable": false,
+    "search_fillable": true,
     "search_captcha": false,
-    "search_fields": [],
+    "search_fields": [
+     "full_name"
+    ],
     "removal_form_fillable": false,
     "removal_email_usable": true,
     "removal_fields": [],
     "removal_path": "email",
-    "fully_automatable": false,
+    "fully_automatable": true,
     "usable_emails": [
      "privacy@tributetech.com"
     ],
-    "search_required": [],
+    "search_required": [
+     "full_name"
+    ],
     "removal_required": [],
     "email_verification": null,
     "id_document": null,
@@ -345905,14 +346015,16 @@
     "removal_blocker": null
    },
    "search_test": {
-    "outcome": null,
-    "http_status": null,
-    "path_prefix": null,
-    "fields_sent": [],
+    "outcome": "submitted",
+    "http_status": 200,
+    "path_prefix": "obituaries",
+    "fields_sent": [
+     "full_name"
+    ],
     "missing": [],
-    "page_kind": null,
+    "page_kind": "loader",
     "result_count": null,
-    "checked_at": null
+    "checked_at": "2026-12-07T10:30:51+00:00"
    }
   },
   "mysteinbach-obituaries": {
@@ -351358,6 +351470,248 @@
     "page_kind": null,
     "result_count": null,
     "checked_at": null
+   }
+  },
+  "sec-edgar-full-text-search": {
+   "schema_version": "4.0.0",
+   "id": "sec-edgar-full-text-search",
+   "name": "SEC EDGAR full-text search",
+   "category": "public-records",
+   "domain": "sec.gov",
+   "checked_at": "2026-12-07T10:30:51+00:00",
+   "liveness": "alive",
+   "liveness_detail": "EDGAR full-text search API answered HTTP 200 with a hit total of 0 for the synthetic test name on 2026-12-07. The SEC privacy page returned HTTP 403 to this client.",
+   "homepage": "https://www.sec.gov/edgar/search/",
+   "logo_url": null,
+   "images": [],
+   "theme_color": null,
+   "languages": [
+    "en"
+   ],
+   "legal_name": "U.S. Securities and Exchange Commission",
+   "search": {
+    "available": true,
+    "method": "http_get",
+    "page_url": "https://www.sec.gov/edgar/search/",
+    "form_action": null,
+    "inputs": [
+     {
+      "name": "q",
+      "type": "text",
+      "canonical": "full_name",
+      "required": true,
+      "autocomplete": null,
+      "placeholder": null,
+      "id": null,
+      "label": "Name quoted in the filing search",
+      "inputmode": null,
+      "pattern": null,
+      "minlength": null,
+      "maxlength": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "accept": null,
+      "multiple": false,
+      "disabled": false,
+      "readonly": false,
+      "checked": false,
+      "value": null
+     }
+    ],
+    "url_pattern": "https://efts.sec.gov/LATEST/search-index?q={q}&dateRange=custom&startdt=2020-01-01&enddt=2030-12-31&forms=4",
+    "directory_prefixes": [],
+    "paywall": false,
+    "login_wall": false,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    },
+    "captcha_provider": null,
+    "captcha_sitekey": null,
+    "captcha_detail": null,
+    "captcha_checked": true
+   },
+   "removal": {
+    "url": "https://www.sec.gov/privacy",
+    "final_url": "https://www.sec.gov/privacy",
+    "http_status": 403,
+    "kinds": [
+     "opt_out"
+    ],
+    "channels": [],
+    "emails": [],
+    "phones": [],
+    "postal_address": null,
+    "portal": null,
+    "form_fields": [],
+    "csrf_field_name": null,
+    "requires_profile_url": null,
+    "captcha": {
+     "provider": null,
+     "sitekey": null,
+     "pages": [],
+     "checked": false,
+     "checked_url": null,
+     "detail": null
+    },
+    "consent_vendor": null,
+    "success_text": null,
+    "suppression_not_deletion": null,
+    "processing_days": null,
+    "processing_text": null,
+    "form_action": null,
+    "form_method": null,
+    "form_meta": {
+     "id": null,
+     "name": null,
+     "autocomplete": null,
+     "novalidate": null,
+     "submit_label": null,
+     "hidden_names": []
+    }
+   },
+   "bot_defense": {
+    "vendor": null,
+    "outcome": "none"
+   },
+   "legal": {
+    "privacy_policy_url": "https://www.sec.gov/privacy",
+    "terms_url": null,
+    "automation_prohibited": null,
+    "automation_clause": null,
+    "residency": [],
+    "authorized_agent": null,
+    "data_categories": [],
+    "sells_personal_information": null,
+    "sells_clause": null,
+    "children_not_directed": null
+   },
+   "pages": [
+    {
+     "url": "https://www.sec.gov/edgar/search/",
+     "final_url": "https://www.sec.gov/edgar/search/",
+     "status": null,
+     "role": "search",
+     "title": "EDGAR full-text search",
+     "liveness": "alive"
+    },
+    {
+     "url": "https://www.sec.gov/privacy",
+     "final_url": "https://www.sec.gov/privacy",
+     "status": 403,
+     "role": "privacy",
+     "title": "",
+     "liveness": "blocked"
+    }
+   ],
+   "location": {
+    "country": "US",
+    "region": null,
+    "locality": null,
+    "postal_code": null,
+    "street": null,
+    "postal_address": null,
+    "coverage": [
+     "US"
+    ],
+    "search_regions": [],
+    "sources": [
+     "page"
+    ]
+   },
+   "network": {
+    "checked": false,
+    "addresses": [],
+    "ipv6": [],
+    "cname": null,
+    "mx": [],
+    "mail_provider": null,
+    "spf": null,
+    "dmarc": null,
+    "dkim": [],
+    "nameservers": [],
+    "dns_provider": null,
+    "soa_primary": null,
+    "caa": [],
+    "dnssec": null,
+    "asn": null,
+    "asn_country": null,
+    "prefix": null,
+    "cdn": null,
+    "server": null,
+    "tls_org": null,
+    "tls_issuer": null,
+    "tls_names": [],
+    "tls_version": null,
+    "tls_not_before": null,
+    "tls_not_after": null,
+    "registrar": null,
+    "registered": null,
+    "registration_expires": null,
+    "domain_status": []
+   },
+   "request": {
+    "removal_host": "sec.gov",
+    "same_site": true,
+    "https": true,
+    "redirected": false,
+    "redirect_count": null,
+    "form_enctype": null,
+    "content_type": null,
+    "hsts": null,
+    "hsts_max_age": null,
+    "hsts_subdomains": null,
+    "hsts_preload": null,
+    "http_version": null,
+    "http3": null,
+    "frame_options": null,
+    "nosniff": null,
+    "referrer_policy": null,
+    "csp": null,
+    "powered_by": null,
+    "cookie_names": []
+   },
+   "automation": {
+    "search_scanned": true,
+    "search_fillable": true,
+    "search_captcha": false,
+    "search_fields": [
+     "full_name"
+    ],
+    "removal_form_fillable": false,
+    "removal_email_usable": false,
+    "removal_fields": [],
+    "removal_path": null,
+    "fully_automatable": false,
+    "usable_emails": [],
+    "search_required": [
+     "full_name"
+    ],
+    "removal_required": [],
+    "email_verification": null,
+    "id_document": null,
+    "shared_removal_ids": [],
+    "removal_captcha": false,
+    "captcha_blocks_form": false,
+    "captcha_email_fallback": false,
+    "removal_blocker": "bot_wall"
+   },
+   "search_test": {
+    "outcome": "no_results",
+    "http_status": 200,
+    "path_prefix": "LATEST",
+    "fields_sent": [
+     "full_name"
+    ],
+    "missing": [],
+    "page_kind": "empty",
+    "result_count": 0,
+    "checked_at": "2026-12-07T10:30:51+00:00"
    }
   }
  }

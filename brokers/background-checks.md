@@ -2,7 +2,7 @@
 
 Background-check brands and arrest-record portals. A removal here does not erase the government record underneath it.
 
-68 entries. A full read-only link recheck was run on 2026-12-07. Earlier check dates stay in the notes.
+68 entries. A full read-only link recheck was run on 2026-12-07. Search URLs checked with a synthetic name are dated in the notes.
 
 | Broker | Opt-out / privacy URL | Notes |
 | --- | --- | --- |
