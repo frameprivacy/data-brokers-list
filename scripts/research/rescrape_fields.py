@@ -36,18 +36,17 @@ import re
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse
 from urllib.robotparser import RobotFileParser
 
 import requests
 
-from catalog import ROOT, assign_ids, load_catalog
+from catalog import ROOT, assign_ids, load_catalog, utc_now
 from v2_common import canonical_field, processing_days
 
 V1_DATASET = ROOT / "data" / "v1" / "broker-opt-outs.enriched.json"
-LIVENESS_LOG = ROOT / "research" / "evidence" / "liveness.jsonl"
 OUT_PATH = ROOT / "data" / "v1" / "field-fills.json"
 RAW_LOG = ROOT / "research" / "evidence" / "rescrape.jsonl"
 UA_TOKEN = "data-brokers-list-research"
@@ -119,10 +118,6 @@ PROC_SENT = re.compile(
 PROC_CTX = re.compile(r"request|opt[- ]?out|remov|delet|suppress|process|respond|verif", re.I)
 WORD = {"one": 1, "two": 2, "three": 3, "five": 5, "seven": 7, "ten": 10, "fifteen": 15, "thirty": 30,
         "forty-five": 45, "forty five": 45, "ninety": 90}
-
-
-def utc_now() -> str:
-    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 
 def bare(host: str | None) -> str:
@@ -289,7 +284,7 @@ def pick_email(pages: list[dict], domain: str, parents: set[str]) -> tuple[str, 
     return (best[1], best[2], best[3]) if best else None
 
 
-def analyse(entry: dict, rec: dict, pages: list[dict], fetched: list[dict], today: str, parents: set[str]) -> dict:
+def analyse(entry: dict, rec: dict, pages: list[dict], _fetched: list[dict], today: str, parents: set[str]) -> dict:
     fills: dict = {}
     usable = [p for p in pages if p and not p["blocked"] and p["status"] < 400]
 

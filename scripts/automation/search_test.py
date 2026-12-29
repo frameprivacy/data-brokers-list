@@ -33,12 +33,11 @@ import threading
 import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
 from urllib.parse import urljoin, urlparse
 
 import requests
 
-from catalog import ROOT
+from catalog import ROOT, utc_now
 from map_brokers import MappingFetcher
 from rescrape_fields import CHALLENGE
 from v2_common import canonical_field
@@ -102,10 +101,6 @@ _AJAX_LOCK = threading.Lock()
 _AJAX_NEXT = 0.0
 PROFILE_PREFIX = re.compile(r"^(people|person|persons|profiles?|names?|phones?|emails?|addresses|search-results?|background-check)$", re.I)
 _REQUESTS = threading.Lock()
-
-
-def utc_now() -> str:
-    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 
 def load_done(path: Path) -> dict[str, dict]:

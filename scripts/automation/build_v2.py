@@ -20,7 +20,7 @@ bootstrap_path.install()
 import csv
 import json
 
-from v2_common import BROKERS_DIR, CSV_COLUMNS, V2_DIR, load_yaml, spec_paths
+from v2_common import CSV_COLUMNS, V2_DIR, load_yaml, spec_paths
 
 
 def _pipe(values) -> str:

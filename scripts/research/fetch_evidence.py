@@ -28,13 +28,12 @@ import threading
 import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
 from html.parser import HTMLParser
 from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
 
-from catalog import ROOT, assign_ids, load_catalog
+from catalog import ROOT, assign_ids, load_catalog, utc_now
 
 EVIDENCE_PATH = ROOT / "research" / "evidence" / "url-evidence.jsonl"
 CHECKPOINT_DIR = ROOT / "research" / "checkpoints"
@@ -203,10 +202,6 @@ class PageParser(HTMLParser):
         text = data.strip()
         if text:
             self.parts.append(text)
-
-
-def utc_now() -> str:
-    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 
 def load_done(path: Path) -> set[str]:

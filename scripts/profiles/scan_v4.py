@@ -43,8 +43,8 @@ from urllib.parse import urljoin, urlparse
 
 from jsonschema import Draft202012Validator
 
-from catalog import ROOT, assign_ids, load_catalog
-from map_brokers import MappingFetcher, classify_role, load_parents, norm_url, utc_now
+from catalog import ROOT, assign_ids, load_catalog, utc_now
+from map_brokers import MappingFetcher, classify_role, load_parents, norm_url
 from scan_v3 import (
     DATA_CATEGORIES,
     Doc,
@@ -54,7 +54,6 @@ from scan_v3 import (
     _form_has_email,
     _hard_error,
     analyze,
-    captcha_of,
     captcha_widget,
     empty_captcha_detail,
     clause,
@@ -2756,7 +2755,6 @@ def crawl_legal(limit: int) -> None:
     if not jobs:
         return
     fetcher = MappingFetcher()
-    import threading
     lock = threading.Lock()
 
     def one(job: tuple) -> None:
@@ -3767,7 +3765,6 @@ def crawl_network(limit: int) -> None:
     if not jobs:
         return
     fetcher = MappingFetcher()
-    import threading
     lock = threading.Lock()
 
     def one(job: tuple) -> None:

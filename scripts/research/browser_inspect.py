@@ -26,12 +26,11 @@ import asyncio
 import json
 import re
 from collections import defaultdict
-from datetime import datetime, timezone
 from urllib.parse import urljoin, urlparse
 
 from playwright.async_api import async_playwright
 
-from catalog import ROOT, assign_ids, load_catalog
+from catalog import ROOT, assign_ids, load_catalog, utc_now
 
 OUT_PATH = ROOT / "research" / "evidence" / "browser-pass.jsonl"
 SHORTLIST_PATH = ROOT / "data" / "v1" / "automation-shortlist.json"
@@ -112,10 +111,6 @@ MAJOR_SEARCH_DOMAINS = {
     "canadapages.com",
     "whitepagescanada.ca",
 }
-
-
-def utc_now() -> str:
-    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 
 def host_of(url: str) -> str:
@@ -368,7 +363,6 @@ async def inspect_one(browser, target: dict, host_lock: dict, host_guard: asynci
     context = await browser.new_context(locale="en-CA", viewport={"width": 1280, "height": 900})
     page = await context.new_page()
     status = None
-    error = None
     try:
         response = await page.goto(url, wait_until="domcontentloaded", timeout=NAV_TIMEOUT_MS)
         status = response.status if response else None

@@ -51,7 +51,7 @@ from urllib.parse import urljoin, urlparse
 
 import requests
 
-from catalog import ROOT, assign_ids, load_catalog
+from catalog import ROOT, assign_ids, load_catalog, utc_now
 from rescrape_fields import (
     BAD_EMAIL,
     CHALLENGE,
@@ -96,10 +96,6 @@ PARKED_MARKERS = (
 )
 ROLE_ORDER = {"opt_out": 0, "privacy": 1, "contact": 2, "legal": 3, "about": 4, "home": 5, "other": 9}
 LOC_RE = re.compile(r"<loc>\s*([^<]+)\s*</loc>", re.I)
-
-
-def utc_now() -> str:
-    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 
 def today() -> str:

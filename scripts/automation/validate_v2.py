@@ -21,17 +21,16 @@ bootstrap_path.install()
 import argparse
 import json
 import re
-import sys
 from datetime import date, timedelta
 
-from v2_common import BROKERS_DIR, EXAMPLES_DIR, SCHEMA_PATH, catalog_ids, load_yaml, spec_paths
+from v2_common import EXAMPLES_DIR, SCHEMA_PATH, catalog_ids, load_yaml, spec_paths
 
 PLACEHOLDER = re.compile(r"\{([a-z_]+)\}")
 SAFE_DECISIONS = {"email_or_letter_only", "user_assisted_only"}
 E2E_MAX_AGE_DAYS = 90
 
 
-def check_rules(spec: dict, ids: set[str], is_example: bool, today: date) -> list[str]:
+def check_rules(spec: dict, ids: set[str], _is_example: bool, today: date) -> list[str]:
     errors: list[str] = []
     sid = spec.get("id", "?")
     # (a) id joins the v1 catalog

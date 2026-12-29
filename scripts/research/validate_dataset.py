@@ -24,7 +24,6 @@ bootstrap_path.install()
 
 import json
 import re
-import sys
 from collections import Counter
 
 from catalog import ROOT, assign_ids, load_catalog

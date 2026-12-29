@@ -50,25 +50,9 @@ python scripts/automation/build_v2.py      # writes brokers.json and brokers.csv
 
 `draft → researching → adapter_dev → e2e_tested → live`, with `paused` (layout changed or blocked), `deprecated` and `defunct`.
 
-## Suggested CI
+## CI
 
-The maintainer token used for this PR cannot write workflow files. Add this as `.github/workflows/validate.yml`:
-
-```yaml
-name: validate
-on: [push, pull_request]
-jobs:
-  validate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install -r requirements.txt
-      - run: python scripts/research/validate_dataset.py
-      - run: python scripts/automation/validate_v2.py
-      - run: python scripts/automation/build_v2.py && git diff --exit-code data/v2/brokers.json data/v2/brokers.csv
-```
+`.github/workflows/validate.yml` installs `jsonschema` and runs `python scripts/research/validate_catalog.py` plus `python -m unittest tests/test_catalog.py`. The v1 snapshot check and the v2 schema check are local commands: `python scripts/research/validate_dataset.py` and `python scripts/automation/validate_v2.py`.
 
 ## Priority and bootstrapping
 
