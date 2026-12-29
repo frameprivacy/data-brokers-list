@@ -20,8 +20,7 @@ bootstrap_path.install()
 
 import json
 import re
-from collections import Counter, defaultdict
-from datetime import datetime, timezone
+from collections import Counter
 from urllib.parse import urlparse
 
 from build_dataset import (
@@ -33,16 +32,14 @@ from build_dataset import (
     progress_report,
     render_progress_md,
     research_record,
-    utc_now,
 )
-from catalog import ROOT, assign_ids, load_catalog
+from catalog import ROOT, assign_ids, load_catalog, utc_now
 
 DATASET_PATH = ROOT / "data" / "v1" / "broker-opt-outs.enriched.json"
 BROWSER_LOG = ROOT / "research" / "evidence" / "browser-pass.jsonl"
 FRESHNESS_LOG = ROOT / "research" / "evidence" / "freshness.jsonl"
 SHORTLIST_PATH = ROOT / "data" / "v1" / "automation-shortlist.json"
 PORTALS_PATH = ROOT / "data" / "v1" / "shared-portals.json"
-PARENTS_PATH = ROOT / "data" / "v1" / "parent-companies.json"
 
 WORKFLOW_KEYS = (
     "submission_methods",
@@ -930,7 +927,6 @@ def main() -> None:
     records = dataset["records"]
     summary = apply_observations(records)
     portals = json.loads(PORTALS_PATH.read_text(encoding="utf-8"))
-    parents = json.loads(PARENTS_PATH.read_text(encoding="utf-8"))
     # Attach brand exceptions onto the PeopleConnect portal from preserved sister links.
     for group in portals.get("shared_request_urls") or []:
         if group["group_id"].startswith("portal-suppression-peopleconnect"):

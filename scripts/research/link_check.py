@@ -22,17 +22,14 @@ bootstrap_path.install()
 import json
 import re
 import socket
-import ssl
 import threading
 import time
-from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
-from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError
 from urllib.parse import urljoin, urlparse
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from catalog import ROOT, load_catalog
+from catalog import ROOT, load_catalog, utc_now
 
 OUT_LOG = ROOT / "research" / "evidence" / "link-check.jsonl"
 USER_AGENT = (
@@ -81,10 +78,6 @@ DEFUNCT_MARKERS = (
 )
 
 
-def utc_now() -> str:
-    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
-
-
 class HostGate:
     def __init__(self) -> None:
         self._lock = threading.Lock()
@@ -102,7 +95,7 @@ class HostGate:
 
 
 class _NoRedirect(HTTPRedirectHandler):
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
+    def redirect_request(self, req, _fp, _code, _msg, _headers, _newurl):
         return None
 
 
@@ -135,13 +128,11 @@ def fetch_once(url: str, gate: HostGate) -> dict:
         },
         method="GET",
     )
-    context = ssl.create_default_context()
     started = time.monotonic()
     try:
         response = _opener().open(request, timeout=TIMEOUT)
         # A redirect handler that returns None raises HTTPError instead.
         status = getattr(response, "status", None) or response.getcode()
-        final_url = response.geturl()
         headers = response.headers
         raw = response.read(MAX_BYTES)
         content_type = (headers.get("Content-Type") or "").lower()
@@ -149,7 +140,6 @@ def fetch_once(url: str, gate: HostGate) -> dict:
         error = None
     except HTTPError as exc:
         status = exc.code
-        final_url = exc.geturl() or url
         headers = exc.headers
         location = headers.get("Location") if headers else None
         try:

@@ -40,7 +40,7 @@ from urllib.parse import urljoin, urlparse
 
 from jsonschema import Draft202012Validator
 
-from catalog import ROOT, assign_ids, load_catalog
+from catalog import ROOT, assign_ids, load_catalog, utc_now
 from map_brokers import (
     EMAIL_RE,
     MappingFetcher,
@@ -53,7 +53,6 @@ from map_brokers import (
     is_soft_404,
     load_parents,
     norm_url,
-    utc_now,
 )
 from rescrape_fields import CHALLENGE, JURIS
 from v2_common import canonical_field, processing_days
@@ -103,8 +102,6 @@ PROC_RE = re.compile(
     r"[^.]{0,80}\b(within|in|up to|no later than)\s+(\d{1,3})\s+(business |calendar )?(hours?|days?|weeks?)\b[^.]{0,80}",
     re.I,
 )
-SITEKEY_RE = re.compile(r"""(?:data-sitekey|data-site-key)\s*=\s*["']([0-9A-Za-z_-]{20,})["']""", re.I)
-RENDER_KEY_RE = re.compile(r"""recaptcha/api\.js\?[^"'<>]*render=([0-9A-Za-z_-]{20,})""", re.I)
 SKIP_IMG = ("pixel", "spacer", "1x1", "tracking", "analytics", "sprite", "blank.gif", "facebook.com", "twitter.com", "doubleclick")
 
 

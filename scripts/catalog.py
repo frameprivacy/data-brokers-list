@@ -10,6 +10,7 @@ import csv
 import hashlib
 import re
 from collections import defaultdict
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -138,8 +139,5 @@ def assign_ids(rows: list[dict]) -> list[dict]:
     return enriched
 
 
-def shared_url_groups(rows: list[dict]) -> dict[str, list[dict]]:
-    grouped: dict[str, list[dict]] = defaultdict(list)
-    for row in rows:
-        grouped[row["url"]].append(row)
-    return {url: members for url, members in grouped.items() if len(members) > 1}
+def utc_now() -> str:
+    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()

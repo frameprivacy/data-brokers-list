@@ -25,9 +25,10 @@ bootstrap_path.install()
 
 import argparse
 import csv
+import json
 from datetime import date
 
-from v2_common import BROKERS_DIR, V2_DIR, canonical_field, dump_yaml, form_name, processing_days, v1_records
+from v2_common import BROKERS_DIR, ROOT, V2_DIR, canonical_field, dump_yaml, form_name, processing_days, v1_records
 
 PRIORITY = V2_DIR / "priority.csv"
 HEADER = ("# Bootstrapped from data/v1 by scripts/automation/bootstrap_v2.py on {today}.\n"
@@ -246,8 +247,6 @@ def main() -> None:
     with PRIORITY.open(newline="", encoding="utf-8") as handle:
         prio = {row["id"]: row for row in csv.DictReader(handle)}
     ids = args.ids or list(prio)
-    import json
-    from v2_common import ROOT
     parents = json.loads((ROOT / "data" / "v1" / "parent-companies.json").read_text(encoding="utf-8"))
     peers: dict[str, set[str]] = {}
     for group in parents.get("verified", []):

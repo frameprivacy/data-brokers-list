@@ -23,10 +23,9 @@ import hashlib
 import json
 import re
 from collections import defaultdict
-from datetime import datetime, timezone
 from urllib.parse import urlparse
 
-from catalog import ROOT, assign_ids, load_catalog, shared_url_groups
+from catalog import ROOT, assign_ids, load_catalog, utc_now
 
 EVIDENCE_PATH = ROOT / "research" / "evidence" / "url-evidence.jsonl"
 OVERRIDES_PATH = ROOT / "research" / "manual" / "overrides.json"
@@ -90,10 +89,6 @@ REQUEST_PATTERNS = {
         "request correction",
     ],
 }
-
-
-def utc_now() -> str:
-    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 
 def load_evidence() -> dict[str, dict]:
@@ -1066,7 +1061,6 @@ def research_record(row: dict, evidence: dict | None) -> dict:
 
 
 def apply_groups(records: list[dict]) -> tuple[list[dict], list[dict]]:
-    by_id = {record["id"]: record for record in records}
     portals = []
     grouped: dict[str, list[dict]] = defaultdict(list)
     for record in records:

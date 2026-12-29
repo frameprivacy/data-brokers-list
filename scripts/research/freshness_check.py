@@ -25,12 +25,11 @@ import threading
 import time
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
-from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
-from catalog import ROOT, assign_ids, load_catalog
+from catalog import ROOT, assign_ids, load_catalog, utc_now
 
 OUT_LOG = ROOT / "research" / "evidence" / "freshness.jsonl"
 OUT_REPORT = ROOT / "data" / "v1" / "freshness-report.json"
@@ -53,10 +52,6 @@ CHALLENGE_MARKERS = (
     "sorry, you have been blocked",
     "access denied",
 )
-
-
-def utc_now() -> str:
-    return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 
 def norm_url(url: str) -> str:
