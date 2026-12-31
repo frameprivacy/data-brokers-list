@@ -81,6 +81,10 @@ California residents may also have a statewide deletion request through the stat
 
 URLs were adapted from the PersProtect open dataset (CC BY 4.0), The Markup / CalMatters investigation data (Apache 2.0), and the California Privacy Protection Agency data broker registry, then checked on 2026-10-01. Later rows were taken from company opt-out and privacy pages and from official choice sites, including YourOnlineChoices, YourAdChoices Canada, Canada's National Do Not Call List, and the UK open electoral register. A Canadian pass added directory-removal, advertising-mail, voters-list, telecom do-not-list, and privacy-commissioner pages. A coverage pass compared the catalog with the broker names Optery publishes in its public directory. Opt-out URLs added from that pass were opened on each company's own site. Optery's guide text was not copied. Credit and license details are in [NOTICE](NOTICE).
 
+## Security
+
+Report a security issue in this repository privately, as described in [SECURITY.md](SECURITY.md). Wrong or outdated catalog entries can go in a public issue or pull request, as long as they contain no personal data.
+
 ## License
 
 Original organization and text in this repository are under the [MIT License](LICENSE). Source datasets keep the terms in [NOTICE](NOTICE).
